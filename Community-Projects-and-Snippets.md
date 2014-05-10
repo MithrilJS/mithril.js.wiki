@@ -1,0 +1,11 @@
+Here you will find a list of projects and code snippets created by Mithril users. Feel free to contribute.
+
+- [MSX](https://github.com/insin/msx) - React-based preprocessor that allows Mithril templates to be written with HTML syntax (e.g. `<div></div>` instead of `m("div")`)
+
+- [mithril-rails](https://github.com/mrsweaters/mithril-rails) - a Rails gem that includes MSX
+
+- [di.mithril.js](https://gist.github.com/ilsenem/11345055) - a small utility tool to enable dependency injection
+
+- [simple select component](https://github.com/lhorie/mithril.js/issues/81) - a simple component that wraps around `<select>`
+
+- [todomvc-mithril](https://github.com/jpmonette/todomvc-mithril) - an implementation of TodoMVC in Mithril
