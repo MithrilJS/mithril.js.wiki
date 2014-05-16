@@ -4,6 +4,8 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [mithril-rails](https://github.com/mrsweaters/mithril-rails) - a Rails gem that includes MSX
 
+- [mithril boilerplate](https://github.com/velveteer/mithril-boilerplate) - A setup to get up and running with Mithril in an NodeJS environment
+
 - [kyill-thrill](https://github.com/eiriksm/kyll-thrill) - a small single-request blog tool that uses Jekyll and Mithril
 
 - [di.mithril.js](https://gist.github.com/ilsenem/11345055) - a small utility tool to enable dependency injection
