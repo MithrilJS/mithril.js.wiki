@@ -6,6 +6,8 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [mithril boilerplate](https://github.com/velveteer/mithril-boilerplate) - A setup to get up and running with Mithril in an NodeJS environment
 
+- [mithril-boilerplate (ng-vu)](https://github.com/ng-vu/mithril-boilerplate) - Another boilerplate code for people who prefer MSX and CommonJS style
+
 - [kyill-thrill](https://github.com/eiriksm/kyll-thrill) - a small single-request blog tool that uses Jekyll and Mithril
 
 - [di.mithril.js](https://gist.github.com/ilsenem/11345055) - a small utility tool to enable dependency injection
