@@ -4,7 +4,9 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [mithril-rails](https://github.com/mrsweaters/mithril-rails) - a Rails gem that includes MSX
 
-- [mithril boilerplate](https://github.com/velveteer/mithril-boilerplate) - A setup to get up and running with Mithril in an NodeJS environment
+- [mithril boilerplate](https://github.com/velveteer/mithril-boilerplate) - A setup to get up and running with Mithril in an NodeJS environment. Includes LESS.
+
+- [another mithril boilerplate](https://github.com/ng-vu/mithril-boilerplate) - Another setup to get up and running with Mithril in NodeJS. Includes MSX, LESS and Bootstrap.
 
 - [mithril-boilerplate (ng-vu)](https://github.com/ng-vu/mithril-boilerplate) - Another boilerplate code for people who prefer MSX and CommonJS style
 
