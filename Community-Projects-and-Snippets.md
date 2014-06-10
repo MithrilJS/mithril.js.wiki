@@ -15,3 +15,5 @@ Here you will find a list of projects and code snippets created by Mithril users
 - [simple select component](https://github.com/lhorie/mithril.js/issues/81) - a simple component that wraps around `<select>`
 
 - [todomvc-mithril](https://github.com/jpmonette/todomvc-mithril) - an implementation of TodoMVC in Mithril
+
+- [mithril-components](https://github.com/eddyystop/mithril-components) - components and patterns our team uses
