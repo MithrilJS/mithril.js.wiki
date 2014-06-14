@@ -16,4 +16,4 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [todomvc-mithril](https://github.com/jpmonette/todomvc-mithril) - an implementation of TodoMVC in Mithril
 
-- [mithril-components](https://github.com/eddyystop/mithril-components) - components and patterns we're using and developing.
+- [mithril-components](https://github.com/eddyystop/mithril-components) - a library of components, mixins and patterns.
