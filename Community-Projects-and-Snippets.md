@@ -19,3 +19,5 @@ Here you will find a list of projects and code snippets created by Mithril users
 - [mithril-components](https://github.com/eddyystop/mithril-components) - a library of components, mixins and patterns.
 
 - [mithrilify](https://github.com/sectore/mithrilify) Browserify transform for converting Mithril view templates
+
+- [mithril coffee starter](https://github.com/Whoaa512/mithril-coffee-gulp-seed) Basic setup for Mithril with CoffeeScript, Browserify, LESS, and Bootstrap out of the box.
