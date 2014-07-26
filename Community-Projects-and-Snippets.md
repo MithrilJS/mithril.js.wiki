@@ -21,3 +21,5 @@ Here you will find a list of projects and code snippets created by Mithril users
 - [mithrilify](https://github.com/sectore/mithrilify) Browserify transform for converting Mithril view templates
 
 - [mithril coffee starter](https://github.com/Whoaa512/mithril-coffee-gulp-seed) Basic setup for Mithril with CoffeeScript, Browserify, LESS, and Bootstrap out of the box.
+
+- [mithril.sugarTags](https://github.com/jsguy/mithril.sugartags) Sugar'd tags for use with mithril views, much nicer and succinct compared to normal view definitions with the same benefits
