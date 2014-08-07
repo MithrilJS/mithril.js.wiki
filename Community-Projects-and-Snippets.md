@@ -10,7 +10,7 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [kyill-thrill](https://github.com/eiriksm/kyll-thrill) - a small single-request blog tool that uses Jekyll and Mithril
 
-- [di.mithril.js](https://gist.github.com/ilsenem/11345055) - a small utility tool to enable dependency injection
+- [mithril-di](https://github.com/ilsenem/mithril-di) - a small utility tool to enable dependency injection ([usage example](https://github.com/ilsenem/mithril-todo))
 
 - [simple select component](https://github.com/lhorie/mithril.js/issues/81) - a simple component that wraps around `<select>`
 
