@@ -25,3 +25,5 @@ Here you will find a list of projects and code snippets created by Mithril users
 - [mithril.sugarTags](https://github.com/jsguy/mithril.sugartags) Sugar'd tags for use with mithril views, much nicer and succinct compared to normal view definitions with the same benefits
 
 - [propify an external promise](https://github.com/lhorie/mithril.js/pull/197#issuecomment-52124412) Mithril `thenables` (promise-like objects) are also [`prop` getters setters](https://github.com/lhorie/mithril.js/issues/1#issuecomment-38013993). `propify(promise)` wraps a non-Mithil promise (Bluebird, Q, you name it...) into an augmented `prop`.
+
+- [mithril.bindings](https://github.com/jsguy/mithril.bindings) Succinct bi-directional bindings with pub/sub and the ability to create custom bindings.
