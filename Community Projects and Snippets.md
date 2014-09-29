@@ -31,3 +31,5 @@ Here you will find a list of projects and code snippets created by Mithril users
 - [mithril.animate](http://jsguy.github.io/mithril.animate/) A tiny library that allows you to declaratively bind CSS3 transition and transform animations to your Mithril elements via model properties.
 
 - [mithril-query](https://github.com/StephanHoyer/mithril-query/blob/master/test.js) A virtual dom querying library to make traversal of templates easier for testing.
+
+- [chessground](https://github.com/ornicar/chessground) A featureful, multipurpose chess board UI with mobile support. To be used standalone, or as a mithril component.
