@@ -28,7 +28,7 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [mithril.bindings](https://github.com/jsguy/mithril.bindings) Succinct bi-directional bindings with pub/sub and the ability to create custom bindings.
 
-- [mithril.animate](http://jsguy.github.io/mithril.animate/) A tiny library that allows you to declaratively bind CSS3 transition and transform animations to your Mithril elements via model properties.
+- [mithril.animate](http://jsguy.github.io/mithril.animate/) A tiny library that allows you to declaratively bind CSS3 transition and transform animations to your Mithril elements via model properties. *UPDATE:* Now it's easier to add animations, and I've added keyframe animations: http://jsguy.github.io/mithril.animate/#Using_a_keyframe_binding
 
 - [mithril-query](https://github.com/StephanHoyer/mithril-query) A virtual dom querying library to make traversal of templates easier for testing.
 
