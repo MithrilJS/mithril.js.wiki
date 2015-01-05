@@ -34,6 +34,8 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [chessground](https://github.com/ornicar/chessground) A featureful, multipurpose chess board UI with mobile support. To be used standalone, or as a mithril component.
 
+- [lichess.org](https://github.com/ornicar/lila/tree/master/ui) The second most popular chess server. Uses 7 distinct mithril projects to handle playing, puzzles, analysis, tournaments, and more.
+
 - [mithril-node-render](https://github.com/StephanHoyer/mithril-node-render) A node renderer that converts mithril views to html on serverside
 
 - [mithril-hx](https://github.com/ciscoheat/mithril-hx) Mithril for the modern cross-platform language [Haxe](http://haxe.org).
