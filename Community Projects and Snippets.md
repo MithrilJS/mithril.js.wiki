@@ -39,3 +39,7 @@ Here you will find a list of projects and code snippets created by Mithril users
 - [mithril-node-render](https://github.com/StephanHoyer/mithril-node-render) A node renderer that converts mithril views to html on serverside
 
 - [mithril-hx](https://github.com/ciscoheat/mithril-hx) Mithril for the modern cross-platform language [Haxe](http://haxe.org).
+
+- [moria](https://github.com/gitter-badger/moria) - a routing system for Mithril
+
+- [Mithril.Elements](https://github.com/philtoms/mithril.elements) - composable custom element types for Mithril
