@@ -47,3 +47,5 @@ Here you will find a list of projects and code snippets created by Mithril users
 - [moria](https://github.com/gitter-badger/moria) - a routing system for Mithril
 
 - [Mithril.Elements](https://github.com/philtoms/mithril.elements) - composable custom element types for Mithril
+
+- Proposals for event delegation/capturing ([1](https://groups.google.com/d/msg/mithriljs/EHBD2cHDiY8/ZfsiLdXBYwUJ), [2](https://gist.github.com/barneycarroll/16cdf52722f6addbdcd9))
