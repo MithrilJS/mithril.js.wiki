@@ -59,3 +59,5 @@ Here you will find a list of projects and code snippets created by Mithril users
 - [Another attempt](https://github.com/Satyam/mithril-isomorphic) at making Mithril work both [on the client and the server](https://gist.github.com/StephanHoyer/bddccd9e159828867d2a)
 
 - [A scroll-occluded](https://github.com/konsumer/mithril-occluded-media-list) bootstrap media-list example
+
+- [Multi-tenancy example](http://stackoverflow.com/questions/28613387/mithril-redraw-only-1-module/28631127#28631127) -- running  multiple independently rendered modules
