@@ -61,3 +61,5 @@ Here you will find a list of projects and code snippets created by Mithril users
 - [A scroll-occluded](https://github.com/konsumer/mithril-occluded-media-list) bootstrap media-list example
 
 - [Multi-tenancy example](http://stackoverflow.com/questions/28613387/mithril-redraw-only-1-module/28631127#28631127) -- running  multiple independently rendered modules
+
+- [Helpers demo](http://jsbin.com/yabuwa/edit) for nesting components "functional style"
