@@ -64,4 +64,4 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [Helpers demo](http://jsbin.com/yabuwa/edit) for nesting components "functional style"
 
-- List of [Gists/Components/helper](https://docs.google.com/spreadsheets/d/1ga0CL9WoOC5VZmVMVwGpmX260_fZZ7A6vUat91EJRiY/edit#gid=0) functions provided by Leo and the Mithril community
+- Google Spreadsheet listing of [Gists/Components/helper](https://docs.google.com/spreadsheets/d/1ga0CL9WoOC5VZmVMVwGpmX260_fZZ7A6vUat91EJRiY/edit#gid=0) functions provided by Leo and the Mithril community
