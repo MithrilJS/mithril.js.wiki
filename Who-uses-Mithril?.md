@@ -2,7 +2,7 @@
 
 [Lichess.org](http://Lichess.org) - a free online chess website (and mobile app). There's open source code available in its [Chessground](https://github.com/ornicar/chessground) chess board engine project, and [Lichobile](https://github.com/veloce/lichobile), the mobile app.
 
-[RacingExtinction.com](https://RacingExtinction.com) - Racing Extinction is a documentary from the director of the award winning documentary "The Cove"
+[RacingExtinction.com](http://RacingExtinction.com) - Racing Extinction is a documentary from the director of the award winning documentary "The Cove"
 
 [Melpa.org](http://melpa.org/#/) - Milkypostman's Emacs Lisp Package Archive
 
