@@ -1,0 +1,11 @@
+[Guild Wars 2](https://guildwars2.com) - Guild Wars 2
+
+[Lichess.org](http://Lichess.org) - a free online chess website (and mobile app). There's open source code available in its [Chessground](https://github.com/ornicar/chessground) chess board engine project, and [Lichobile](https://github.com/veloce/lichobile), the mobile app.
+
+[RacingExtinction.com] - Racing Extinction is a documentary from the director of the award winning documentary "The Cove"
+
+[Melpa.org](http://melpa.org/#/) - Milkypostman's Emacs Lisp Package Archive
+
+[Klick.com](https://genome.klick.com) - Klick is the largest digital pharma marketing agency in North America. It uses Mithril in its intranet system, [Genome](https://www.klick.com/health/announcements/klick-health-intranet-named-one-of-worlds-top-10-for-2015/)
+
+[RuneAudio](http://www.runeaudio.com/) - music player software for embedded hardware devices
