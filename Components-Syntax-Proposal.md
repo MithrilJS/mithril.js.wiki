@@ -108,8 +108,8 @@ var preloaded = m.component(MyWidget, { x: 11 })
 m.mount(document.body, preloaded) //=> <div>11</div>
 m.mount(document.body, preloaded({ x: 22 })) //=> <div>22</div>
 
-// WARNING: MIGHT NEED DISCUSSION
-m.mount(document.body, preloaded()) //=> <div></div>
+// NEEDS DISCUSSION
+m.mount(document.body, preloaded()) //=> <div>11</div> or Error, since args = undefined?
 ```
 
 ## Detailed Example
