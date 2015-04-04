@@ -53,7 +53,7 @@ var MyWidget = {
   }
 }
 
-m.mount(document.body, m.component(MyWidget, { test: 10}))
+m.mount(document.body, m.component(MyWidget, { test: 10 }))
 // Technically would work too
 m.mount(document.body, m.component(MyWidget)({ test: 10 }))
 ```
