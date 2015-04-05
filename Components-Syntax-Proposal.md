@@ -138,3 +138,5 @@ m.mount(document.body, FooWithoutArgs({test: 345})) //logs {test: 345} and rende
 //typical usage
 m.mount(document.body, Foo({test: 789})) //logs {test: 789} and renders <div>789</div>
 ```
+
+### Discussion is here [#530](https://github.com/lhorie/mithril.js/issues/530)
