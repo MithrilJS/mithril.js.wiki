@@ -9,5 +9,3 @@
 [Klick.com](https://genome.klick.com) - Klick is the largest digital pharma marketing agency in North America. It uses Mithril in its intranet system, [Genome](https://www.klick.com/health/announcements/klick-health-intranet-named-one-of-worlds-top-10-for-2015/)
 
 [RuneAudio.com](http://www.runeaudio.com/) - music player software for embedded hardware devices
-
-[neue-bands.de](http://www.neue-bands.de/) - Newcomer portal with node backend 
