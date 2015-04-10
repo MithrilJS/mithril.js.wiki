@@ -81,7 +81,7 @@ Style 2:
 ```javascript
 var MyWidget = {
   controller: function (args) {
-    console.log(options)
+    console.log(args)
   },
   view: function (ctrl, args) {
     return m('div', args.test)
