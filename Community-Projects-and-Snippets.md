@@ -71,3 +71,5 @@ Here you will find a list of projects and code snippets created by Mithril users
 - Google Spreadsheet listing of [Gists/Components/helper](https://docs.google.com/spreadsheets/d/1ga0CL9WoOC5VZmVMVwGpmX260_fZZ7A6vUat91EJRiY/edit#gid=0) functions provided by Leo and the Mithril community
 
 - [sm-table](https://github.com/pinguxx/sm-table) -- semantic-ui data table widget with optional [pagination](https://github.com/pinguxx/sm-pagination)
+
+- [Myth player](https://github.com/altunyurt/myth-player) A simple html5 video player
