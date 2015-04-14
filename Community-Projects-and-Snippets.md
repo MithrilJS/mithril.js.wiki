@@ -73,3 +73,5 @@ Here you will find a list of projects and code snippets created by Mithril users
 - [sm-table](https://github.com/pinguxx/sm-table) -- semantic-ui data table widget with optional [pagination](https://github.com/pinguxx/sm-pagination)
 
 - [Myth player](https://github.com/altunyurt/myth-player) A simple html5 video player
+
+- [SchoolHouseRock](http://schoolhouserock.github.io/SchoolHouseRock/) demo game built with Mithril in a week-end game jam by [Josh Galvin](https://github.com/JoshGalvin), source code can be found [here](https://github.com/SchoolHouseRock/SchoolHouseRock)
