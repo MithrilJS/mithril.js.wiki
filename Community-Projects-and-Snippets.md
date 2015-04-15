@@ -1,5 +1,7 @@
 Here you will find a list of projects and code snippets created by Mithril users. Feel free to contribute.
 
+## Projects
+
 - [MSX](https://github.com/insin/msx) - React-based preprocessor that allows Mithril templates to be written with HTML syntax (e.g. `<div></div>` instead of `m("div")`)
 
 - [msx-reader](https://github.com/sdemjanenko/msx-reader) - another MSX reader for JavaScript, powered by sweet.js
