@@ -68,10 +68,16 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [Helpers demo](http://jsbin.com/yabuwa/edit) for nesting components "functional style"
 
-- Google Spreadsheet listing of [Gists/Components/helper](https://docs.google.com/spreadsheets/d/1ga0CL9WoOC5VZmVMVwGpmX260_fZZ7A6vUat91EJRiY/edit#gid=0) functions provided by Leo and the Mithril community
-
 - [sm-table](https://github.com/pinguxx/sm-table) -- semantic-ui data table widget with optional [pagination](https://github.com/pinguxx/sm-pagination)
 
 - [Myth player](https://github.com/altunyurt/myth-player) A simple html5 video player
 
 - [SchoolHouseRock](http://schoolhouserock.github.io/SchoolHouseRock/) demo game built with Mithril in a week-end game jam by [Josh Galvin](https://github.com/JoshGalvin), source code can be found [here](https://github.com/SchoolHouseRock/SchoolHouseRock)
+
+## Snippets
+
+- Google Spreadsheet listing of [Gists/Components/helper](https://docs.google.com/spreadsheets/d/1ga0CL9WoOC5VZmVMVwGpmX260_fZZ7A6vUat91EJRiY/edit#gid=0) functions provided by Leo and the Mithril community
+
+## New snippets
+
+- [Very simple router wrapper](https://gist.github.com/ArthurClemens/1b06a661c14bdb369f7c) to perform some action on route changes, for example call analytics
