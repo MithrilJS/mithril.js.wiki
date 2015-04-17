@@ -76,6 +76,8 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [SchoolHouseRock](http://schoolhouserock.github.io/SchoolHouseRock/) demo game built with Mithril in a week-end game jam by [Josh Galvin](https://github.com/JoshGalvin), source code can be found [here](https://github.com/SchoolHouseRock/SchoolHouseRock)
 
+- [Mithril-ui-router](https://github.com/kawan16/mithril-ui-router) - a state-based routing system for Mithril in a similar way than ui-router for Angular.js
+
 ## Snippets
 
 - Google Spreadsheet listing of [Gists/Components/helper](https://docs.google.com/spreadsheets/d/1ga0CL9WoOC5VZmVMVwGpmX260_fZZ7A6vUat91EJRiY/edit#gid=0) functions provided by Leo and the Mithril community
