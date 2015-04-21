@@ -74,7 +74,7 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [Myth player](https://github.com/altunyurt/myth-player) A simple html5 video player
 
-- [SchoolHouseRock](http://schoolhouserock.github.io/SchoolHouseRock/) demo game built with Mithril in a week-end game jam by [Josh Galvin](https://github.com/JoshGalvin), source code can be found [here](https://github.com/SchoolHouseRock/SchoolHouseRock)
+- [SchoolHouseRock](http://collegequest.js.org/) demo game built with Mithril in a week-end game jam by [Josh Galvin](https://github.com/JoshGalvin), source code can be found [here](https://github.com/SchoolHouseRock/CollegeQuest)
 
 - [Mithril-ui-router](https://github.com/kawan16/mithril-ui-router) - a state-based routing system for Mithril in a similar way than ui-router for Angular.js
 
