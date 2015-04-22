@@ -78,6 +78,8 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [Mithril-ui-router](https://github.com/kawan16/mithril-ui-router) - a state-based routing system for Mithril in a similar way than ui-router for Angular.js
 
+- [mithril-n](https://github.com/tomekwi/mithril-n) - pure DOM nodes in Mithril templates
+
 ## Snippets
 
 - Google Spreadsheet listing of [Gists/Components/helper](https://docs.google.com/spreadsheets/d/1ga0CL9WoOC5VZmVMVwGpmX260_fZZ7A6vUat91EJRiY/edit#gid=0) functions provided by Leo and the Mithril community
