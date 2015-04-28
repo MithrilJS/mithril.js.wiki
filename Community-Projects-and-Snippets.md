@@ -80,6 +80,8 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [mithril-n](https://github.com/tomekwi/mithril-n) - pure DOM nodes in Mithril templates
 
+- [Mithril-translate](https://github.com/kawan16/mithril-translate) - i18n for your Mithril applications
+
 ## Snippets
 
 - Google Spreadsheet listing of [Gists/Components/helper](https://docs.google.com/spreadsheets/d/1ga0CL9WoOC5VZmVMVwGpmX260_fZZ7A6vUat91EJRiY/edit#gid=0) functions provided by Leo and the Mithril community
