@@ -2,12 +2,19 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [Tools](#tools)
   - [Starter Kits](#starter-kits)
-  - [Templating](#Templating)
+  - [Templating](#templating)
+  - [Routing](#routing)
+  - [Animation](#animation)
+  - [Custom events](#custom-events)
+  - [Testing](#testing)
+  - [Isomorphism](#isomorphism)
   - [Components](#components)
     - [Select](#select)
+    - [Data Table](#table)
   - [Miscellaneous](#miscellaneous)
     - [Dependency Injection](#di)
     - [Bi-directional bindings](#bidi)
+    - [Firebase integration](#firebase)
 - [Projects](#projects)
 
 ## Tools
@@ -22,18 +29,57 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [mithril coffee starter](https://github.com/Whoaa512/mithril-coffee-gulp-seed) Basic setup for Mithril with CoffeeScript, Browserify, LESS, and Bootstrap out of the box.
 
+- [mithril-hx](https://github.com/ciscoheat/mithril-hx) Mithril for the modern cross-platform language [Haxe](http://haxe.org).
+
 ### Templating
 
 - [MSX](https://github.com/insin/msx) - React-based preprocessor that allows Mithril templates to be written with HTML syntax (e.g. `<div></div>` instead of `m("div")`)
 
 - [msx-reader](https://github.com/sdemjanenko/msx-reader) - another MSX reader for JavaScript, powered by sweet.js
 
+- [mithrilify](https://github.com/sectore/mithrilify) Browserify transform for converting Mithril view templates
+
 - [mithril.sugarTags](https://github.com/jsguy/mithril.sugartags) Sugar'd tags for use with mithril views, much nicer and succinct compared to normal view definitions with the same benefits
+
+- [mithril-n](https://github.com/tomekwi/mithril-n) - pure DOM nodes in Mithril templates
+
+### Routing
+
+- [Mithril-Router](https://github.com/Nijikokun/mithril-router) - Django style router for Mithril.js
+- [Mithril-ui-router](https://github.com/kawan16/mithril-ui-router) - a state-based routing system for Mithril in a similar way than ui-router for Angular.js
+- [Moria](https://github.com/gitter-badger/moria) - a routing system for Mithril
+
+### Animation
+
+- [mithril.animate](http://jsguy.github.io/mithril.animate/) A tiny library that allows you to declaratively bind CSS3 transition and transform animations to your Mithril elements via model properties. *UPDATE:* Now it's easier to add animations, and I've added keyframe animations: http://jsguy.github.io/mithril.animate/#Using_a_keyframe_binding
+
+- [animator.js](https://gist.github.com/barneycarroll/c69fbe0786e37c941baf) A factory for decorating Mithril modules / views / elements with incoming and outgoing animations.
+
+### Custom Events
+
+- [Mithril-touch](https://gist.github.com/webcss/debc7b60451f2ad2af41) - handle touch and mouse events evenly with mithril. Supports tap, dbltap, taphold (longpress), swipeleft, swiperight, swipeup, swipedown.
+
+- [eventsMixin](https://gist.github.com/webcss/98fba43578c2954dd5cb#file-eventsmixin-js) - eventsMixin for Mithril for painfree cross component communication. Uses browser DOM events. Registered events are automatically removed on unload of component controller.
+
+### Testing
+
+- [mithril-query](https://github.com/StephanHoyer/mithril-query) A virtual dom querying library to make traversal of templates easier for testing.
+
+### Isomorphism
+
+- [mithril-node-render](https://github.com/StephanHoyer/mithril-node-render) A node renderer that converts mithril views to html on serverside
+
+- [misojs](https://github.com/jsguy/misojs): MIthril [iSOmorphic](https://groups.google.com/forum/#!topic/mithriljs/pxpj2MMIRYs) JavaScript framework
+
+- [Another attempt](https://github.com/Satyam/mithril-isomorphic) at making Mithril work both [on the client and the server](https://gist.github.com/StephanHoyer/bddccd9e159828867d2a)
 
 ### Components
 
 <a name="select"></a>
 - [simple select component](https://github.com/lhorie/mithril.js/issues/81) - a simple component that wraps around `<select>`
+
+<a name="table"></a>
+- [sm-table](https://github.com/pinguxx/sm-table) -- semantic-ui data table widget with optional [pagination](https://github.com/pinguxx/sm-pagination)
 
 - [mithril-components](https://github.com/eddyystop/mithril-components) - a library of components, mixins and patterns.
 
@@ -45,23 +91,10 @@ Here you will find a list of projects and code snippets created by Mithril users
 <a name="bidi"></a>
 - [mithril.bindings](https://github.com/jsguy/mithril.bindings) Succinct bi-directional bindings with pub/sub and the ability to create custom bindings.
 
-- [mithrilify](https://github.com/sectore/mithrilify) Browserify transform for converting Mithril view templates
-
-- [mithril.animate](http://jsguy.github.io/mithril.animate/) A tiny library that allows you to declaratively bind CSS3 transition and transform animations to your Mithril elements via model properties. *UPDATE:* Now it's easier to add animations, and I've added keyframe animations: http://jsguy.github.io/mithril.animate/#Using_a_keyframe_binding
-
-- [animator.js](https://gist.github.com/barneycarroll/c69fbe0786e37c941baf) A factory for decorating Mithril modules / views / elements with incoming and outgoing animations.
-
-- [mithril-query](https://github.com/StephanHoyer/mithril-query) A virtual dom querying library to make traversal of templates easier for testing.
-
-- [moria](https://github.com/gitter-badger/moria) - a routing system for Mithril
-
-- [Mithril.Elements](https://github.com/philtoms/mithril.elements) - composable custom element types for Mithril
-
-- [Mithril-touch](https://gist.github.com/webcss/debc7b60451f2ad2af41) - handle touch and mouse events evenly with mithril. Supports tap, dbltap, taphold (longpress), swipeleft, swiperight, swipeup, swipedown.
-
+<a name="firebase"></a>
 - [m.firebase](https://gist.github.com/webcss/5d59d15fb07204c7d732#file-m-firebase-js) - use firebase in conjunction with mithril.
 
-- [eventsMixin](https://gist.github.com/webcss/98fba43578c2954dd5cb#file-eventsmixin-js) - eventsMixin for Mithril for painfree cross component communication. Uses browser DOM events. Registered events are automatically removed on unload of component controller.
+- [Mithril.Elements](https://github.com/philtoms/mithril.elements) - composable custom element types for Mithril
 
 ## Projects
 
@@ -73,17 +106,10 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [lichess.org](https://github.com/ornicar/lila/tree/master/ui) The second most popular chess server. Uses 7 distinct mithril projects to handle playing, puzzles, analysis, tournaments, and more.
 
-- [mithril-node-render](https://github.com/StephanHoyer/mithril-node-render) A node renderer that converts mithril views to html on serverside
-
-- [mithril-hx](https://github.com/ciscoheat/mithril-hx) Mithril for the modern cross-platform language [Haxe](http://haxe.org).
-
 - Proposals for event delegation/capturing ([1](https://groups.google.com/d/msg/mithriljs/EHBD2cHDiY8/ZfsiLdXBYwUJ), [2](https://gist.github.com/barneycarroll/16cdf52722f6addbdcd9))
 
 - [Talk with Slides to fork](https://github.com/StephanHoyer/mithril-talk) to introduce mithril to you local meetup
 
-- [misojs](https://github.com/jsguy/misojs): MIthril [iSOmorphic](https://groups.google.com/forum/#!topic/mithriljs/pxpj2MMIRYs) JavaScript framework
-
-- [Another attempt](https://github.com/Satyam/mithril-isomorphic) at making Mithril work both [on the client and the server](https://gist.github.com/StephanHoyer/bddccd9e159828867d2a)
 
 - [A scroll-occluded](https://github.com/konsumer/mithril-occluded-media-list) bootstrap media-list example
 
@@ -91,15 +117,10 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [Helpers demo](http://jsbin.com/yabuwa/edit) for nesting components "functional style"
 
-- [sm-table](https://github.com/pinguxx/sm-table) -- semantic-ui data table widget with optional [pagination](https://github.com/pinguxx/sm-pagination)
 
 - [Myth player](https://github.com/altunyurt/myth-player) A simple html5 video player
 
 - [SchoolHouseRock](http://collegequest.js.org/) demo game built with Mithril in a week-end game jam by [Josh Galvin](https://github.com/JoshGalvin), source code can be found [here](https://github.com/SchoolHouseRock/CollegeQuest)
-
-- [Mithril-ui-router](https://github.com/kawan16/mithril-ui-router) - a state-based routing system for Mithril in a similar way than ui-router for Angular.js
-
-- [mithril-n](https://github.com/tomekwi/mithril-n) - pure DOM nodes in Mithril templates
 
 - [Mithril-translate](https://github.com/kawan16/mithril-translate) - i18n for your Mithril applications
 
