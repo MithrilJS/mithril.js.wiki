@@ -166,20 +166,6 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [Infinite Scroll](http://jsfiddle.net/7JNUy/1/)
 
-## Solutions to common problems
-
-- [POST with a CORS XHR](https://gist.github.com/barneycarroll/6836bdb13f00048f920b) - Avoid preflight OPTIONS conflicts
-
-- [onkeypress](https://gist.github.com/barneycarroll/31c1e305a37999a3473f) - onKey( 'enter', save ), etc
-
-- [Execute multiple functions where one is expected](https://gist.github.com/barneycarroll/6671463fbe593b2bd8a8) - Useful for event handling. See comments for use case.
-
-- [Simple router wrapper](https://gist.github.com/ArthurClemens/1b06a661c14bdb369f7c)
-
-- [Authentication with tokens](https://gitter.im/lhorie/mithril.js?at=553b5129dcf9be9c3da2b498)
-
-- [wildcard routes](https://gitter.im/lhorie/mithril.js?at=553bdd1763c55be30636a16b)
-
 ## Pro Tips
 
 - [Naming, wrapping m.request, wrapping a layout, coding style for controllers to avoid 'this'](https://codereview.stackexchange.com/questions/68447/basic-singlepage-blog-application/68465#68465?newreg=bbe617310ffb4c11b7ecb832a8d6d625) Leo comments on StackExchange
