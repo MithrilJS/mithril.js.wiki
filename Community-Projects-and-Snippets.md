@@ -192,6 +192,8 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [Finite State Machine (FSM)](https://gist.github.com/pelonpelon/aad56813a99946d64f38)
 
+- [Component inheritance](https://gist.github.com/pelonpelon/bd07b3b76ce70b580639)
+
 
 
 
