@@ -107,17 +107,21 @@ Here you will find a list of projects and code snippets created by Mithril users
 ### Miscellaneous
 
 <a name="di"></a>
-- [mithril-di](https://github.com/ilsenem/mithril-di) - a small utility tool to enable dependency injection ([usage example](https://github.com/ilsenem/mithril-todo))
+- [mithril-di](https://github.com/ilsenem/mithril-di) - a small utility tool to enable `dependency injection` ([usage example](https://github.com/ilsenem/mithril-todo))
 
 <a name="bidi"></a>
-- [mithril.bindings](https://github.com/jsguy/mithril.bindings) Succinct bi-directional bindings with pub/sub and the ability to create custom bindings.
+- [mithril.bindings](https://github.com/jsguy/mithril.bindings) Succinct `bi-directional bindings` with pub/sub and the ability to create custom bindings.
 
-- [bidi.js by Barney Carroll](https://gist.github.com/barneycarroll/5b027897c6f07f131609) Component with bi-directional bindings. Can be used as extension to Mithril view language by patching m() [bidi example](http://jsfiddle.net/barney/g3zudyd3/) Uses the modulator extension.
+- [PubSub mixin](https://gist.github.com/webcss/98fba43578c2954dd5cb#file-eventsmixin-js) - uses custom events
+
+- [bidi.js by Barney Carroll](https://gist.github.com/barneycarroll/5b027897c6f07f131609) Component with `bi-directional bindings`. Can be used as extension to Mithril view language by patching m() [bidi example](http://jsfiddle.net/barney/g3zudyd3/) Uses the modulator extension.
 
 <a name="firebase"></a>
-- [m.firebase](https://gist.github.com/webcss/5d59d15fb07204c7d732#file-m-firebase-js) - use firebase in conjunction with mithril.
+- [m.firebase](https://gist.github.com/webcss/5d59d15fb07204c7d732#file-m-firebase-js) - use `firebase` in conjunction with mithril.
 
 - [Mithril.Elements](https://github.com/philtoms/mithril.elements) - composable custom element types for Mithril
+
+- [Modulator](https://gist.github.com/barneycarroll/0e3c1b9811b47c012b13) - a light-touch API (with heavy internals) for auto-instantiating Mithril modules. Makes Mithril lifecycle management more user-friendly
 
 ## Community Projects
 
@@ -126,6 +130,8 @@ Here you will find a list of projects and code snippets created by Mithril users
 - [todomvc-mithril](https://github.com/jpmonette/todomvc-mithril) - an implementation of TodoMVC in Mithril
 
 - [TodoMVC.com](https://github.com/tastejs/todomvc/tree/gh-pages/examples/mithril) - not always up-to-date with the current version of Mithril, but worth a look.
+
+- [todomvc in livescript](https://github.com/farzher/mithril-livescript-todomvc) Possibly the smallest todomvc implementation
 
 - [chessground](https://github.com/ornicar/chessground) A featureful, multipurpose chess board UI with mobile support. To be used standalone, or as a mithril component.
 
