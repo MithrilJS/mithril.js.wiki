@@ -1,3 +1,7 @@
+#### Have a problem? First look over [the docs](http://lhorie.github.io/mithril-blog/), check the pertinent section of [the API](http://lhorie.github.io/mithril/mithril.html) and scour [Leo's excellent blog posts](http://lhorie.github.io/mithril-blog/) then come back here if you're still stuck.
+
+---
+
 - [POST with a CORS XHR](https://gist.github.com/barneycarroll/6836bdb13f00048f920b) - Avoid preflight OPTIONS conflicts
 
 - [onkeypress](https://gist.github.com/barneycarroll/31c1e305a37999a3473f) - onKey( 'enter', save ), etc
