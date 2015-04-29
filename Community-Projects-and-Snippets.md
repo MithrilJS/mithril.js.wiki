@@ -98,7 +98,7 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [mithril-bootstrap](https://github.com/ng-vu/mithril-bootstrap) - a lot of work has been done porting bootstrap to Mithril but the project is still in development.
 
-- [polythene](http://polythene.js.org/) - Polymer inspired modular implementation of Material Design
+- [Polythene](http://polythene.js.org/) - Polymer inspired modular implementation of Material Design
 
 - [mithril-modal](https://github.com/HumanDesign/mithril-modal) from Human Design
 
