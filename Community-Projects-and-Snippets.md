@@ -15,10 +15,11 @@ Here you will find a list of projects and code snippets created by Mithril users
   - [Dependency Injection](#di)
   - [Bi-directional bindings](#bidi)
   - [Firebase integration](#firebase)
-- [Projects](#projects)
+- [Community Projects](#community-projects)
 - [Proofs of concept](#proofs-of-concept)
 - [Pro Tips](#pro-tips)
-- [Quick Solutions](#quick-solutions)
+- [Solutions to common problems](#solutions-to-common-problems)
+  - many of these code snippets are Mithril agnostic
 - [Uncategorized](#uncategorized)
 
 ## Tools
@@ -153,7 +154,7 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [Todo list with Bootstrap Modals](http://jsbin.com/fatupozopa/12/edit?html,css,js,output)
 
-## Quick Solutions
+## Solutions to common problems
 
 - [POST with a CORS XHR](https://gist.github.com/barneycarroll/6836bdb13f00048f920b) - Avoid preflight OPTIONS conflicts
 
