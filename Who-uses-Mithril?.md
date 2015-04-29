@@ -8,7 +8,7 @@
 
 [RacingExtinction.com](http://RacingExtinction.com) - Racing Extinction is a documentary about the extinction of species by Oscar-winning director Louie Psihoyos, who directed the documentary The Cove. Racing Extinction premiered at the 2015 Sundance Film Festival
 
-[Melpa.org](http://melpa.org/#/) - Milkypostman's Emacs Lisp Package Archive
+[Melpa.org](http://melpa.org/#/) - Milkypostman's Emacs Lisp Package Archive is an early adopter that ported its codebase from Angular to Mithril
 
 [Klick.com](https://genome.klick.com) - Klick is the largest digital pharma marketing agency in North America. It uses Mithril in its intranet system, [Genome](https://www.klick.com/health/announcements/klick-health-intranet-named-one-of-worlds-top-10-for-2015/)
 
