@@ -1,1 +1,4 @@
-Welcome to the mithril.js wiki!
+## Welcome to the Mithril wiki!
+
+Here you will find links to useful resources, tools and projects that use Mithril
+
