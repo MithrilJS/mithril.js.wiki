@@ -74,7 +74,9 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 ### Isomorphism
 
-- [mithril-node-render](https://github.com/StephanHoyer/mithril-node-render) A node renderer that converts mithril views to html on serverside
+- [mithril-node-render](https://github.com/StephanHoyer/mithril-node-render) A node renderer that converts mithril views to html on serverside ([example usage](https://github.com/StephanHoyer/mithril-isomorphic-example))
+
+- [mithril-
 
 - [misojs](https://github.com/jsguy/misojs): MIthril [iSOmorphic](https://groups.google.com/forum/#!topic/mithriljs/pxpj2MMIRYs) JavaScript framework
 
@@ -133,10 +135,14 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [A scroll-occluded](https://github.com/konsumer/mithril-occluded-media-list) bootstrap media-list example
 
-- [carousel (sliding pages)](http://jsfiddle.net/5qtus3rv/) animator function called on every route change
+- [carousel (sliding pages)](http://jsfiddle.net/barney/zc0kjk0L/) animator function called on every route change
 
 - Examples of common header and footer, different content determined by route changes
  ([1](http://jsfiddle.net/barney/7j4xgeye/), [2](http://jsfiddle.net/7j4xgeye/72/))
+
+- [Animated page flipping](http://jsfiddle.net/tinchoz49/up27xn2v/6/) using velocity.js
+
+- [Video chooser/player](http://jsfiddle.net/up2nv7Lm/) font-awesome, bootstrap, velocity, fastclick
 
 ## Pro Tips
 
