@@ -96,6 +96,8 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [mithril-bootstrap](https://github.com/ng-vu/mithril-bootstrap) - a lot of work has been done porting bootstrap to Mithril but the project is still in development.
 
+- [carousel (sliding pages)](http://jsfiddle.net/5qtus3rv/)
+
 ### Miscellaneous
 
 <a name="di"></a>
@@ -134,7 +136,8 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [A scroll-occluded](https://github.com/konsumer/mithril-occluded-media-list) bootstrap media-list example
 
-- [Apps with common header and footer][1](http://jsfiddle.net/barney/7j4xgeye/), [2](http://jsfiddle.net/7j4xgeye/72/) different content determined by route changes
+- Apps with common header and footer, different content determined by route changes
+ ([1](http://jsfiddle.net/barney/7j4xgeye/), [2](http://jsfiddle.net/7j4xgeye/72/))
 
 ## Pro Tips
 
