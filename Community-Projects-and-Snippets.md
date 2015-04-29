@@ -18,6 +18,7 @@ Here you will find a list of projects and code snippets created by Mithril users
 - [Projects](#projects)
 - [Proofs of concept](#proofs-of-concept)
 - [Pro Tips](#pro-tips)
+- [Quick Solutions](#quick-solutions)
 - [Uncategorized](#uncategorized)
 
 ## Tools
@@ -115,7 +116,7 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [Mithril.Elements](https://github.com/philtoms/mithril.elements) - composable custom element types for Mithril
 
-## Projects
+## Community Projects
 
 - [kyill-thrill](https://github.com/eiriksm/kyll-thrill) - a small single-request blog tool that uses Jekyll and Mithril
 
@@ -152,6 +153,12 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [Todo list with Bootstrap Modals](http://jsbin.com/fatupozopa/12/edit?html,css,js,output)
 
+## Quick Solutions
+
+- [POST with a CORS XHR](https://gist.github.com/barneycarroll/6836bdb13f00048f920b) - Avoid preflight OPTIONS conflicts
+
+- [onkeypress](https://gist.github.com/barneycarroll/31c1e305a37999a3473f) - onKey( 'enter', save ), etc
+
 ## Pro Tips
 
 - [Naming, wrapping m.request, wrapping a layout, coding style for controllers to avoid 'this'](https://codereview.stackexchange.com/questions/68447/basic-singlepage-blog-application/68465#68465?newreg=bbe617310ffb4c11b7ecb832a8d6d625) Leo comments on StackExchange
@@ -165,9 +172,5 @@ Here you will find a list of projects and code snippets created by Mithril users
 - Proposals for event delegation/capturing ([1](https://groups.google.com/d/msg/mithriljs/EHBD2cHDiY8/ZfsiLdXBYwUJ), [2](https://gist.github.com/barneycarroll/16cdf52722f6addbdcd9))
 
 - [SVG icon example](https://www.snip2code.com/Snippet/196199/SVG-Icons-with-mithril-js) - Read about [SVG in the documetation](http://lhorie.github.io/mithril/mithril.html#svg)
-
-- [POST with a CORS XHR](https://gist.github.com/barneycarroll/6836bdb13f00048f920b) - Avoid preflight OPTIONS conflicts
-
-- [onkeypress](https://gist.github.com/barneycarroll/31c1e305a37999a3473f) - onKey( 'enter', save ), etc
 
 
