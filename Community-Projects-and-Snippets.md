@@ -1,10 +1,18 @@
 Here you will find a list of projects and code snippets created by Mithril users. Feel free to contribute.
 
-## Projects
+- [Tools](#tools)
+  - [Starter Kits](#starter-kits)
+  - [Templating](#Templating)
+  - [Components](#components)
+    - [Select](#select)
+  - [Miscellaneous](#miscellaneous)
+    - [Dependency Injection](#di)
+    - [Bi-directional bindings](#bidi)
+- [Projects](#projects)
 
-- [MSX](https://github.com/insin/msx) - React-based preprocessor that allows Mithril templates to be written with HTML syntax (e.g. `<div></div>` instead of `m("div")`)
+## Tools
 
-- [msx-reader](https://github.com/sdemjanenko/msx-reader) - another MSX reader for JavaScript, powered by sweet.js
+### Starter Kits
 
 - [mithril-rails](https://github.com/mrsweaters/mithril-rails) - a Rails gem that includes MSX
 
@@ -12,31 +20,54 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [another mithril boilerplate](https://github.com/ng-vu/mithril-boilerplate) - Another setup to get up and running with Mithril in NodeJS. Includes MSX, LESS and Bootstrap.
 
-- [kyill-thrill](https://github.com/eiriksm/kyll-thrill) - a small single-request blog tool that uses Jekyll and Mithril
-
-- [mithril-di](https://github.com/ilsenem/mithril-di) - a small utility tool to enable dependency injection ([usage example](https://github.com/ilsenem/mithril-todo))
-
-- [simple select component](https://github.com/lhorie/mithril.js/issues/81) - a simple component that wraps around `<select>`
-
-- [todomvc-mithril](https://github.com/jpmonette/todomvc-mithril) - an implementation of TodoMVC in Mithril
-
-- [mithril-components](https://github.com/eddyystop/mithril-components) - a library of components, mixins and patterns.
-
-- [mithrilify](https://github.com/sectore/mithrilify) Browserify transform for converting Mithril view templates
-
 - [mithril coffee starter](https://github.com/Whoaa512/mithril-coffee-gulp-seed) Basic setup for Mithril with CoffeeScript, Browserify, LESS, and Bootstrap out of the box.
+
+### Templating
+
+- [MSX](https://github.com/insin/msx) - React-based preprocessor that allows Mithril templates to be written with HTML syntax (e.g. `<div></div>` instead of `m("div")`)
+
+- [msx-reader](https://github.com/sdemjanenko/msx-reader) - another MSX reader for JavaScript, powered by sweet.js
 
 - [mithril.sugarTags](https://github.com/jsguy/mithril.sugartags) Sugar'd tags for use with mithril views, much nicer and succinct compared to normal view definitions with the same benefits
 
-- [propify an external promise](https://github.com/lhorie/mithril.js/pull/197#issuecomment-52124412) Mithril `thenables` (promise-like objects) are also [`prop` getters setters](https://github.com/lhorie/mithril.js/issues/1#issuecomment-38013993). `propify(promise)` wraps a non-Mithil promise (Bluebird, Q, you name it...) into an augmented `prop`.
+### Components
 
+<a name="select"></a>
+- [simple select component](https://github.com/lhorie/mithril.js/issues/81) - a simple component that wraps around `<select>`
+
+- [mithril-components](https://github.com/eddyystop/mithril-components) - a library of components, mixins and patterns.
+
+### Miscellaneous
+
+<a name="di"></a>
+- [mithril-di](https://github.com/ilsenem/mithril-di) - a small utility tool to enable dependency injection ([usage example](https://github.com/ilsenem/mithril-todo))
+
+<a name="bidi"></a>
 - [mithril.bindings](https://github.com/jsguy/mithril.bindings) Succinct bi-directional bindings with pub/sub and the ability to create custom bindings.
+
+- [mithrilify](https://github.com/sectore/mithrilify) Browserify transform for converting Mithril view templates
 
 - [mithril.animate](http://jsguy.github.io/mithril.animate/) A tiny library that allows you to declaratively bind CSS3 transition and transform animations to your Mithril elements via model properties. *UPDATE:* Now it's easier to add animations, and I've added keyframe animations: http://jsguy.github.io/mithril.animate/#Using_a_keyframe_binding
 
 - [animator.js](https://gist.github.com/barneycarroll/c69fbe0786e37c941baf) A factory for decorating Mithril modules / views / elements with incoming and outgoing animations.
 
 - [mithril-query](https://github.com/StephanHoyer/mithril-query) A virtual dom querying library to make traversal of templates easier for testing.
+
+- [moria](https://github.com/gitter-badger/moria) - a routing system for Mithril
+
+- [Mithril.Elements](https://github.com/philtoms/mithril.elements) - composable custom element types for Mithril
+
+- [Mithril-touch](https://gist.github.com/webcss/debc7b60451f2ad2af41) - handle touch and mouse events evenly with mithril. Supports tap, dbltap, taphold (longpress), swipeleft, swiperight, swipeup, swipedown.
+
+- [m.firebase](https://gist.github.com/webcss/5d59d15fb07204c7d732#file-m-firebase-js) - use firebase in conjunction with mithril.
+
+- [eventsMixin](https://gist.github.com/webcss/98fba43578c2954dd5cb#file-eventsmixin-js) - eventsMixin for Mithril for painfree cross component communication. Uses browser DOM events. Registered events are automatically removed on unload of component controller.
+
+## Projects
+
+- [kyill-thrill](https://github.com/eiriksm/kyll-thrill) - a small single-request blog tool that uses Jekyll and Mithril
+
+- [todomvc-mithril](https://github.com/jpmonette/todomvc-mithril) - an implementation of TodoMVC in Mithril
 
 - [chessground](https://github.com/ornicar/chessground) A featureful, multipurpose chess board UI with mobile support. To be used standalone, or as a mithril component.
 
@@ -46,17 +77,7 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [mithril-hx](https://github.com/ciscoheat/mithril-hx) Mithril for the modern cross-platform language [Haxe](http://haxe.org).
 
-- [moria](https://github.com/gitter-badger/moria) - a routing system for Mithril
-
-- [Mithril.Elements](https://github.com/philtoms/mithril.elements) - composable custom element types for Mithril
-
 - Proposals for event delegation/capturing ([1](https://groups.google.com/d/msg/mithriljs/EHBD2cHDiY8/ZfsiLdXBYwUJ), [2](https://gist.github.com/barneycarroll/16cdf52722f6addbdcd9))
-
-- [Mithril-touch](https://gist.github.com/webcss/debc7b60451f2ad2af41) - handle touch and mouse events evenly with mithril. Supports tap, dbltap, taphold (longpress), swipeleft, swiperight, swipeup, swipedown.
-
-- [m.firebase](https://gist.github.com/webcss/5d59d15fb07204c7d732#file-m-firebase-js) - use firebase in conjunction with mithril.
-
-- [eventsMixin](https://gist.github.com/webcss/98fba43578c2954dd5cb#file-eventsmixin-js) - eventsMixin for Mithril for painfree cross component communication. Uses browser DOM events. Registered events are automatically removed on unload of component controller.
 
 - [Talk with Slides to fork](https://github.com/StephanHoyer/mithril-talk) to introduce mithril to you local meetup
 
