@@ -8,6 +8,7 @@ Here you will find a list of projects and code snippets created by Mithril users
   - [Custom events](#custom-events)
   - [Testing](#testing)
   - [Isomorphism](#isomorphism)
+  - [I18N](#i18n)
   - [Components](#components)
     - [Select](#select)
     - [Data Table](#table)
@@ -48,6 +49,7 @@ Here you will find a list of projects and code snippets created by Mithril users
 - [Mithril-Router](https://github.com/Nijikokun/mithril-router) - Django style router for Mithril.js
 - [Mithril-ui-router](https://github.com/kawan16/mithril-ui-router) - a state-based routing system for Mithril in a similar way than ui-router for Angular.js
 - [Moria](https://github.com/gitter-badger/moria) - a routing system for Mithril
+- [Very simple router wrapper](https://gist.github.com/ArthurClemens/1b06a661c14bdb369f7c) to perform some action on route changes, for example call analytics
 
 ### Animation
 
@@ -72,6 +74,10 @@ Here you will find a list of projects and code snippets created by Mithril users
 - [misojs](https://github.com/jsguy/misojs): MIthril [iSOmorphic](https://groups.google.com/forum/#!topic/mithriljs/pxpj2MMIRYs) JavaScript framework
 
 - [Another attempt](https://github.com/Satyam/mithril-isomorphic) at making Mithril work both [on the client and the server](https://gist.github.com/StephanHoyer/bddccd9e159828867d2a)
+
+### I18N
+
+- [Mithril-translate](https://github.com/kawan16/mithril-translate) - i18n for your Mithril applications
 
 ### Components
 
@@ -106,28 +112,22 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [lichess.org](https://github.com/ornicar/lila/tree/master/ui) The second most popular chess server. Uses 7 distinct mithril projects to handle playing, puzzles, analysis, tournaments, and more.
 
-- Proposals for event delegation/capturing ([1](https://groups.google.com/d/msg/mithriljs/EHBD2cHDiY8/ZfsiLdXBYwUJ), [2](https://gist.github.com/barneycarroll/16cdf52722f6addbdcd9))
-
-- [Talk with Slides to fork](https://github.com/StephanHoyer/mithril-talk) to introduce mithril to you local meetup
-
-
-- [A scroll-occluded](https://github.com/konsumer/mithril-occluded-media-list) bootstrap media-list example
-
-- [Multi-tenancy example](http://stackoverflow.com/questions/28613387/mithril-redraw-only-1-module/28631127#28631127) -- running  multiple independently rendered modules
-
-- [Helpers demo](http://jsbin.com/yabuwa/edit) for nesting components "functional style"
-
-
 - [Myth player](https://github.com/altunyurt/myth-player) A simple html5 video player
 
 - [SchoolHouseRock](http://collegequest.js.org/) demo game built with Mithril in a week-end game jam by [Josh Galvin](https://github.com/JoshGalvin), source code can be found [here](https://github.com/SchoolHouseRock/CollegeQuest)
 
-- [Mithril-translate](https://github.com/kawan16/mithril-translate) - i18n for your Mithril applications
 
-## Snippets
+## Proofs of concept
+
+- [Helpers demo](http://jsbin.com/yabuwa/edit) for nesting components "functional style"
+- [Multi-tenancy example](http://stackoverflow.com/questions/28613387/mithril-redraw-only-1-module/28631127#28631127) -- running  multiple independently rendered modules
+- [A scroll-occluded](https://github.com/konsumer/mithril-occluded-media-list) bootstrap media-list example
+
+## Uncategorized
 
 - Google Spreadsheet listing of [Gists/Components/helper](https://docs.google.com/spreadsheets/d/1ga0CL9WoOC5VZmVMVwGpmX260_fZZ7A6vUat91EJRiY/edit#gid=0) functions provided by Leo and the Mithril community
 
-## New snippets
+- [Talk with Slides to fork](https://github.com/StephanHoyer/mithril-talk) to introduce mithril to you local meetup
 
-- [Very simple router wrapper](https://gist.github.com/ArthurClemens/1b06a661c14bdb369f7c) to perform some action on route changes, for example call analytics
+- Proposals for event delegation/capturing ([1](https://groups.google.com/d/msg/mithriljs/EHBD2cHDiY8/ZfsiLdXBYwUJ), [2](https://gist.github.com/barneycarroll/16cdf52722f6addbdcd9))
+
