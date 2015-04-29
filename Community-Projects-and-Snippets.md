@@ -93,6 +93,8 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [mithril-components](https://github.com/eddyystop/mithril-components) - a library of components, mixins and patterns.
 
+- [mithril-bootstrap](https://github.com/ng-vu/mithril-bootstrap) - a lot of work has been done porting bootstrap to Mithril but the project is still in development.
+
 ### Miscellaneous
 
 <a name="di"></a>
@@ -131,6 +133,8 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [A scroll-occluded](https://github.com/konsumer/mithril-occluded-media-list) bootstrap media-list example
 
+- [App with common header and footer](http://jsfiddle.net/barney/7j4xgeye/)
+
 ## Uncategorized
 
 - Google Spreadsheet listing of [Gists/Components/helper](https://docs.google.com/spreadsheets/d/1ga0CL9WoOC5VZmVMVwGpmX260_fZZ7A6vUat91EJRiY/edit#gid=0) functions provided by Leo and the Mithril community
@@ -138,4 +142,6 @@ Here you will find a list of projects and code snippets created by Mithril users
 - [Talk with Slides to fork](https://github.com/StephanHoyer/mithril-talk) to introduce mithril to you local meetup
 
 - Proposals for event delegation/capturing ([1](https://groups.google.com/d/msg/mithriljs/EHBD2cHDiY8/ZfsiLdXBYwUJ), [2](https://gist.github.com/barneycarroll/16cdf52722f6addbdcd9))
+
+- [Leo comments on naming, wrapping m.request, wrapping a layout, coding style for controllers to avoid 'this'(https://codereview.stackexchange.com/questions/68447/basic-singlepage-blog-application/68465#68465?newreg=bbe617310ffb4c11b7ecb832a8d6d625)
 
