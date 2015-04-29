@@ -124,7 +124,9 @@ Here you will find a list of projects and code snippets created by Mithril users
 ## Proofs of concept
 
 - [Helpers demo](http://jsbin.com/yabuwa/edit) for nesting components "functional style"
+
 - [Multi-tenancy example](http://stackoverflow.com/questions/28613387/mithril-redraw-only-1-module/28631127#28631127) -- running  multiple independently rendered modules
+
 - [A scroll-occluded](https://github.com/konsumer/mithril-occluded-media-list) bootstrap media-list example
 
 ## Uncategorized
