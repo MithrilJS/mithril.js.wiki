@@ -96,8 +96,6 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [mithril-bootstrap](https://github.com/ng-vu/mithril-bootstrap) - a lot of work has been done porting bootstrap to Mithril but the project is still in development.
 
-- [carousel (sliding pages)](http://jsfiddle.net/5qtus3rv/)
-
 ### Miscellaneous
 
 <a name="di"></a>
@@ -127,7 +125,6 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [SchoolHouseRock](http://collegequest.js.org/) demo game built with Mithril in a week-end game jam by [Josh Galvin](https://github.com/JoshGalvin), source code can be found [here](https://github.com/SchoolHouseRock/CollegeQuest)
 
-
 ## Proofs of concept
 
 - [Helpers demo](http://jsbin.com/yabuwa/edit) for nesting components "functional style"
@@ -136,7 +133,9 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [A scroll-occluded](https://github.com/konsumer/mithril-occluded-media-list) bootstrap media-list example
 
-- Apps with common header and footer, different content determined by route changes
+- [carousel (sliding pages)](http://jsfiddle.net/5qtus3rv/) animator function called on every route change
+
+- Examples of common header and footer, different content determined by route changes
  ([1](http://jsfiddle.net/barney/7j4xgeye/), [2](http://jsfiddle.net/7j4xgeye/72/))
 
 ## Pro Tips
