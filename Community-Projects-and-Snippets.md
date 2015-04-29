@@ -98,6 +98,8 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [mithril-bootstrap](https://github.com/ng-vu/mithril-bootstrap) - a lot of work has been done porting bootstrap to Mithril but the project is still in development.
 
+- [polythene](http://polythene.js.org/) - Polymer inspired modular implementation of Material Design
+
 - [mithril-modal](https://github.com/HumanDesign/mithril-modal) from Human Design
 
 - [mithril-slider](https://github.com/HumanDesign/mithril-slider) from Human Design
@@ -162,6 +164,8 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [Todo list with Bootstrap Modals](http://jsbin.com/fatupozopa/12/edit?html,css,js,output)
 
+- [Infinite Scroll](http://jsfiddle.net/7JNUy/1/)
+
 ## Solutions to common problems
 
 - [POST with a CORS XHR](https://gist.github.com/barneycarroll/6836bdb13f00048f920b) - Avoid preflight OPTIONS conflicts
@@ -170,13 +174,15 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [Execute multiple functions where one is expected](https://gist.github.com/barneycarroll/6671463fbe593b2bd8a8) - Useful for event handling. See comments for use case.
 
+- [simple router wrapper](https://gist.github.com/ArthurClemens/1b06a661c14bdb369f7c)
+
 ## Pro Tips
 
 - [Naming, wrapping m.request, wrapping a layout, coding style for controllers to avoid 'this'](https://codereview.stackexchange.com/questions/68447/basic-singlepage-blog-application/68465#68465?newreg=bbe617310ffb4c11b7ecb832a8d6d625) Leo comments on StackExchange
 
 ## Uncategorized
 
-- Google Spreadsheet listing of [Gists/Components/helper](https://docs.google.com/spreadsheets/d/1ga0CL9WoOC5VZmVMVwGpmX260_fZZ7A6vUat91EJRiY/edit#gid=0) functions provided by Leo and the Mithril community
+- Google Spreadsheet listing of [Gists/Components/helper](https://docs.google.com/spreadsheets/d/1ga0CL9WoOC5VZmVMVwGpmX260_fZZ7A6vUat91EJRiY/edit#gid=0) functions provided by Leo and the Mithril community **Links from this spreadsheet have been incorporated into this document**
 
 - [Talk with Slides to fork](https://github.com/StephanHoyer/mithril-talk) to introduce mithril to you local meetup
 
