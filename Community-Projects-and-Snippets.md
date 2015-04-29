@@ -48,8 +48,11 @@ Here you will find a list of projects and code snippets created by Mithril users
 ### Routing
 
 - [Mithril-Router](https://github.com/Nijikokun/mithril-router) - Django style router for Mithril.js
+
 - [Mithril-ui-router](https://github.com/kawan16/mithril-ui-router) - a state-based routing system for Mithril in a similar way than ui-router for Angular.js
+
 - [Moria](https://github.com/gitter-badger/moria) - a routing system for Mithril
+
 - [Very simple router wrapper](https://gist.github.com/ArthurClemens/1b06a661c14bdb369f7c) to perform some action on route changes, for example call analytics
 
 ### Animation
