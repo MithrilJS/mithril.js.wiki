@@ -94,6 +94,8 @@ Here you will find a list of projects and code snippets created by Mithril users
 <a name="table"></a>
 - [sm-table](https://github.com/pinguxx/sm-table) -- semantic-ui data table widget with optional [pagination](https://github.com/pinguxx/sm-pagination)
 
+- [mithril-elements](https://github.com/philtoms/mithril-starter-kit) by Phil Toms, a Starter kit for building apps with Mithril custom element types with [demo](http://philtoms.github.io/mithril-starter-kit)
+
 - [mithril-components](https://github.com/eddyystop/mithril-components) - a library of components, mixins and patterns.
 
 - [mithril-bootstrap](https://github.com/ng-vu/mithril-bootstrap) - a lot of work has been done porting bootstrap to Mithril but the project is still in development.
@@ -183,7 +185,6 @@ Here you will find a list of projects and code snippets created by Mithril users
 - [Finite State Machine (FSM)](https://gist.github.com/pelonpelon/aad56813a99946d64f38)
 
 - [Component inheritance](https://gist.github.com/pelonpelon/bd07b3b76ce70b580639)
-
 
 
 
