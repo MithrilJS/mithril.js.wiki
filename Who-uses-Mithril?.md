@@ -1,5 +1,9 @@
 [Guild Wars 2](https://guildwars2.com) - Guild Wars 2
 
+[Mashape](http://mashape.com) - Mashape is rebuilding the frontend of apianalytics.com w/ Mithril
+
+[Apcera](http://Apcera) - Apcera
+
 [Lichess.org](http://Lichess.org) - a free online chess website (and mobile app). There's open source code available in its [Chessground](https://github.com/ornicar/chessground) chess board engine project, and [Lichobile](https://github.com/veloce/lichobile), the mobile app.
 
 [RacingExtinction.com](http://RacingExtinction.com) - Racing Extinction is a documentary about the extinction of species by Oscar-winning director Louie Psihoyos, who directed the documentary The Cove. Racing Extinction premiered at the 2015 Sundance Film Festival
@@ -9,3 +13,5 @@
 [Klick.com](https://genome.klick.com) - Klick is the largest digital pharma marketing agency in North America. It uses Mithril in its intranet system, [Genome](https://www.klick.com/health/announcements/klick-health-intranet-named-one-of-worlds-top-10-for-2015/)
 
 [RuneAudio.com](http://www.runeaudio.com/) - music player software for embedded hardware devices
+
+[KopaApp](https://github.com/kopa-app/kopa) - A lightweight Kanban tool for Github and Gitlab collaboration
