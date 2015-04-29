@@ -142,10 +142,13 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [Video chooser/player](http://jsfiddle.net/up2nv7Lm/) font-awesome, bootstrap, velocity, fastclick
 
+- [Tabs, jQuery integration](https://docs.google.com/spreadsheets/d/1UvihiFdKjKaEDE9NIWOwvYbb3XK9Ns3suRQCgTFzdRA/edit#gid=0) with some animation
+
+- [Todo list with Bootstrap Modals](http://jsbin.com/fatupozopa/12/edit?html,css,js,output)
+
 ## Pro Tips
 
 - [Naming, wrapping m.request, wrapping a layout, coding style for controllers to avoid 'this'](https://codereview.stackexchange.com/questions/68447/basic-singlepage-blog-application/68465#68465?newreg=bbe617310ffb4c11b7ecb832a8d6d625) Leo comments on StackExchange
-
 
 ## Uncategorized
 
