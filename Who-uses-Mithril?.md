@@ -2,6 +2,8 @@
 
 [Mashape](http://mashape.com) - Mashape is rebuilding the frontend of apianalytics.com w/ Mithril
 
+[Fusion TV](http://fusion.net/show/the-chris-gethard-show/) - The Chris Gethard Show website is a Mithril web app embedded into a Wordpress site
+
 [Apcera](http://Apcera) - Apcera
 
 [Lichess.org](http://Lichess.org) - a free online chess website (and mobile app). There's open source code available in its [Chessground](https://github.com/ornicar/chessground) chess board engine project, and [Lichobile](https://github.com/veloce/lichobile), the mobile app.
