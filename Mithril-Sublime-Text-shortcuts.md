@@ -26,3 +26,5 @@ Here is the code:
 }
 ````
 Happy coding!
+
+To get the latest version or use the Sublime package manager, head over [here](https://packagecontrol.io/packages/Mithrilizer)
