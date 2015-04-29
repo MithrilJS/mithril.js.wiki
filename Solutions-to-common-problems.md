@@ -8,4 +8,4 @@
 
 - [Authentication with tokens](https://gitter.im/lhorie/mithril.js?at=553b5129dcf9be9c3da2b498)
 
-- [wildcard routes](https://gitter.im/lhorie/mithril.js?at=553bdd1763c55be30636a16b)
+- [Wildcard routes](https://gitter.im/lhorie/mithril.js?at=553bdd1763c55be30636a16b)
