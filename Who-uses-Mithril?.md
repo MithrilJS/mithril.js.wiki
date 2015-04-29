@@ -1,4 +1,4 @@
-[Guild Wars 2](https://guildwars2.com) - Guild Wars 2
+[Guild Wars 2](https://guildwars2.com) - Guild Wars 2 is using Mithril to power its in-game marketplace
 
 [Mashape](http://mashape.com) - Mashape is rebuilding the frontend of apianalytics.com w/ Mithril
 
