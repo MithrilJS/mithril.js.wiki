@@ -18,8 +18,6 @@ Here you will find a list of projects and code snippets created by Mithril users
 - [Community Projects](#community-projects)
 - [Proofs of concept](#proofs-of-concept)
 - [Pro Tips](#pro-tips)
-- [Solutions to common problems](#solutions-to-common-problems)
-  - many of these code snippets are Mithril agnostic
 - [Uncategorized](#uncategorized)
 
 ## Tools
