@@ -134,7 +134,7 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [A scroll-occluded](https://github.com/konsumer/mithril-occluded-media-list) bootstrap media-list example
 
-- [App with common header and footer](http://jsfiddle.net/barney/7j4xgeye/) different content determined by route changes
+- [Apps with common header and footer][1](http://jsfiddle.net/barney/7j4xgeye/), [2](http://jsfiddle.net/7j4xgeye/72/) different content determined by route changes
 
 ## Pro Tips
 
