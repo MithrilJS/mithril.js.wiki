@@ -8,6 +8,6 @@
 [Mithril Home Page](http://lhorie.github.io/mithril/index.html)<br>
 [Getting Started](http://lhorie.github.io/mithril/getting-started.html)<br>
 [API](http://lhorie.github.io/mithril/mithril.html)<br>
-[Learn Mithril (blog)](http://lhorie.github.io/mithril-blog)<br>
+[Learn Mithril (Leo's blog)](http://lhorie.github.io/mithril-blog)<br>
 [The Mithril Community](http://lhorie.github.io/mithril/community.html)
 
