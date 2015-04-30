@@ -4,10 +4,12 @@
 
 ##### Did you build something with Mithril? Share it here!
 
-<br>
-[Mithril Home Page](http://lhorie.github.io/mithril/index.html)<br>
-[Getting Started](http://lhorie.github.io/mithril/getting-started.html)<br>
-[API](http://lhorie.github.io/mithril/mithril.html)<br>
-[Learn Mithril (Leo's blog)](http://lhorie.github.io/mithril-blog)<br>
-[The Mithril Community](http://lhorie.github.io/mithril/community.html)
+[Home](http://lhorie.github.io/mithril/index.html) | [Guide](http://lhorie.github.io/mithril/getting-started.html) | [API](http://lhorie.github.io/mithril/mithril.html) | [Learn Mithril](http://lhorie.github.io/mithril-blog) | [Community](http://lhorie.github.io/mithril/community.html)
+
+- [Community Projects and Snippets](./Community-Projects-and-Snippets)
+- [Developer Tools](./Developer-Tools)
+- [Solutions to Common Problems](./Solutions-to-Common-Problems)
+- [Tutorials](./Tutorials)
+- [Who Uses Mithril](./Who-Uses-Mithril)
+
 
