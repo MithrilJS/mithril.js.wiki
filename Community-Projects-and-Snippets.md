@@ -168,6 +168,8 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [Infinite Scroll](http://jsfiddle.net/7JNUy/1/) using innerHeight helper
 
+- [Basic app](http://plnkr.co/edit/e5dv97?p=preview) Well organized, well documented
+
 ## Pro Tips
 
 - [Naming, wrapping m.request, wrapping a layout, coding style for controllers to avoid 'this'](https://codereview.stackexchange.com/questions/68447/basic-singlepage-blog-application/68465#68465?newreg=bbe617310ffb4c11b7ecb832a8d6d625) Leo comments on StackExchange
