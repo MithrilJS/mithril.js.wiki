@@ -162,7 +162,7 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [Tabs, jQuery integration](https://docs.google.com/spreadsheets/d/1UvihiFdKjKaEDE9NIWOwvYbb3XK9Ns3suRQCgTFzdRA/edit#gid=0) with some animation
 
-- [Todo list with Bootstrap Modals](http://jsbin.com/fatupozopa/12/edit?html,css,js,output)
+- [Todo list with Bootstrap Modals](http://jsbin.com/fatupozopa/12/edit?html,css,js,output) 3 Modals with different updating content, use of radio.js, PubSub
 
 - [Infinite Scroll](http://jsfiddle.net/7JNUy/1/) using innerHeight helper
 
@@ -181,4 +181,3 @@ Here you will find a list of projects and code snippets created by Mithril users
 - [SVG icon example](https://www.snip2code.com/Snippet/196199/SVG-Icons-with-mithril-js) - Read about [SVG in the documetation](http://lhorie.github.io/mithril/mithril.html#svg)
 
 - [Finite State Machine (FSM)](https://gist.github.com/pelonpelon/aad56813a99946d64f38)
-
