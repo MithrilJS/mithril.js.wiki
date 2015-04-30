@@ -1,4 +1,4 @@
-#### Have a problem? First look over [the docs](http://lhorie.github.io/mithril-blog/), check the pertinent section of [the API](http://lhorie.github.io/mithril/mithril.html) and scour [Leo's excellent blog posts](http://lhorie.github.io/mithril-blog/). Then come back here if you're still stuck.
+**Have a problem? First look over [the docs](http://lhorie.github.io/mithril-blog/), check the pertinent section of [the API](http://lhorie.github.io/mithril/mithril.html) and scour [Leo's excellent blog posts](http://lhorie.github.io/mithril-blog/). Then come back here if you're still stuck.**
 
 ---
 
