@@ -104,10 +104,6 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [mithril-modal](https://github.com/HumanDesign/mithril-modal) from Human Design
 
-- [mithril-slider](https://github.com/HumanDesign/mithril-slider) from Human Design
-
-- [mithril-parallax](https://github.com/HumanDesign/mithril-parallax) from Human Design
-
 ### Miscellaneous
 
 <a name="di"></a>
