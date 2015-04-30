@@ -164,7 +164,7 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [Todo list with Bootstrap Modals](http://jsbin.com/fatupozopa/12/edit?html,css,js,output)
 
-- [Infinite Scroll](http://jsfiddle.net/7JNUy/1/)
+- [Infinite Scroll](http://jsfiddle.net/7JNUy/1/) using innerHeight helper
 
 ## Pro Tips
 
