@@ -13,3 +13,7 @@
 - [Authentication with tokens](https://gitter.im/lhorie/mithril.js?at=553b5129dcf9be9c3da2b498)
 
 - [Wildcard routes](https://gitter.im/lhorie/mithril.js?at=553bdd1763c55be30636a16b)
+
+- [Component inheritance](https://gist.github.com/pelonpelon/bd07b3b76ce70b580639)
+
+
