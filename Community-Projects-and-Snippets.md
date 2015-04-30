@@ -141,6 +141,8 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [SchoolHouseRock](http://collegequest.js.org/) demo game built with Mithril in a week-end game jam by [Josh Galvin](https://github.com/JoshGalvin), source code can be found [here](https://github.com/SchoolHouseRock/CollegeQuest)
 
+- [Captain Vocab](http://ludumdare.com/compo/ludum-dare-32/?action=preview&uid=2293) MMO demo game, defeat monsters by learning spanish vocabulary, that you can play [here](http://captainvocab.com/) and where you can see the source [here](https://github.com/denaje/captainvocab) 
+
 ## Proofs of concept
 
 - [Helpers demo](http://jsbin.com/yabuwa/edit) for nesting components "functional style"
