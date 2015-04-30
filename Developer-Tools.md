@@ -1,1 +1,1 @@
-- Sublime snippets - download the [sublime package](https://packagecontrol.io/packages/Mithrilizer) or the [json file](https://gist.github.com/Bondifrench/5fab0beeddb901ddcea1) to cut and paste
+- Sublime Text shortcuts - download the [sublime package](https://packagecontrol.io/packages/Mithrilizer) or the [json file](https://gist.github.com/Bondifrench/5fab0beeddb901ddcea1) to cut and paste
