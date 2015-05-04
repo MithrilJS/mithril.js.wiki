@@ -125,6 +125,8 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [Modulator](https://gist.github.com/barneycarroll/0e3c1b9811b47c012b13) - a light-touch API (with heavy internals) for auto-instantiating Mithril modules. Makes Mithril lifecycle management more user-friendly
 
+- [Superflux](https://github.com/dvcolgan/superflux), an opinionated model layer for Mithril based on Flux
+
 ## Community Projects
 
 - [kyill-thrill](https://github.com/eiriksm/kyll-thrill) - a small single-request blog tool that uses Jekyll and Mithril
