@@ -18,7 +18,7 @@ var LoadingExample = {
 }
 
 function usersView (ctrl) {
-  // If ctrl.users() is falsey, then the m.request has not completed yet.
+  // If ctrl.users() is empty, then the m.request has not completed yet.
   if (! ctrl.users()) {
     // This could be an animated ajax loader
     return m('p', "Loading...")
