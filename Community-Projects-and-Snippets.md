@@ -86,7 +86,7 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [Mithril-translate](https://github.com/kawan16/mithril-translate) - i18n for your Mithril applications
 
-- [translate.js](https://github.com/StephanHoyer/translate.js) - more powerful alternative
+- [translate.js](https://github.com/StephanHoyer/translate.js) - i18n translations with support for placeholders and multiple plural forms
 
 ### Components
 
