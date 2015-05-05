@@ -46,3 +46,5 @@
 - [Component inheritance](https://gist.github.com/pelonpelon/bd07b3b76ce70b580639)
 
 - [Different views](http://jsfiddle.net/537r54b5/7/) - Main showing 3 different views avoiding re-initialization of object and data
+
+- [Unicode, whitespace, and HTML entities in Mithril views](https://gist.github.com/pelonpelon/e4740d2337d4f81cd0f0) beyond the basic use of m.trust()
