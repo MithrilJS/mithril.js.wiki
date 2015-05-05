@@ -66,7 +66,7 @@ m.deferred.resolve = function (value) {
 }
 ```
 
-#### m.deferred.resolve
+#### m.deferred.reject
 
 This simple helper allows you to mock a rejected promise. Useful for mocking server responses.
 
