@@ -123,7 +123,7 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [Mithril.Elements](https://github.com/philtoms/mithril.elements) - composable custom element types for Mithril
 
-- [Modulator](https://gist.github.com/barneycarroll/0e3c1b9811b47c012b13) - a light-touch API (with heavy internals) for auto-instantiating Mithril modules. Makes Mithril lifecycle management more user-friendly
+- [Modulator](https://gist.github.com/barneycarroll/0e3c1b9811b47c012b13) - an alternative to `m.component` with a focus on precise controller identity, without mandating unique DOM elements per component
 
 - [Superflux](https://github.com/dvcolgan/superflux), an opinionated model layer for Mithril based on Flux
 
