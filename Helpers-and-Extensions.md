@@ -31,7 +31,7 @@ m.initComponent = function (component, options, content) {
 
 Example use:
 
-```
+```javascript
 var UserList = {
   controller: function () { ... }
   view: function () { ... }
