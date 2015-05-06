@@ -172,7 +172,7 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [Infinite Scroll](http://jsfiddle.net/7JNUy/1/) using innerHeight helper
 
-- [Basic app](http://plnkr.co/edit/e5dv97?p=preview) Well organized, well documented. Uses view-model, jQuery
+- [Basic app](http://plnkr.co/edit/e5dv97?p=preview) Well organized, well documented. Uses view-model, jQuery and lodash
 
 ## Pro Tips
 
