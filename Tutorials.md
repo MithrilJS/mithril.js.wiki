@@ -5,3 +5,5 @@
   - [Part 2 (nested components)](http://gilbert.ghost.io/mithril-js-tutorial-2/)
 
 - [Dave's guide to Mithril.js](http://ratfactor.com/daves-guide-to-mithril-js?/shire)
+
+- [Quick start guide for any node-based SPA with Mithril](http://jonatan.nilsson.is/quick-start-guide-for-any-node-based-spa-with-mithril/)
