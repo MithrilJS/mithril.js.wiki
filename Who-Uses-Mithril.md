@@ -2,6 +2,8 @@
 
 [Mashape](http://mashape.com) - Mashape is rebuilding the frontend of apianalytics.com w/ Mithril
 
+[Flarum](http://flarum.org) - Flarum used to Mithril to [replace its Ember-based frontend](http://tobyzerner.com/mithril/) and got noticeable performance and maintainability improvements
+
 [Fusion TV](http://fusion.net/show/the-chris-gethard-show/) - The Chris Gethard Show website is a Mithril web app embedded into a Wordpress site
 
 [Apcera](http://Apcera) - Apcera
