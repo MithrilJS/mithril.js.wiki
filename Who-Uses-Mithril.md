@@ -19,3 +19,5 @@
 [RuneAudio.com](http://www.runeaudio.com/) - music player software for embedded hardware devices
 
 [KopaApp](https://github.com/kopa-app/kopa) - A lightweight Kanban tool for Github and Gitlab collaboration
+
+[Mailchimp Sync plugin for Wordpress](https://wordpress.org/plugins/mailchimp-sync/)
