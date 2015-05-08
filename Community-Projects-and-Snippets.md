@@ -11,6 +11,7 @@ Here you will find a list of projects and code snippets created by Mithril users
 - [Components](#components)
   - [Select](#select)
   - [Data Table](#table)
+- [Storage](#storage)
 - [Miscellaneous](#miscellaneous)
   - [Dependency Injection](#di)
   - [Bi-directional bindings](#bidi)
@@ -105,6 +106,10 @@ Here you will find a list of projects and code snippets created by Mithril users
 - [Polythene](http://polythene.js.org/) - Polymer inspired modular implementation of Material Design
 
 - [mithril-modal](https://github.com/HumanDesign/mithril-modal) from Human Design
+
+### Storage
+
+- [Mithril-storage](https://github.com/kawan16/mithril-storage) - A storage library for your Mithril applications ( cookies , localStorage, sessionStorage, in-memory ). 
 
 ### Miscellaneous
 
