@@ -45,7 +45,7 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [mithrilify](https://github.com/sectore/mithrilify) Browserify transform for converting Mithril view templates
 
-- [mithril.sugarTags](https://github.com/jsguy/mithril.sugartags) Sugar'd tags for use with mithril views, much nicer and succinct compared to normal view definitions with the same benefits
+- [mithril.sugarTags](https://github.com/jsguy/mithril.sugartags) Sugar'd tags for use with Mithril views, much nicer and succinct compared to normal view definitions with the same benefits
 
 - [mithril-n](https://github.com/tomekwi/mithril-n) - pure DOM nodes in Mithril templates
 
@@ -67,17 +67,17 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 ### Custom Events
 
-- [Mithril-touch](https://gist.github.com/webcss/debc7b60451f2ad2af41) - handle touch and mouse events evenly with mithril. Supports tap, dbltap, taphold (longpress), swipeleft, swiperight, swipeup, swipedown.
+- [Mithril-touch](https://gist.github.com/webcss/debc7b60451f2ad2af41) - handle touch and mouse events evenly with Mithril. Supports tap, dbltap, taphold (longpress), swipeleft, swiperight, swipeup, swipedown.
 
-- [eventsMixin](https://gist.github.com/webcss/98fba43578c2954dd5cb#file-eventsmixin-js) - eventsMixin for Mithril for painfree cross component communication. Uses browser DOM events. Registered events are automatically removed on unload of component controller.
+- [eventsMixin](https://gist.github.com/webcss/98fba43578c2954dd5cb#file-eventsmixin-js) - eventsMixin for Mithril for pain-free cross-component communication. Uses browser DOM events. Registered events are automatically removed on unload of component controller.
 
 ### Testing
 
-- [mithril-query](https://github.com/StephanHoyer/mithril-query) A virtual dom querying library to make traversal of templates easier for testing.
+- [mithril-query](https://github.com/StephanHoyer/mithril-query) A virtual Dom querying library to make traversal of templates easier for testing.
 
 ### Isomorphism
 
-- [mithril-node-render](https://github.com/StephanHoyer/mithril-node-render) A node renderer that converts mithril views to html on serverside ([example usage](https://github.com/StephanHoyer/mithril-isomorphic-example))
+- [mithril-node-render](https://github.com/StephanHoyer/mithril-node-render) A node renderer that converts Mithril views to HTML on server side ([example usage](https://github.com/StephanHoyer/mithril-isomorphic-example))
 
 - [misojs](https://github.com/jsguy/misojs): MIthril [iSOmorphic](https://groups.google.com/forum/#!topic/mithriljs/pxpj2MMIRYs) JavaScript framework
 
@@ -109,7 +109,7 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 ### Storage
 
-- [Mithril-storage](https://github.com/kawan16/mithril-storage) - A storage library for your Mithril applications ( cookies , localStorage, sessionStorage, in-memory ). 
+- [Mithril-storage](https://github.com/kawan16/mithril-storage) - A storage library for your Mithril applications (cookies, localStorage, sessionStorage, in-memory). 
 
 ### Miscellaneous
 
@@ -124,7 +124,7 @@ Here you will find a list of projects and code snippets created by Mithril users
 - [bidi.js by Barney Carroll](https://gist.github.com/barneycarroll/5b027897c6f07f131609) Component with `bi-directional bindings`. Can be used as extension to Mithril view language by patching m() [bidi example](http://jsfiddle.net/barney/g3zudyd3/) Uses the modulator extension.
 
 <a name="firebase"></a>
-- [m.firebase](https://gist.github.com/webcss/5d59d15fb07204c7d732#file-m-firebase-js) - use `firebase` in conjunction with mithril.
+- [m.firebase](https://gist.github.com/webcss/5d59d15fb07204c7d732#file-m-firebase-js) - use `firebase` in conjunction with Mithril.
 
 - [Mithril.Elements](https://github.com/philtoms/mithril.elements) - composable custom element types for Mithril
 
@@ -142,7 +142,7 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [todomvc in livescript](https://github.com/farzher/mithril-livescript-todomvc) Possibly the smallest todomvc implementation
 
-- [chessground](https://github.com/ornicar/chessground) A featureful, multipurpose chess board UI with mobile support. To be used standalone, or as a mithril component.
+- [chessground](https://github.com/ornicar/chessground) A featureful, multipurpose chess board UI with mobile support. To be used standalone, or as a Mithril component.
 
 - [lichess.org](https://github.com/ornicar/lila/tree/master/ui) The second most popular chess server. Uses 7 distinct mithril projects to handle playing, puzzles, analysis, tournaments, and more.
 
@@ -150,7 +150,7 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [SchoolHouseRock](http://collegequest.js.org/) demo game built with Mithril in a week-end game jam by [Josh Galvin](https://github.com/JoshGalvin), source code can be found [here](https://github.com/SchoolHouseRock/CollegeQuest)
 
-- [Captain Vocab](http://ludumdare.com/compo/ludum-dare-32/?action=preview&uid=2293) MMO demo game, defeat monsters by learning spanish vocabulary, that you can play [here](http://captainvocab.com/) and where you can see the source [here](https://github.com/denaje/captainvocab) 
+- [Captain Vocab](http://ludumdare.com/compo/ludum-dare-32/?action=preview&uid=2293) MMO demo game, defeat monsters by learning Spanish vocabulary, that you can play [here](http://captainvocab.com/) and where you can see the source [here](https://github.com/denaje/captainvocab) 
 
 ## Proofs of concept
 
@@ -177,7 +177,7 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - [Infinite Scroll](http://jsfiddle.net/7JNUy/1/) using innerHeight helper
 
-- [Basic app](http://plnkr.co/edit/e5dv97?p=preview) Well organized, well documented. Uses view-model, jQuery and lodash
+- [Basic app with API call](http://plnkr.co/edit/e5dv97?p=preview) Well organized, well documented. Uses view-model and lodash
 
 ## Pro Tips
 
@@ -189,6 +189,6 @@ Here you will find a list of projects and code snippets created by Mithril users
 
 - Proposals for event delegation/capturing ([1](https://groups.google.com/d/msg/mithriljs/EHBD2cHDiY8/ZfsiLdXBYwUJ), [2](https://gist.github.com/barneycarroll/16cdf52722f6addbdcd9), [3](https://www.npmjs.com/package/delegated))
 
-- [SVG icon example](https://www.snip2code.com/Snippet/196199/SVG-Icons-with-mithril-js) - Read about [SVG in the documetation](http://lhorie.github.io/mithril/mithril.html#svg)
+- [SVG icon example](https://www.snip2code.com/Snippet/196199/SVG-Icons-with-mithril-js) - Read about [SVG in the documentation](http://lhorie.github.io/mithril/mithril.html#svg)
 
 - [Finite State Machine (FSM)](https://gist.github.com/pelonpelon/aad56813a99946d64f38)
