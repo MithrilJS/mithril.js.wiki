@@ -17,7 +17,6 @@
   - [Bi-directional bindings](#bidi)
   - [Firebase integration](#firebase)
 - [Example Applications](./Example-Applications)
-- [Proofs of concept](#proofs-of-concept)
 - [Pro Tips](#pro-tips)
 - [Uncategorized](#uncategorized)
 
@@ -114,28 +113,6 @@
 
 - [Superflux](https://github.com/dvcolgan/superflux), an opinionated model layer for Mithril based on Flux
 
-## Proofs of concept
-
-- [Helpers demo](http://jsbin.com/yabuwa/edit) for nesting components "functional style"
-
-- [A scroll-occluded](https://github.com/konsumer/mithril-occluded-media-list) bootstrap media-list example
-
-- [carousel (sliding pages)](http://jsfiddle.net/barney/zc0kjk0L/) animator function called on every route change
-
-- Examples of common header and footer, different content determined by route changes
- ([1](http://jsfiddle.net/barney/7j4xgeye/), [2](http://jsfiddle.net/7j4xgeye/72/))
-
-- [Animated page flipping](http://jsfiddle.net/tinchoz49/up27xn2v/6/) using velocity.js
-
-- [Video chooser/player](http://jsfiddle.net/up2nv7Lm/) font-awesome, bootstrap, velocity, fastclick
-
-- [Tabs, jQuery integration](http://jsfiddle.net/f29gn25u/) with some animation
-
-- [Todo list with Bootstrap Modals](http://jsbin.com/fatupozopa/12/edit?html,css,js,output) 3 Modals with different updating content, use of radio.js, PubSub
-
-- [Infinite Scroll](http://jsfiddle.net/7JNUy/1/) using innerHeight helper
-
-- [Basic app with API call](http://plnkr.co/edit/e5dv97?p=preview) Well organized, well documented. Uses view-model and lodash
 
 ## Pro Tips
 
