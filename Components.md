@@ -31,7 +31,7 @@
 
 - [Video chooser/player](http://jsfiddle.net/up2nv7Lm/) + example of paging a long list
 
-
+- [Bootstrap Modal](http://jsbin.com/fatupozopa/12/edit?html,css,js,output)
 
 ## Ready to Use
 
