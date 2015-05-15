@@ -10,5 +10,5 @@
 
 1. How can I add animation to my Mithril app?
 
-  * Leo wrote a blog post on this [here](http://lhorie.github.io/mithril-blog/velocity-animations-in-mithril.html).
+  * Leo wrote an article on integrating velocity.js [here](http://lhorie.github.io/mithril-blog/velocity-animations-in-mithril.html).
   * There are community projects dealing with animation [here](https://github.com/lhorie/mithril.js/wiki/Community-Projects-and-Snippets#animation).
