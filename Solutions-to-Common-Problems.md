@@ -49,4 +49,4 @@
 
 - [Unicode, whitespace, and HTML entities in Mithril views](https://gist.github.com/pelonpelon/e4740d2337d4f81cd0f0) - beyond the basic use of `m.trust()`
 
-- [Unique routes for page with/without overlay](http://jsbin.com/zutisu/3/edit?html,js,output)
+- [Unique routes for page with/without overlay](http://jsbin.com/zutisu/4/edit?html,js,output)
