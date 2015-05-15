@@ -1,5 +1,3 @@
-# Recipes and Snippets
-
 > LINKS to short useful bits of code, often found in gists or pastebins.
  
 ## Background AJAX Loading Indicator
