@@ -1,4 +1,4 @@
-**LINKS to Mithril components.** 
+**LINKS to Mithril component examples** 
   - Some of these code samples were developed with the old module pattern (pre 0.2.0). It shouldn't be difficult to convert them to the current component architecture.
 
 ***
