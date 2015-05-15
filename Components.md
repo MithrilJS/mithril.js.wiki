@@ -33,3 +33,4 @@
 
 - [A scroll-occluded bootstrap media-list example](https://github.com/konsumer/mithril-occluded-media-list)
 
+- [Video chooser/player](http://jsfiddle.net/up2nv7Lm/) + example of paging a long list
