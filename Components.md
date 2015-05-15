@@ -1,4 +1,4 @@
-LINKS to self contained, sharable Mithril components. 
+**LINKS to self contained, sharable Mithril components.** 
 
 ***
 
