@@ -7,6 +7,6 @@
 
 - [Dropdowns (select boxes)](https://gist.github.com/pelonpelon/2fd055ec190cb49e37f4)
 
-- Examples of common header and footer, different content determined by route changes
+- Common header and footer, different content determined by route changes
  ([1](http://jsfiddle.net/barney/7j4xgeye/), [2](http://jsfiddle.net/7j4xgeye/72/))
 
