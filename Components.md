@@ -18,3 +18,5 @@
 
 - [mithril-modal](https://github.com/HumanDesign/mithril-modal) from Human Design
 
+- [A scroll-occluded bootstrap media-list example](https://github.com/konsumer/mithril-occluded-media-list)
+
