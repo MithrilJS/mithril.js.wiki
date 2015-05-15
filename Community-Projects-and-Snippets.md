@@ -1,4 +1,4 @@
-Here you will find a list of projects and code snippets created by Mithril users. Feel free to contribute.
+**Here you will find a list of projects and code snippets created by Mithril users. Feel free to contribute.**
 
 ***
 
