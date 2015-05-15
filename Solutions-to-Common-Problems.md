@@ -53,3 +53,9 @@
 - [Unicode, whitespace, and HTML entities in Mithril views](https://gist.github.com/pelonpelon/e4740d2337d4f81cd0f0) - beyond the basic use of `m.trust()`
 
 - [Unique routes for page with/without overlay](http://jsbin.com/zutisu/4/edit?html,js,output)
+
+- [Multi-Tenancy example](https://gist.github.com/pelonpelon/46e7f61fc6ad78844710)
+
+- [Multi-tenancy with component support](https://gist.github.com/dhinesh03/4408820e78d14738f979) - running multiple independently rendered modules
+
+
