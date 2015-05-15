@@ -1,12 +1,12 @@
-**LINKS to self contained, sharable Mithril components.** 
+**LINKS to Mithril components.** 
 
 ***
 
-<a name="select"></a>
-- [simple select component](https://github.com/lhorie/mithril.js/issues/81) - a simple component that wraps around `<select>`
+- [Collections](#collections)
+- [Examples](#examples)
+- [Ready to Use](#ready)
 
-<a name="table"></a>
-- [sm-table](https://github.com/pinguxx/sm-table) -- semantic-ui data table widget with optional [pagination](https://github.com/pinguxx/sm-pagination)
+## Collections
 
 - [mithril-elements](https://github.com/philtoms/mithril-starter-kit) by Phil Toms, a Starter kit for building apps with Mithril custom element types with [demo](http://philtoms.github.io/mithril-starter-kit), uses an older version of Mithril, includes Accordion, Jumbotron, Tabset/Tabs, Modal, Use of Occlusion Scroller
 
@@ -15,6 +15,15 @@
 - [mithril-bootstrap](https://github.com/ng-vu/mithril-bootstrap) - a lot of work has been done porting bootstrap to Mithril but the project is still in development.
 
 - [Polythene](http://polythene.js.org/) - Polymer inspired modular implementation of Material Design
+
+
+## Examples
+
+- [sm-table](https://github.com/pinguxx/sm-table) -- semantic-ui data table widget with optional [pagination](https://github.com/pinguxx/sm-pagination)
+
+- [simple select component](https://github.com/lhorie/mithril.js/issues/81) - a simple component that wraps around 
+
+## Ready to Use
 
 - [mithril-modal](https://github.com/HumanDesign/mithril-modal) from Human Design
 
