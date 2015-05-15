@@ -129,7 +129,7 @@
 
 - [Video chooser/player](http://jsfiddle.net/up2nv7Lm/) font-awesome, bootstrap, velocity, fastclick
 
-- [Tabs, jQuery integration](https://docs.google.com/spreadsheets/d/1UvihiFdKjKaEDE9NIWOwvYbb3XK9Ns3suRQCgTFzdRA/edit#gid=0) with some animation
+- [Tabs, jQuery integration](http://jsfiddle.net/f29gn25u/) with some animation
 
 - [Todo list with Bootstrap Modals](http://jsbin.com/fatupozopa/12/edit?html,css,js,output) 3 Modals with different updating content, use of radio.js, PubSub
 
