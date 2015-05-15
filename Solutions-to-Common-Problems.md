@@ -58,4 +58,4 @@
 
 - [Multi-tenancy with component support](https://gist.github.com/dhinesh03/4408820e78d14738f979) - running multiple independently rendered modules
 
-
+- [Infinite Scroll](http://jsfiddle.net/7JNUy/1/)
