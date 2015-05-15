@@ -18,6 +18,7 @@
 - [Polythene](http://polythene.js.org/) - Polymer inspired modular implementation of Material Design
 
 
+
 ## Examples
 
 - [sm-table](https://github.com/pinguxx/sm-table) -- semantic-ui data table widget with optional [pagination](https://github.com/pinguxx/sm-pagination)
@@ -27,10 +28,13 @@
 - [Nested Components](http://jsbin.com/yabuwa/edit?html,js,output) - DEPRECATED. USE MODERN COMPONENTS
 
 - [Animated Page Flip](http://jsfiddle.net/tinchoz49/up27xn2v/6/) - with velocity.js
+
+- [Video chooser/player](http://jsfiddle.net/up2nv7Lm/) + example of paging a long list
+
+
+
 ## Ready to Use
 
 - [mithril-modal](https://github.com/HumanDesign/mithril-modal) from Human Design
 
 - [A scroll-occluded bootstrap media-list example](https://github.com/konsumer/mithril-occluded-media-list)
-
-- [Video chooser/player](http://jsfiddle.net/up2nv7Lm/) + example of paging a long list
