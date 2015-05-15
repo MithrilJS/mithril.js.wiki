@@ -13,3 +13,6 @@
   - Leo wrote an article on integrating velocity.js [here](http://lhorie.github.io/mithril-blog/velocity-animations-in-mithril.html).
   - There are community projects dealing with animation [here](https://github.com/lhorie/mithril.js/wiki/Community-Projects-and-Snippets#animation).
   - [Animated Page Flip](http://jsfiddle.net/tinchoz49/up27xn2v/6/)
+
+1. How do I fix this error: `"Please ensure the DOM element exists before rendering a template into it."`
+  - Try putting the script tag for the offending javascript as the last thing inside the body tag. 
