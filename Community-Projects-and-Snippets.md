@@ -118,10 +118,6 @@
 
 - [Helpers demo](http://jsbin.com/yabuwa/edit) for nesting components "functional style"
 
-- [Multi-tenancy example](http://stackoverflow.com/questions/28613387/mithril-redraw-only-1-module/28631127#28631127) - running multiple independently rendered modules
-
-- [Multi-tenancy with component support](https://gist.github.com/dhinesh03/4408820e78d14738f979)
-
 - [A scroll-occluded](https://github.com/konsumer/mithril-occluded-media-list) bootstrap media-list example
 
 - [carousel (sliding pages)](http://jsfiddle.net/barney/zc0kjk0L/) animator function called on every route change
