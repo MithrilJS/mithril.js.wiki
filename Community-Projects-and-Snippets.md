@@ -16,7 +16,7 @@
   - [Dependency Injection](#di)
   - [Bi-directional bindings](#bidi)
   - [Firebase integration](#firebase)
-- [Community Projects](#community-projects)
+- [Community Apps](#community-apps)
 - [Proofs of concept](#proofs-of-concept)
 - [Pro Tips](#pro-tips)
 - [Uncategorized](#uncategorized)
@@ -114,7 +114,7 @@
 
 - [Superflux](https://github.com/dvcolgan/superflux), an opinionated model layer for Mithril based on Flux
 
-## Community Projects
+## Community Apps
 
 - [kyill-thrill](https://github.com/eiriksm/kyll-thrill) - a small single-request blog tool that uses Jekyll and Mithril
 
