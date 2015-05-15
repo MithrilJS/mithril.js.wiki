@@ -24,6 +24,9 @@
 
 - [simple select component](https://github.com/lhorie/mithril.js/issues/81) - a simple component that wraps around 
 
+- [Nested Components](http://jsbin.com/yabuwa/edit?html,js,output) - DEPRECATED. USE MODERN COMPONENTS
+
+- [Animated Page Flip](http://jsfiddle.net/tinchoz49/up27xn2v/6/) - with velocity.js
 ## Ready to Use
 
 - [mithril-modal](https://github.com/HumanDesign/mithril-modal) from Human Design
