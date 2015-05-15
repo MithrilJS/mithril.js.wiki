@@ -1,8 +1,9 @@
-> LINKS to common coding difficulties (HOWTOs)
-***
-**Have a problem? First look over [the docs](http://lhorie.github.io/mithril-blog/), check the pertinent section of [the API](http://lhorie.github.io/mithril/mithril.html) and scour [Leo's excellent blog posts](http://lhorie.github.io/mithril-blog/). Then come back here if you're still stuck.**
+LINKS to common coding difficulties (HOWTOs)
 
----
+*Have a problem? First look over [the docs](http://lhorie.github.io/mithril-blog/), check the pertinent section of [the API](http://lhorie.github.io/mithril/mithril.html) and scour [Leo's excellent blog posts](http://lhorie.github.io/mithril-blog/). Then come back here if you're still stuck.*
+
+***
+
 **Most used helper functions and recipes from Leo on using Mithril efficiently from his [blog](http://lhorie.github.io/mithril-blog/):**
 - [Layout helper](http://lhorie.github.io/mithril-blog/better-templates-with-fp.html) - Using higher order functions to create sub-templates
 
