@@ -1,5 +1,7 @@
 Here you will find a list of projects and code snippets created by Mithril users. Feel free to contribute.
 
+***
+
 - [Starter Kits](#starter-kits)
 - [Templating](#templating)
 - [Routing](#routing)
