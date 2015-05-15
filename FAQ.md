@@ -18,4 +18,6 @@
   - Try putting the script tag for the offending javascript as the last thing inside the body tag. 
 
 1. Why doesn't my view render?
-  - The view function must return a virtual element, not an array of elements  `return m("div")` • ~~`return [m("div")]`~~
+  - The view function must return a virtual element, not an array of elements:
+<br>`return m("div")`
+<br>~~`return [m("div")]`~~
