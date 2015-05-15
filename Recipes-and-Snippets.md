@@ -1,4 +1,4 @@
-LINKS to short useful bits of code, often found in gists or pastebins.
+**LINKS to short useful bits of code, often found in gists or pastebins.**
 
 ***
 
