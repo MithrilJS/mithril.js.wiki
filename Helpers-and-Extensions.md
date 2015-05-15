@@ -1,5 +1,10 @@
+**A collection of extensions to vanilla Mithril that you might find useful.**
 
-A collection of extensions to vanilla Mithril that you might find useful.
+***
+
+- [View Helpers](#view-helpers)
+- [Component Helpers](#component-helpers)
+- [Network Extensions](#network-extensions)
 
 ## View Helpers
 
@@ -11,7 +16,7 @@ m.withValue = function (callback) {
 }
 ```
 
-## Component helpers
+## Component Helpers
 
 Helpers that deal with components.
 
@@ -50,7 +55,7 @@ var App = {
 }
 ```
 
-## Network extensions
+## Network Extensions
 
 Helpers that deal with AJAX requests and the like.
 
