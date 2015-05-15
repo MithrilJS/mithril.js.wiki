@@ -16,7 +16,7 @@
   - [Dependency Injection](#di)
   - [Bi-directional bindings](#bidi)
   - [Firebase integration](#firebase)
-- [Community Apps](./Working-Applications)
+- [Working Applications](./Working-Applications)
 - [Proofs of concept](#proofs-of-concept)
 - [Pro Tips](#pro-tips)
 - [Uncategorized](#uncategorized)
