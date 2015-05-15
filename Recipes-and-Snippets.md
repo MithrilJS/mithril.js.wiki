@@ -10,3 +10,5 @@
 - Common header and footer, different content determined by route changes
  ([1](http://jsfiddle.net/barney/7j4xgeye/), [2](http://jsfiddle.net/7j4xgeye/72/))
 
+- [Tabs, jQuery integration](http://jsfiddle.net/f29gn25u/) with some animation
+
