@@ -114,8 +114,6 @@
 
 - [Superflux](https://github.com/dvcolgan/superflux), an opinionated model layer for Mithril based on Flux
 
-## Community Apps
-
 ## Proofs of concept
 
 - [Helpers demo](http://jsbin.com/yabuwa/edit) for nesting components "functional style"
