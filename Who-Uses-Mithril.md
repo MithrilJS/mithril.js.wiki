@@ -1,5 +1,7 @@
 [Guild Wars 2](https://guildwars2.com) - Guild Wars 2 is using Mithril to power its in-game marketplace
 
+[IconFinder](http://iconfinder.com) - IconFinder uses Mithril for its more complex user interfaces, such as sales analytics.
+
 [Mashape](http://mashape.com) - Mashape is rebuilding the frontend of apianalytics.com w/ Mithril
 
 [Flarum.org](http://flarum.org) - Flarum - a new generation forum software - used to Mithril to [replace its Ember-based frontend](http://tobyzerner.com/mithril/) and got noticeable performance and maintainability improvements
