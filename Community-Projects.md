@@ -36,6 +36,8 @@
 
 - [mithril-quickstart](https://github.com/konsumer/mithril-quickstart) Quick start with NodeJs, Express, themable using bootswatch, authentication using JWT+bcrypt+mongodb and in-memory dev mongodb
 
+- [note-catapult](https://github.com/mindeavor/node-catapult) - A minimal starter project that includes express, browserify, and Mithril. Built for ease of extension for your own needs.
+
 ### Templating
 
 - [MSX](https://github.com/insin/msx) - React-based preprocessor that allows Mithril templates to be written with HTML syntax (e.g. `<div></div>` instead of `m("div")`)
