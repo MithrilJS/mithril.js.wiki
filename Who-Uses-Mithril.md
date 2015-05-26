@@ -6,6 +6,8 @@
 
 [Flarum.org](http://flarum.org) - Flarum - a new generation forum software - used to Mithril to [replace its Ember-based frontend](http://tobyzerner.com/mithril/) and got noticeable performance and maintainability improvements
 
+[Curate Science](http://www.curatescience.org.s3-website-us-east-1.amazonaws.com/#/login)
+
 [Fusion TV](http://fusion.net/show/the-chris-gethard-show/) - The Chris Gethard Show website is a Mithril web app embedded into a Wordpress site
 
 [Apcera](http://Apcera) - Apcera
