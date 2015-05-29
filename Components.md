@@ -33,6 +33,8 @@
 
 - [Bootstrap Modal](http://jsbin.com/fatupozopa/12/edit?html,css,js,output)
 
+- [Tooltips] (http://jsfiddle.net/up27xn2v/8/)
+
 ## Ready to Use
 
 - [mithril-modal](https://github.com/HumanDesign/mithril-modal) from Human Design
