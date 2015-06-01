@@ -12,3 +12,4 @@
 
 - [Tabs, jQuery integration](http://jsfiddle.net/f29gn25u/) with some animation
 
+- [Autocomplete](http://codepen.io/ericponto/pen/mJEyPL)
