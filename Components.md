@@ -33,7 +33,9 @@
 
 - [Bootstrap Modal](http://jsbin.com/fatupozopa/12/edit?html,css,js,output)
 
-- [Tooltips] (http://jsfiddle.net/up27xn2v/8/)
+- [Tooltips](http://jsfiddle.net/up27xn2v/8/)
+
+- [Autocomplete](http://codepen.io/ericponto/pen/mJEyPL)
 
 ## Ready to Use
 
