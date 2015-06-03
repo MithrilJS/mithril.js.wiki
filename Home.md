@@ -6,7 +6,7 @@
 
 [Main site](http://lhorie.github.io/mithril/index.html) | [Guide](http://lhorie.github.io/mithril/getting-started.html) | [API](http://lhorie.github.io/mithril/mithril.html) | [Learn Mithril](http://lhorie.github.io/mithril-blog) | [Community](http://lhorie.github.io/mithril/community.html)
 
-- [Community Projects](./Community-Projects-and-Snippets)
+- [Community Projects](./Community-Projects)
 - [Developer Tools](./Developer-Tools)
 - [Solutions to Common Problems](./Solutions-to-Common-Problems)
 - [Tutorials](./Tutorials)
