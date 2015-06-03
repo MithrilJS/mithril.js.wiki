@@ -10,6 +10,7 @@
 - [Developer Tools](./Developer-Tools)
 - [Solutions to Common Problems](./Solutions-to-Common-Problems)
 - [Tutorials](./Tutorials)
+- [Starter Kits](./Community-Projects#starter-kits)
 - [Who Uses Mithril](./Who-Uses-Mithril)
 - [FAQ](./FAQ)
 
