@@ -21,4 +21,4 @@
 
 - [Captain Vocab](http://ludumdare.com/compo/ludum-dare-32/?action=preview&uid=2293) MMO demo game, defeat monsters by learning Spanish vocabulary, that you can play [here](http://captainvocab.com/) and where you can see the source [here](https://github.com/denaje/captainvocab) 
 
-- [Github Who to Follow](http://plnkr.co/edit/e5dv97?p=preview) - Example of using public API
+- [Github Who to Follow](http://plnkr.co/edit/e5dv97?p=preview) - Example of using a public API
