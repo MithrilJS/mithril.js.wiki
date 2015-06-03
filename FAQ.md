@@ -18,12 +18,12 @@
 1. How do I fix this error: `"Please ensure the DOM element exists before rendering a template into it."`
   - Try putting the script tag for the offending javascript as the last thing inside the body tag. 
 
-1. What is a top-most component?
+1. <a name="what_is_a_top-most_component"></a>What is a top-most component?
   - A component that has no component ancestors (see [Why doesn't my component render?](#why_doesnt_my_component_render))
 
 1. <a name="why_doesnt_my_component_render"></a>Why doesn't my component render?
   - The component view function must return a virtual element, not an array of elements:
 <br>`return m("div")`
 <br>~~`return [m("div")]`~~
-  - Only a top-most component may return an array:
+  - Only a (top-most component)[#what_is_a_top-most_component] may return an array:
 <br>`App.view = function(){ return [ m("div"), m("div") ] }`
