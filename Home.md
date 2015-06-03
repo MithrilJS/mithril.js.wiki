@@ -11,6 +11,7 @@
 - [Solutions to Common Problems](./Solutions-to-Common-Problems)
 - [Tutorials](./Tutorials)
 - [Starter Kits](./Community-Projects#starter-kits)
+- [Example Applications](./Example-Applications) - apps to study and emulate
 - [Who Uses Mithril](./Who-Uses-Mithril)
 - [FAQ](./FAQ)
 
