@@ -25,5 +25,5 @@
   - The component view function must return a virtual element, not an array of elements:
 <br>`return m("div")`
 <br>~~`return [m("div")]`~~
-  - Only a (top-most component)[#what_is_a_top-most_component] may return an array:
+  - Only a [top-most component](#what_is_a_top-most_component) may return an array:
 <br>`App.view = function(){ return [ m("div"), m("div") ] }`
