@@ -18,7 +18,12 @@
 1. How do I fix this error: `"Please ensure the DOM element exists before rendering a template into it."`
   - Try putting the script tag for the offending javascript as the last thing inside the body tag. 
 
-1. Why doesn't my view render?
-  - The view function must return a virtual element, not an array of elements:
+1. What is a top-most component?
+  - A component that has not component ancestors (see [Why doesn't my component render?](#why_doesnt_my_component_render))
+
+1. <a name="why_doesnt_my_component_render"></a>Why doesn't my component render?
+  - The component view function must return a virtual element, not an array of elements:
 <br>`return m("div")`
 <br>~~`return [m("div")]`~~
+  - Only a top-most component may return an array:
+<br>`App.view = function(){ return [ m("div"), m("div") ] }`
