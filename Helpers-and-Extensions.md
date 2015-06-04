@@ -1,10 +1,11 @@
 **A collection of extensions to vanilla Mithril that you might find useful.**
 
-***
 
 - [View Helpers](#view-helpers)
 - [Component Helpers](#component-helpers)
 - [Network Extensions](#network-extensions)
+
+***
 
 ## View Helpers
 
