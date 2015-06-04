@@ -115,6 +115,7 @@
 
 - [Superflux](https://github.com/dvcolgan/superflux), an opinionated model layer for Mithril based on Flux
 
+- [Mithril Solr](https://github.com/PebbleRoad/mithril-solr) - A Front-end Interface to Solr
 
 ## Pro Tips
 
