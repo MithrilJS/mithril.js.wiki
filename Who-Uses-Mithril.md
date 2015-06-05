@@ -25,3 +25,6 @@
 [KopaApp](https://github.com/kopa-app/kopa) - A lightweight Kanban tool for Github and Gitlab collaboration
 
 [Mailchimp Sync plugin for Wordpress](https://wordpress.org/plugins/mailchimp-sync/)
+
+[Jarvis v2](https://github.com/martinp/jarvis2) - A dashboard framework designed to run on the Raspberry Pi. Featuring live-updating widgets using server-sent events. Can be easily extended to fit one's specific needs.
+Server-side framework written in Python and all the widgets are written with Mithril.
