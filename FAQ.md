@@ -26,3 +26,6 @@
 <br>~~`return [m("div")]`~~
   - Only a [top-most component](#what_is_a_top-most_component) may return an array:
 <br>`App.view = function(){ return [ m("div"), m("div") ] }`
+
+1. How do I (re)initialize all controllers in my app?
+  - `m.route( m.route() )`
