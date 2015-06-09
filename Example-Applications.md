@@ -25,3 +25,5 @@
 - [Github Who to Follow](http://plnkr.co/edit/e5dv97?p=preview) - Example of using a public API
 
 - [RSS Feed Reader](http://jsbin.com/didolo/2/edit?js,output) - Another Example of using a public API
+
+- [ListKit](https://github.com/ninive/listkit) - [DEMO](http://listkit.co/)
