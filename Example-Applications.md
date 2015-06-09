@@ -26,4 +26,4 @@
 
 - [RSS Feed Reader](http://jsbin.com/didolo/2/edit?js,output) - Another Example of using a public API
 
-- [ListKit on Github](https://github.com/ninive/listkit) -- [DEMO](http://listkit.co/)
+- [ListKit on Github](https://github.com/ninive/listkit) - Public list manager - [DEMO](http://listkit.co/)
