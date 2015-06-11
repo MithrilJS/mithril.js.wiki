@@ -17,3 +17,5 @@
 - [Cursor Position](http://jsbin.com/mevuvi/1/edit?js,output) - uses config
 
 - [Sort Routes Logically](https://gist.github.com/maranomynet/b3070a9aa08219566508) 
+
+- [Infinite Scroll](http://jsfiddle.net/7JNUy/1/)
