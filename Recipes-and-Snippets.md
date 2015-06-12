@@ -21,3 +21,5 @@
 - [Infinite Scroll](http://jsfiddle.net/7JNUy/1/)
 
 - [Persist controller between route changes](http://jsbin.com/jehumo/4/edit)
+
+- [Loading... spinner](http://jsbin.com/zuwime/1/edit?js,output)
