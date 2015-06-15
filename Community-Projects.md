@@ -16,6 +16,7 @@
   - [Dependency Injection](#di)
   - [Bi-directional bindings](#bidi)
   - [Firebase integration](#firebase)
+  - [Infinite Scroll](#infinite)
 - [Example Applications](./Example-Applications)
 - [Pro Tips](#pro-tips)
 - [Uncategorized](#uncategorized)
@@ -116,6 +117,9 @@
 - [Superflux](https://github.com/dvcolgan/superflux), an opinionated model layer for Mithril based on Flux
 
 - [Mithril Solr](https://github.com/PebbleRoad/mithril-solr) - A Front-end Interface to Solr
+
+<a name="infinite"></a>
+- [Infinite Scroll](https://github.com/ArthurClemens/mithril-infinite) - Infinite scroll for Mithril
 
 ## Pro Tips
 
