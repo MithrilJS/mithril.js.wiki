@@ -13,7 +13,7 @@
 
 - [Dropdowns (select boxes)](https://gist.github.com/pelonpelon/2fd055ec190cb49e37f4)
 
-- [FLUX for Mithril](https://gist.github.com/MattMcFarland/25fb4f0241530d2f421a)
+- [FLUX for Mithril](https://gist.github.com/MattMcFarland/25fb4f0241530d2f421a) - mini howto guide
 
 - [Infinite Scroll](http://jsfiddle.net/7JNUy/1/)
 
