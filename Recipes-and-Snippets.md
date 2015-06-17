@@ -15,11 +15,12 @@
 
 - [FLUX for Mithril](https://gist.github.com/MattMcFarland/25fb4f0241530d2f421a)
 
-- [Loading... spinner](http://jsbin.com/zuwime/1/edit?js,output)
-
 - [Infinite Scroll](http://jsfiddle.net/7JNUy/1/)
+
+- [Loading... spinner](http://jsbin.com/zuwime/1/edit?js,output)
 
 - [Persist controller between route changes](http://jsbin.com/jehumo/4/edit)
 
 - [Sort Routes Logically](https://gist.github.com/maranomynet/b3070a9aa08219566508) 
+
 - [Tabs, jQuery integration](http://jsfiddle.net/f29gn25u/) with some animation
