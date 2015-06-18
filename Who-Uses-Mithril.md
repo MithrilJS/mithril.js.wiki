@@ -32,3 +32,5 @@
 Server-side framework written in Python and all the widgets are written with Mithril.
 
 [ListKit](http://listkit.co/) - Public list share - [Github](https://github.com/ninive/listkit)
+
+[EquityEats](https://www.equityeats.com) - equity crowdfunding platform for restaurants and bars.
