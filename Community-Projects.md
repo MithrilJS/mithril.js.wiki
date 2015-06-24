@@ -117,7 +117,7 @@
 - [Superflux](https://github.com/dvcolgan/superflux), an opinionated model layer for Mithril based on Flux
 
 - [Mithril Solr](https://github.com/PebbleRoad/mithril-solr) - A Front-end Interface to Solr
-- [Mithril Pagination](https://github.com/PebbleRoad/mithril-paginate) - A Pagination component
+- [Mithril Pagination](https://github.com/PebbleRoad/mithril.paginate) - A Pagination component
 
 <a name="infinite"></a>
 - [Infinite Scroll](https://github.com/ArthurClemens/mithril-infinite) - Infinite scroll for Mithril
