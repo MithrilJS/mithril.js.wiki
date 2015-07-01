@@ -28,3 +28,5 @@
 - [Mithril instance in an iFrame](https://github.com/lhorie/mithril.js/issues/698#issuecomment-116659355) - uses m.deps
 
 - [Mithril ES6 Components](https://gist.github.com/tobscure/da3ddbadbc8c20891bb3) - gist using ES6 classes
+
+- [Access controller instance from outer scope](http://jsbin.com/besicu/6/edit?html,js,output)
