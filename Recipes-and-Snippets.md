@@ -25,6 +25,6 @@
 
 - [Tabs, jQuery integration](http://jsfiddle.net/f29gn25u/) with some animation
 
-- [Mithril instance in an iFrame](https://github.com/lhorie/mithril.js/issues/698#issuecomment-116659355)
+- [Mithril instance in an iFrame](https://github.com/lhorie/mithril.js/issues/698#issuecomment-116659355) - uses m.deps
 
 - [Mithril ES6 Components](https://gist.github.com/tobscure/da3ddbadbc8c20891bb3) - gist using ES6 classes
