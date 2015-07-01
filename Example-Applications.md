@@ -27,3 +27,5 @@
 - [RSS Feed Reader](http://jsbin.com/didolo/2/edit?js,output) - Another Example of using a public API
 
 - [ListKit on Github](https://github.com/ninive/listkit) - Public list manager - [DEMO](http://listkit.co/)
+
+- [Mithril/Haxe webshop](http://ciscoheat.github.io/webshop) - An simple online shopping demo site, written in [Haxe](http://haxe.org) (a js transpiler) and Mithril. Source code linked.
