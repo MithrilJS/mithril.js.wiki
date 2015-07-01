@@ -24,3 +24,5 @@
 - [Sort Routes Logically](https://gist.github.com/maranomynet/b3070a9aa08219566508) 
 
 - [Tabs, jQuery integration](http://jsfiddle.net/f29gn25u/) with some animation
+
+- [Mithril instance in an iFrame](https://github.com/lhorie/mithril.js/issues/698#issuecomment-116659355)
