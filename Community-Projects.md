@@ -9,6 +9,7 @@
 - [Custom events](#custom-events)
 - [Testing](#testing)
 - [Isomorphism](#isomorphism)
+- [Database Connectivity](#databases)
 - [I18N](#i18n)
 - [Components](https://github.com/lhorie/mithril.js/wiki/Components)
 - [Storage](#storage)
@@ -84,6 +85,10 @@
 - [misojs](https://github.com/jsguy/misojs): MIthril [iSOmorphic](https://groups.google.com/forum/#!topic/mithriljs/pxpj2MMIRYs) JavaScript framework
 
 - [Another attempt](https://github.com/Satyam/mithril-isomorphic) at making Mithril work both [on the client and the server](https://gist.github.com/StephanHoyer/bddccd9e159828867d2a)
+
+### Databases
+
+[Mithril Postrest](https://github.com/catarse/mithril.postgrest) - Help you authenticating in a PostgREST server
 
 ### I18N
 
