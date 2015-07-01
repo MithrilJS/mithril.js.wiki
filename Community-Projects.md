@@ -133,7 +133,7 @@
 
 ## Uncategorized
 
--[Mixed MVC frame work(Mithril.js Controller,View + Backbone(Event,Model,Collection))](https://github.com/y0ke/MithrilBackboneMVC)
+- [Mixed MVC frame work(Mithril.js Controller,View + Backbone(Event,Model,Collection))](https://github.com/y0ke/MithrilBackboneMVC)
 
 - [Talk with Slides to fork](https://github.com/StephanHoyer/mithril-talk) to introduce mithril to you local meetup
 
