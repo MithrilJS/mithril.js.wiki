@@ -38,7 +38,7 @@
 
 - [Autocomplete](http://codepen.io/ericponto/pen/mJEyPL)
 
-## Modals
+### Modals
 
 - [mithril-modal](https://github.com/HumanDesign/mithril-modal) from Human Design
 
@@ -47,7 +47,7 @@
 - [Bootstrap Modal](http://jsbin.com/fatupozopa/12/edit?html,css,js,output)
 
 
-## Infinite Scroll
+### Infinite Scroll
 
 - [A scroll-occluded bootstrap media-list example](https://github.com/konsumer/mithril-occluded-media-list) - see the [DEMO](http://konsumer.github.io/mithril-occluded-media-list)
 
