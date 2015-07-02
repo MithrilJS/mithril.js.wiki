@@ -5,8 +5,6 @@
 
 
 - [Autocomplete](http://codepen.io/ericponto/pen/mJEyPL)
-
-- [Modal dialog component](http://jsbin.com/besicu/1/edit?html,js,output)
  
 - [Background AJAX Loading Indicator](https://gist.github.com/pelonpelon/06cfcb1d803e67f3f8cb)
 
