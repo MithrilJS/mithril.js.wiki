@@ -48,4 +48,9 @@
 
 
 ## Infinite Scroll
+
 - [A scroll-occluded bootstrap media-list example](https://github.com/konsumer/mithril-occluded-media-list) - see the [DEMO](http://konsumer.github.io/mithril-occluded-media-list)
+
+- [Infinite Scroll](http://jsfiddle.net/7JNUy/1/)
+
+
