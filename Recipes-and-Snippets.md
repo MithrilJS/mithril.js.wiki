@@ -1,6 +1,7 @@
 **LINKS to short useful bits of code, often found in gists or pastebins.**
 
 ***
+If you can'r find it here, try the [Components](wiki/Components) page
 
 - [Autocomplete](http://codepen.io/ericponto/pen/mJEyPL)
 
