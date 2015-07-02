@@ -5,7 +5,8 @@
 
 - [Collections](#collections)
 - [Examples](#examples)
-- [Ready to Use](#ready-to-use)
+  - [Modals](#modals)
+  - [Infinite Scroll](#infinite-scroll)
 
 ## Collections
 
@@ -31,14 +32,18 @@
 
 - [Video chooser/player](http://jsfiddle.net/up2nv7Lm/) + example of paging a long list
 
-- [Bootstrap Modal](http://jsbin.com/fatupozopa/12/edit?html,css,js,output)
-
 - [Tooltips](http://jsfiddle.net/up27xn2v/8/)
 
 - [Autocomplete](http://codepen.io/ericponto/pen/mJEyPL)
 
-## Ready to Use
+## Modals
 
 - [mithril-modal](https://github.com/HumanDesign/mithril-modal) from Human Design
 
+- [Modal dialog component](http://jsbin.com/besicu/1/edit?html,js,output)
+
+- [Bootstrap Modal](http://jsbin.com/fatupozopa/12/edit?html,css,js,output)
+
+
+## Infinite Scroll
 - [A scroll-occluded bootstrap media-list example](https://github.com/konsumer/mithril-occluded-media-list) - see the [DEMO](http://konsumer.github.io/mithril-occluded-media-list)
