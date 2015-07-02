@@ -1,7 +1,8 @@
-**LINKS to short useful bits of code, often found in gists or pastebins.**
+**LINKS to short useful bits of code, often found in gists or pastebins.**<br />
+**If you can't find it here, try the [Components](Components) page.**
 
 ***
-If you can'r find it here, try the [Components](wiki/Components) page
+
 
 - [Autocomplete](http://codepen.io/ericponto/pen/mJEyPL)
 
