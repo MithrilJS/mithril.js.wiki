@@ -1,4 +1,6 @@
 Date: 150703
+#The entire wiki catted together for easy searching
+<br />
 
 **Please refer to the new [Community Projects](./community-projects) page for 3rd party apps that aid in the development of your Mithril project.**
 
