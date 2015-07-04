@@ -31,4 +31,4 @@
   - `m.route( m.route() )`
 
 1. How do I unmount/unload a component?
-  -[Unloading a Component](http://lhorie.github.io/mithril/mithril.component.html#unloading-components)
+  - [Unloading a Component](http://lhorie.github.io/mithril/mithril.component.html#unloading-components)
