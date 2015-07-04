@@ -142,3 +142,4 @@
 - [SVG icon example](https://www.snip2code.com/Snippet/196199/SVG-Icons-with-mithril-js) - Read about [SVG in the documentation](http://lhorie.github.io/mithril/mithril.html#svg)
 
 - [Finite State Machine (FSM)](https://gist.github.com/pelonpelon/aad56813a99946d64f38)
+- [mReact, React like rendering library built on top of mithril's rendering engine](https://github.com/ybybzj/m-react)
