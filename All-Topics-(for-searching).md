@@ -1,4 +1,4 @@
-Date: 150703
+Date: 150706
 #The entire wiki catted together for easy searching
 <br />
 
@@ -27,6 +27,7 @@ Date: 150703
   - [Infinite Scroll](#infinite)
 - [Example Applications](./Example-Applications)
 - [Pro Tips](#pro-tips)
+- [Forks](#forks)
 - [Uncategorized](#uncategorized)
 
 ## Tools
@@ -138,6 +139,10 @@ Date: 150703
 
 - [Naming, wrapping m.request, wrapping a layout, coding style for controllers to avoid 'this'](https://codereview.stackexchange.com/questions/68447/basic-singlepage-blog-application/68465#68465?newreg=bbe617310ffb4c11b7ecb832a8d6d625) Leo comments on StackExchange
 
+## Forks
+
+- [mReact, React like rendering library built on top of mithril's rendering engine](https://github.com/ybybzj/m-react)
+
 ## Uncategorized
 
 - [Mixed MVC framework - Mithril.js Controller,View + Backbone Event,Model,Collection](https://github.com/y0ke/MithrilBackboneMVC)
@@ -148,7 +153,8 @@ Date: 150703
 
 - [SVG icon example](https://www.snip2code.com/Snippet/196199/SVG-Icons-with-mithril-js) - Read about [SVG in the documentation](http://lhorie.github.io/mithril/mithril.html#svg)
 
-- [Finite State Machine (FSM)](https://gist.github.com/pelonpelon/aad56813a99946d64f38)**LINKS to Mithril component examples** 
+- [Finite State Machine (FSM)](https://gist.github.com/pelonpelon/aad56813a99946d64f38)
+**LINKS to Mithril component examples** 
 <BR>*Some of these code samples were developed with the old module pattern (pre 0.2.0). It shouldn't be difficult to convert them to the current component architecture*<br>
 **If you can't find it here, try the [Recipes-and-Snippets](Recipes-and-Snippets) page.**
 
@@ -269,7 +275,10 @@ Date: 150703
 <br>`App.view = function(){ return [ m("div"), m("div") ] }`
 
 1. How do I (re)initialize all controllers in my app?
-  - `m.route( m.route() )`**A collection of extensions to vanilla Mithril that you might find useful.**
+  - `m.route( m.route() )`
+
+1. How do I unmount/unload a component?
+  - [Unloading a Component](http://lhorie.github.io/mithril/mithril.component.html#unloading-components)**A collection of extensions to vanilla Mithril that you might find useful.**
 
 
 - [View Helpers](#view-helpers)
@@ -380,7 +389,8 @@ _Did you build something with Mithril? Share it here!_
 - [Who Uses Mithril](./Who-Uses-Mithril)
 - [Reviews, Experiences, Use Cases](./Reviews-&-Experiences)
 - [FAQ](./FAQ)
-**Job openings where Mithril is mentioned as a requirement or a recommendation**
+<br><br>
+[Search the wiki](All-Topics-(for-searching))**Job openings where Mithril is mentioned as a requirement or a recommendation**
 <BR>*If you are aware that a particular posting has been filled, please delete it*
 
 ***
@@ -498,7 +508,9 @@ _Did you build something with Mithril? Share it here!_
 
 - [Quick start guide for any node-based SPA with Mithril](http://jonatan.nilsson.is/quick-start-guide-for-any-node-based-spa-with-mithril/)
 
-- [Mithril as a Game Engine](https://github.com/JoshGalvin/techdocs/blob/master/mithril-for-gaming.md)[Guild Wars 2](https://guildwars2.com) - Guild Wars 2 is using Mithril to power its in-game marketplace
+- [Mithril as a Game Engine](https://github.com/JoshGalvin/techdocs/blob/master/mithril-for-gaming.md)
+
+- [Introductory Slideshow](http://www.slideshare.net/ShoyoKyo/js-framework-mithril) - in Japanese, but Mithril code clear[Guild Wars 2](https://guildwars2.com) - Guild Wars 2 is using Mithril to power its in-game marketplace
 
 [90min.com](http://90min.com) - "After 3 intensive months, we deployed to production today our new front-end layer which is built upon Mithril and flux. For now, we are using it only for our post pages, though we plan to use it for other pages as well. Currently we have 27M unique users a month, so it may be one of the largest sites using Mithril" - Ron Schwartz
 
