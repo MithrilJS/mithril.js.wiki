@@ -7,3 +7,5 @@
 - [Flarum front end](http://tobyzerner.com/mithril/) - Switch from Ember to Mithril - "Mithril is a breath of fresh air"
 
 - [Interview about using Mithril.js](https://medium.com/@bjmfactory/mithril-js-interview-with-gilbert-425f4a28c415) - A long-time web developer describes how Mithril fits into his seven year history of front end JavaScript.
+
+- [Mithril vs. Angular and React](https://medium.com/@l1ambda/mithril-vs-angular-vs-react-d0d659c24bae) - A user experience
