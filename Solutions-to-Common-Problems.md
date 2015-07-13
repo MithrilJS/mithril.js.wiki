@@ -43,6 +43,7 @@
 - [Simple router wrapper](https://gist.github.com/ArthurClemens/1b06a661c14bdb369f7c)
 
 - [Authentication with tokens](https://gitter.im/lhorie/mithril.js?at=553b5129dcf9be9c3da2b498)
+- [Authentication with tokens 2](https://gitter.im/lhorie/mithril.js?at=55a39b2fadc533306a5d73f8)
 
 - [Wildcard routes](https://gitter.im/lhorie/mithril.js?at=553bdd1763c55be30636a16b)
 
