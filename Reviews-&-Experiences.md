@@ -9,3 +9,8 @@
 - [Interview about using Mithril.js](https://medium.com/@bjmfactory/mithril-js-interview-with-gilbert-425f4a28c415) - A long-time web developer describes how Mithril fits into his seven year history of front end JavaScript.
 
 - [Mithril vs. Angular and React](https://medium.com/@l1ambda/mithril-vs-angular-vs-react-d0d659c24bae) - A user experience
+
+##Performance
+***Take these with a grain of salt***
+
+- [Large Dataset](https://insin.github.io/ui-lib-samples/large-datasets/) Mithril vs Angular vs React vs Riot
