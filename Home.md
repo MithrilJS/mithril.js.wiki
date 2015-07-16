@@ -21,7 +21,7 @@ _Did you build something with Mithril? Share it here!_
 - [Reusable Components](./Components)
 <br><br>
 - [Who Uses Mithril](./Who-Uses-Mithril)
-- [Reviews, Experiences, Use Cases](./Reviews-&-Experiences)
+- [Reviews, Experiences, Use Cases, Performance](./Reviews-&-Experiences)
 - [FAQ](./FAQ)
 <br><br>
 [Search the wiki](All-Topics-(for-searching))
