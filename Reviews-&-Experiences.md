@@ -13,4 +13,4 @@
 ##Performance
 ***Take these with a grain of salt***
 
-- [Large Dataset](https://insin.github.io/ui-lib-samples/large-datasets/) Mithril vs Angular vs React vs Riot
+- [Large Dataset](https://insin.github.io/ui-lib-samples/large-datasets/) - Mithril vs Angular vs React vs Riot
