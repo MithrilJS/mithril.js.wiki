@@ -32,3 +32,5 @@
 - [Mithril ES6 Components](https://gist.github.com/tobscure/da3ddbadbc8c20891bb3) - gist using ES6 classes
 
 - [Access controller instance from outer scope](http://jsbin.com/besicu/6/edit?html,js,output)
+
+- [Sync 2 or more inputs](http://jsbin.com/dunagewudu/edit?html,js,output) - data binding
