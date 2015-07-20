@@ -1,5 +1,6 @@
 Last Update: 150720
-#The entire wiki catted together for easy searching (not so good for reading)
+#The entire wiki catted together for easy searching
+##(not so good for reading)
 <br />
 
 **Please refer to the new [Community Projects](./community-projects) page for 3rd party apps that aid in the development of your Mithril project.**
