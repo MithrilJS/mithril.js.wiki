@@ -5,6 +5,7 @@ Last Update: 150713
 **Please refer to the new [Community Projects](./community-projects) page for 3rd party apps that aid in the development of your Mithril project.**
 
 **Refer to [Recipes and Snippets](https://github.com/lhorie/mithril.js/wiki/Recipes-and-Snippets) for bits of code you can incorporate into your application.**
+
 **Here you will find a list of projects and code snippets created by Mithril users. Feel free to contribute.**
 
 ***
@@ -387,7 +388,7 @@ _Did you build something with Mithril? Share it here!_
 - [Reusable Components](./Components)
 <br><br>
 - [Who Uses Mithril](./Who-Uses-Mithril)
-- [Reviews, Experiences, Use Cases](./Reviews-&-Experiences)
+- [Reviews, Experiences, Use Cases, Performance](./Reviews-&-Experiences)
 - [FAQ](./FAQ)
 <br><br>
 [Search the wiki](All-Topics-(for-searching))**Job openings where Mithril is mentioned as a requirement or a recommendation**
@@ -396,7 +397,12 @@ _Did you build something with Mithril? Share it here!_
 ***
 
 - [The Muse](https://www.themuse.com/jobs/themuse/vp-of-engineering) - VP of Engineering
-- [Human Design](http://humandesign.agency/) - Senior Web Developer [Twitter @beinghumanis](https://twitter.com/iammattnull/status/610537914045313024)**LINKS to short useful bits of code, often found in gists or pastebins.**<br />
+- [Human Design](http://humandesign.agency/) - Senior Web Developer [Twitter @beinghumanis](https://twitter.com/iammattnull/status/610537914045313024)**Experiments by the community that may lead to future projects**
+
+***
+
+[MALT - Flux Experiments with alt.js](https://github.com/Satyam/malt)
+**LINKS to short useful bits of code, often found in gists or pastebins.**<br />
 **If you can't find it here, try the [Components](Components) page.**
 
 ***
@@ -429,7 +435,9 @@ _Did you build something with Mithril? Share it here!_
 
 - [Mithril ES6 Components](https://gist.github.com/tobscure/da3ddbadbc8c20891bb3) - gist using ES6 classes
 
-- [Access controller instance from outer scope](http://jsbin.com/besicu/6/edit?html,js,output)**Reviews and Experiences using the Mithril framework found on the internets**
+- [Access controller instance from outer scope](http://jsbin.com/besicu/6/edit?html,js,output)
+
+- [Sync 2 or more inputs](http://jsbin.com/dunagewudu/edit?html,js,output) - data binding**Reviews and Experiences using the Mithril framework found on the internets**
 
 ***
 
@@ -439,7 +447,12 @@ _Did you build something with Mithril? Share it here!_
 
 - [Interview about using Mithril.js](https://medium.com/@bjmfactory/mithril-js-interview-with-gilbert-425f4a28c415) - A long-time web developer describes how Mithril fits into his seven year history of front end JavaScript.
 
-- [Mithril vs. Angular and React](https://medium.com/@l1ambda/mithril-vs-angular-vs-react-d0d659c24bae) - A user experience**LINKS to common coding difficulties (HOWTOs)**
+- [Mithril vs. Angular and React](https://medium.com/@l1ambda/mithril-vs-angular-vs-react-d0d659c24bae) - A user experience
+
+##Performance
+***Take these with a grain of salt***
+
+- [Large Dataset](https://insin.github.io/ui-lib-samples/large-datasets/) - Mithril vs Angular vs React vs Riot**LINKS to common coding difficulties (HOWTOs)**
 
 *Have a problem? First look over [the docs](http://lhorie.github.io/mithril-blog/), check the pertinent section of [the API](http://lhorie.github.io/mithril/mithril.html) and scour [Leo's excellent blog posts](http://lhorie.github.io/mithril-blog/). Then come back here if you're still stuck.*
 
