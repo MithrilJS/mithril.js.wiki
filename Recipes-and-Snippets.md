@@ -34,3 +34,5 @@
 - [Access controller instance from outer scope](http://jsbin.com/besicu/6/edit?html,js,output)
 
 - [Sync 2 or more inputs](http://jsbin.com/dunagewudu/edit?html,js,output) - data binding
+
+- [Date stored in model](http://jsbin.com/rujuxo/1/edit?js,output)
