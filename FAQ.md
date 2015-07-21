@@ -32,3 +32,6 @@
 
 1. How do I unmount/unload a component?
   - [Unloading a Component](http://lhorie.github.io/mithril/mithril.component.html#unloading-components)
+
+1. How do I make an m.route change without scrolling the page
+  - call m.route in a setTimeout with duration 0 (This is a quirk of v0.2.0 and may not survive updates)
