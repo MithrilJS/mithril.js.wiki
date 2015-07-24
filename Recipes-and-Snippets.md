@@ -36,3 +36,5 @@
 - [Sync 2 or more inputs](http://jsbin.com/dunagewudu/edit?html,js,output) - data binding
 
 - [Date stored in model](http://jsbin.com/rujuxo/1/edit?js,output)
+
+- [Basic CSS animation](http://jsbin.com/radaze/4/edit?html,js,console,output)
