@@ -24,4 +24,4 @@ _Did you build something with Mithril? Share it here!_
 - [Reviews, Experiences, Use Cases, Performance](./Reviews-&-Experiences)
 - [FAQ](./FAQ)
 <br><br>
-[Search the wiki](All-Topics-(for-searching))
+[Search the wiki](./All-Topics-::-for-searching)
