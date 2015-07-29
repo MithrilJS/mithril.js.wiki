@@ -16,7 +16,6 @@ _Did you build something with Mithril? Share it here!_
 - [Testing](./Community-Projects#testing)
 <br><br>
 - [Recipes and Snippets](./Recipes-and-Snippets)
-- [Solutions to Common Problems](./Solutions-to-Common-Problems)
 - [Helpers, Extensions, Mixins](./Helpers-and-Extensions)
 - [Reusable Components](./Components)
 <br><br>
