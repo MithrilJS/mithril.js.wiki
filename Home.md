@@ -28,4 +28,5 @@ _Did you build something with Mithril? Share it here!_
 - Do a local search on the [All Topics](./All-Topics-::-for-searching) page of the wiki
 - Browse the [Recipes and Snippets](./Recipes-and-Snippets) wiki page
 - Search Google: ex: [`dependency injection site:lhorie.github.io/`](https://www.google.com/search?q=dependency+injection+site%3Amithril.js.org&oq=dependency+injection+site%3Amithril.js.org&aqs=chrome..69i57.16109j0j7&sourceid=chrome&es_sm=119&ie=UTF-8#safe=off&q=dependency+injection+site:lhorie.github.io%2F)
+- Search [StackOverflow](http://stackoverflow.com/search?tab=relevance&q=mithril%20%5bmithril.js%5d%20or%20%5bjavascript%5d)
 - Check the [FAQ](./FAQ)
