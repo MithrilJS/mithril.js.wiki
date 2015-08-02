@@ -22,7 +22,6 @@ _Did you build something with Mithril? Share it here!_
 - [Who Uses Mithril](./Who-Uses-Mithril)
 - [Reviews, Experiences, Use Cases, Performance](./Reviews-&-Experiences)
 - [FAQ](./FAQ)
-<br><br>
 
 ### Finding Answers
 
