@@ -1,11 +1,7 @@
-Last Update: 150727
+Last Update: 150803
 #The entire wiki catted together for easy searching
 ##(not so good for reading)
 <br />
-
-**Here you will find a list of projects and code snippets created by Mithril users. Feel free to contribute.**
-
-***
 
 - [Starter Kits](#starter-kits)
 - [Templating](#templating)
@@ -383,15 +379,23 @@ _Did you build something with Mithril? Share it here!_
 - [Testing](./Community-Projects#testing)
 <br><br>
 - [Recipes and Snippets](./Recipes-and-Snippets)
-- [Solutions to Common Problems](./Solutions-to-Common-Problems)
 - [Helpers, Extensions, Mixins](./Helpers-and-Extensions)
 - [Reusable Components](./Components)
 <br><br>
 - [Who Uses Mithril](./Who-Uses-Mithril)
 - [Reviews, Experiences, Use Cases, Performance](./Reviews-&-Experiences)
 - [FAQ](./FAQ)
-<br><br>
-[Search the wiki](./All-Topics-::-for-searching)**Job openings where Mithril is mentioned as a requirement or a recommendation**
+
+### Finding Answers
+
+- Do a local search on the [All Topics](./All-Topics-::-for-searching) page of the wiki
+- Browse the [Recipes and Snippets](./Recipes-and-Snippets) wiki page
+- Search Google: ex: [`dependency injection site:lhorie.github.io/`](https://www.google.com/search?q=dependency+injection+site%3Amithril.js.org&oq=dependency+injection+site%3Amithril.js.org&aqs=chrome..69i57.16109j0j7&sourceid=chrome&es_sm=119&ie=UTF-8#safe=off&q=dependency+injection+site:lhorie.github.io%2F)
+- Search [StackOverflow](http://stackoverflow.com/search?tab=relevance&q=mithril%20%5bmithril.js%5d%20or%20%5bjavascript%5d)
+- Search the [Github Repository](https://github.com/lhorie/mithril.js/search?q=dependency+injection&type=Issues&utf8=%E2%9C%93)
+- Check the [FAQ](./FAQ)
+- Ask in the [Google Group](https://groups.google.com/forum/#!forum/mithriljs)
+- Ask in the [Gitter Chat Room](https://gitter.im/lhorie/mithril.js)**Job openings where Mithril is mentioned as a requirement or a recommendation**
 <BR>*If you are aware that a particular posting has been filled, please delete it*
 
 ***
@@ -402,11 +406,43 @@ _Did you build something with Mithril? Share it here!_
 ***
 
 [MALT - Flux Experiments with alt.js](https://github.com/Satyam/malt)
-**LINKS to short useful bits of code, often found in gists or pastebins.**<br />
-**If you can't find it here, try the [Components](Components) page.**
+**Have a problem?<br />
+Look over [the docs](http://lhorie.github.io/mithril-blog/),<br />
+Check the pertinent section of [the API](http://lhorie.github.io/mithril/mithril.html),<br />
+Scour [Leo's excellent blog posts](http://lhorie.github.io/mithril-blog/).<br />
+Then come back here if you're still stuck.**
 
 ***
 
+### Popular posts from Leo's [blog](http://lhorie.github.io/mithril-blog/)
+
+- [Layout helper](http://lhorie.github.io/mithril-blog/better-templates-with-fp.html) - Using higher order functions to create sub-templates
+
+- [Module partial application](http://lhorie.github.io/mithril-blog/module-partial-application.html) - Use of sub-modules, partial application
+
+- [Cache helper](http://lhorie.github.io/mithril-blog/piggybacking-requests-in-a-widgety-world.html) - Use of cache object to avoid duplication of m.requests
+
+- [View language](http://lhorie.github.io/mithril-blog/extending-the-view-language.html) - Use of wrapper function for attribute transformers, handling event handler conflicts by monkeypatching
+
+- [Mapping view models](http://lhorie.github.io/mithril-blog/mapping-view-models.html) - Use of view model, viewModel map, lazy map, separation UI state (application data) and domain data, Barney's animator function
+
+- [CSS componentization](http://lhorie.github.io/mithril-blog/when-css-lets-you-down.html) - Use of transformer functions and recursive pattern matching for handling of CSS
+
+- [Form handling](http://lhorie.github.io/mithril-blog/asymmetrical-data-bindings.html) - Use of data-binding helper function, bi-directional bindng, use of the browser's event delegation system
+
+- [Table sorting](http://lhorie.github.io/mithril-blog/vanilla-table-sorting.html) - Table sorting helper, taking advantage of event-propagation
+
+- [Dependency injection](http://lhorie.github.io/mithril-blog/just-what-the-doctor-prescribed.html) - Re-usable controllers, passing an 'options' argument to the controller
+
+- [Wrapping m.request](http://lhorie.github.io/mithril-blog/wait-for-it.html) - How to show Loading icon before m.request completes, use of cache object, use of 'background: true'
+
+- [Class and Models within Mithril controllers](http://lhorie.github.io/mithril-blog/prototypes-closures-and-the-zen-of-javascript-oop.html) - Closure-based approach or this.based approach, class  inheritance, private properties, lexical scoping, see also comments from Barney Carroll on use of factories, prototypal inheritance
+
+- [Use of Third party libraries, animations](http://lhorie.github.io/mithril-blog/velocity-animations-in-mithril.html) - Use of `config` to handle real DOM elements and arbitrary DOM manipulation, use of helper function with `element, isInitialized, context`, example of`fadesIn` and `fadesOut`, running an arbitrary callback when an animation finishes.
+
+- Another [example](https://gist.github.com/lhorie/07c61012aaa2f196c9d4) of using a third party libary (jQuery) and the `config` attribute to create a simple modal
+
+### Community Contributions
 
 - [Autocomplete](http://codepen.io/ericponto/pen/mJEyPL)
  
@@ -441,56 +477,7 @@ _Did you build something with Mithril? Share it here!_
 
 - [Date stored in model](http://jsbin.com/rujuxo/1/edit?js,output)
 
-- [Basic CSS animation](http://jsbin.com/radaze/4/edit?js,output)**Reviews and Experiences using the Mithril framework found on the internets**
-
-***
-
-- [Using RxJS with Mithril - Eric Ponto](http://www.ericponto.com/blog/2015/05/31/rxjs-and-mithril/)
-
-- [Flarum front end](http://tobyzerner.com/mithril/) - Switch from Ember to Mithril - "Mithril is a breath of fresh air"
-
-- [Interview about using Mithril.js](https://medium.com/@bjmfactory/mithril-js-interview-with-gilbert-425f4a28c415) - A long-time web developer describes how Mithril fits into his seven year history of front end JavaScript.
-
-- [Mithril vs. Angular and React](https://medium.com/@l1ambda/mithril-vs-angular-vs-react-d0d659c24bae) - A user experience
-
-##Performance
-***Take these with a grain of salt***
-
-- [Large Dataset](https://insin.github.io/ui-lib-samples/large-datasets/) - Mithril vs Angular vs React vs Riot**LINKS to common coding difficulties (HOWTOs)**
-
-*Have a problem? First look over [the docs](http://lhorie.github.io/mithril-blog/), check the pertinent section of [the API](http://lhorie.github.io/mithril/mithril.html) and scour [Leo's excellent blog posts](http://lhorie.github.io/mithril-blog/). Then come back here if you're still stuck.*
-
-***
-
-**Most used helper functions and recipes from Leo on using Mithril efficiently from his [blog](http://lhorie.github.io/mithril-blog/):**
-- [Layout helper](http://lhorie.github.io/mithril-blog/better-templates-with-fp.html) - Using higher order functions to create sub-templates
-
-- [Module partial application](http://lhorie.github.io/mithril-blog/module-partial-application.html) - Use of sub-modules, partial application
-
-- [Cache helper](http://lhorie.github.io/mithril-blog/piggybacking-requests-in-a-widgety-world.html) - Use of cache object to avoid duplication of m.requests
-
-- [View language](http://lhorie.github.io/mithril-blog/extending-the-view-language.html) - Use of wrapper function for attribute transformers, handling event handler conflicts by monkeypatching
-
-- [Mapping view models](http://lhorie.github.io/mithril-blog/mapping-view-models.html) - Use of view model, viewModel map, lazy map, separation UI state (application data) and domain data, Barney's animator function
-
-- [CSS componentization](http://lhorie.github.io/mithril-blog/when-css-lets-you-down.html) - Use of transformer functions and recursive pattern matching for handling of CSS
-
-- [Form handling](http://lhorie.github.io/mithril-blog/asymmetrical-data-bindings.html) - Use of data-binding helper function, bi-directional bindng, use of the browser's event delegation system
-
-- [Table sorting](http://lhorie.github.io/mithril-blog/vanilla-table-sorting.html) - Table sorting helper, taking advantage of event-propagation
-
-- [Dependency injection](http://lhorie.github.io/mithril-blog/just-what-the-doctor-prescribed.html) - Re-usable controllers, passing an 'options' argument to the controller
-
-- [Wrapping m.request](http://lhorie.github.io/mithril-blog/wait-for-it.html) - How to show Loading icon before m.request completes, use of cache object, use of 'background: true'
-
-- [Class and Models within Mithril controllers](http://lhorie.github.io/mithril-blog/prototypes-closures-and-the-zen-of-javascript-oop.html) - Closure-based approach or this.based approach, class  inheritance, private properties, lexical scoping, see also comments from Barney Carroll on use of factories, prototypal inheritance
-
-- [Use of Third party libraries, animations](http://lhorie.github.io/mithril-blog/velocity-animations-in-mithril.html) - Use of `config` to handle real DOM elements and arbitrary DOM manipulation, use of helper function with `element, isInitialized, context`, example of`fadesIn` and `fadesOut`, running an arbitrary callback when an animation finishes.
-
-- Another [example](https://gist.github.com/lhorie/07c61012aaa2f196c9d4) of using a third party libary (jQuery) and the `config` attribute to create a simple modal
-
----
-**From the community:**
+- [Basic CSS animation](http://jsbin.com/radaze/4/edit?js,output)
 
 - [POST with a CORS XHR](https://gist.github.com/barneycarroll/6836bdb13f00048f920b) - Avoid preflight OPTIONS conflicts
 
@@ -518,7 +505,26 @@ _Did you build something with Mithril? Share it here!_
 - [Multi-tenancy with component support](https://gist.github.com/dhinesh03/4408820e78d14738f979) - running multiple independently rendered modules
 
 - [Infinite Scroll](http://jsfiddle.net/7JNUy/1/)
-- [Leo Horie's Blog Entries](http://lhorie.github.io/mithril-blog/) - A compendium of wisdom from a consummate professional
+
+- [Pagination](http://jsbin.com/reveno/2/edit?js,output) - while maintaining data through route changes
+
+**Reviews and Experiences using the Mithril framework found on the internets**
+
+***
+
+- [Using RxJS with Mithril - Eric Ponto](http://www.ericponto.com/blog/2015/05/31/rxjs-and-mithril/)
+
+- [Flarum front end](http://tobyzerner.com/mithril/) - Switch from Ember to Mithril - "Mithril is a breath of fresh air"
+
+- [Interview about using Mithril.js](https://medium.com/@bjmfactory/mithril-js-interview-with-gilbert-425f4a28c415) - A long-time web developer describes how Mithril fits into his seven year history of front end JavaScript.
+
+- [Mithril vs. Angular and React](https://medium.com/@l1ambda/mithril-vs-angular-vs-react-d0d659c24bae) - A user experience
+
+##Performance
+***Take these with a grain of salt***
+
+- [Large Dataset](https://insin.github.io/ui-lib-samples/large-datasets/) - Mithril vs Angular vs React vs Riot### Please refer to [Recipes and Snippets](Recipes-and-Snippets)
+**This page will be disappearing soon.**- [Leo Horie's Blog Entries](http://lhorie.github.io/mithril-blog/) - A compendium of wisdom from a consummate professional
 
 - Mithril.js: A Tutorial Introduction
   - [Part 1 (basics)](http://gilbert.ghost.io/mithril-js-tutorial-1/)
