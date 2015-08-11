@@ -33,3 +33,5 @@
 - [ListKit on Github](https://github.com/ninive/listkit) - Public list manager - [DEMO](http://listkit.co/)
 
 - [Mithril/Haxe webshop](http://ciscoheat.github.io/webshop) - An simple online shopping demo site, written in [Haxe](http://haxe.org) (a js transpiler) and Mithril. Source code linked.
+
+- [Slide Presentation Tool](http://caneruguz.github.io/ahdience/) - impressive! (uses v0.1.21) - [github repository](https://github.com/caneruguz/ahdience)
