@@ -36,3 +36,5 @@ Server-side framework written in Python and all the widgets are written with Mit
 [EquityEats](https://www.equityeats.com) - equity crowdfunding platform for restaurants and bars.
 
 [ArenaNet](https://register.arena.net/) - online registration (buried in scripts.e9b4ae10.js)
+
+[DSTLLRY&Co.](http://www.dstllry.co/) - Blog from Matt Keas, integrating pace.js(progress bar), showdown.js (for markdown) and Disqus (for blog comments)
