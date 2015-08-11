@@ -56,5 +56,5 @@
 
 ### Data
 
-- [Hierarchical data renderer](http://caneruguz.github.io/treebeard/demo/index.html) - sort, search, filter data
+- [Treebeard - A hierarchical data renderer](http://caneruguz.github.io/treebeard/demo/index.html) - sort, search, filter data
 
