@@ -26,6 +26,10 @@
 
 - [RSS Feed Reader](http://jsbin.com/didolo/2/edit?js,output) - Another Example of using a public API
 
+- [Treebeard](http://caneruguz.github.io/treebeard/demo/index.html) - Hierarchical data renderer built with Mithril
+
+- [ahdience](https://github.com/caneruguz/ahdience) -  a Mithril based presentation tool that gives you full control over your presentations. You can embed custom javascript actions into your presentationsand control all aspects of your design with CSS. Demo [here](http://caneruguz.github.io/ahdience/)
+
 - [ListKit on Github](https://github.com/ninive/listkit) - Public list manager - [DEMO](http://listkit.co/)
 
 - [Mithril/Haxe webshop](http://ciscoheat.github.io/webshop) - An simple online shopping demo site, written in [Haxe](http://haxe.org) (a js transpiler) and Mithril. Source code linked.
