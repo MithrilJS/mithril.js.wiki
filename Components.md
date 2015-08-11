@@ -9,6 +9,7 @@
 - [Examples](#examples)
   - [Modals](#modals)
   - [Infinite Scroll](#infinite-scroll)
+  - [Data](#data) - sort, search, filter
 
 ## Collections
 
@@ -53,4 +54,7 @@
 
 - [Infinite Scroll](http://jsfiddle.net/7JNUy/1/)
 
+### Data
+
+- [Hierarchical data renderer](http://caneruguz.github.io/treebeard/demo/index.html) - sort, search, filter data
 
