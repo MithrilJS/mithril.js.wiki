@@ -40,3 +40,5 @@ Server-side framework written in Python and all the widgets are written with Mit
 [DSTLLRY&Co.](http://www.dstllry.co/) - Blog from Matt Keas, integrating pace.js(progress bar), showdown.js (for markdown) and Disqus (for blog comments)
 
 [Geut Studio](http://geutstudio.com) - Each layer of the logo is created with Mithril Components and animated with VelocityJS.
+
+[Dstllry](http://www.dstllry.co/) - [github](https://github.com/matthiasak/dstllry.co) - personal blog (uses older Mithril v0.1.30)
