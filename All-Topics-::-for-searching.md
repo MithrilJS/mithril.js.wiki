@@ -1,4 +1,4 @@
-Last Update: 150803
+Last Update: 150811
 #The entire wiki catted together for easy searching
 ##(not so good for reading)
 <br />
@@ -159,6 +159,7 @@ Last Update: 150803
 - [Examples](#examples)
   - [Modals](#modals)
   - [Infinite Scroll](#infinite-scroll)
+  - [Data](#data) - sort, search, filter
 
 ## Collections
 
@@ -203,6 +204,9 @@ Last Update: 150803
 
 - [Infinite Scroll](http://jsfiddle.net/7JNUy/1/)
 
+### Data
+
+- [Treebeard - A hierarchical data renderer](http://caneruguz.github.io/treebeard/demo/index.html) - sort, search, filter data
 
 - [Starter Kits](Community-Projects#starter-kits)
 
@@ -236,10 +240,15 @@ Last Update: 150803
 
 - [RSS Feed Reader](http://jsbin.com/didolo/2/edit?js,output) - Another Example of using a public API
 
+- [Treebeard](http://caneruguz.github.io/treebeard/demo/index.html) - Hierarchical data renderer built with Mithril
+
+- [ahdience](https://github.com/caneruguz/ahdience) -  a Mithril based presentation tool that gives you full control over your presentations. You can embed custom javascript actions into your presentationsand control all aspects of your design with CSS. Demo [here](http://caneruguz.github.io/ahdience/)
+
 - [ListKit on Github](https://github.com/ninive/listkit) - Public list manager - [DEMO](http://listkit.co/)
 
 - [Mithril/Haxe webshop](http://ciscoheat.github.io/webshop) - An simple online shopping demo site, written in [Haxe](http://haxe.org) (a js transpiler) and Mithril. Source code linked.
-**Common questions found on [Gitter](https://gitter.im/lhorie/mithril.js), the [Google Group](https://groups.google.com/forum/#!forum/mithriljs), and [StackExchange](http://stackoverflow.com/search?tab=newest&q=mithril)**
+
+- [Slide Presentation Tool](http://caneruguz.github.io/ahdience/) - impressive! (uses v0.1.21) - [github repository](https://github.com/caneruguz/ahdience)**Common questions found on [Gitter](https://gitter.im/lhorie/mithril.js), the [Google Group](https://groups.google.com/forum/#!forum/mithriljs), and [StackExchange](http://stackoverflow.com/search?tab=newest&q=mithril)**
 <BR>*Contributors: Please add links to gists instead of lengthy code examples*
 
 ***
@@ -508,6 +517,9 @@ Then come back here if you're still stuck.**
 
 - [Pagination](http://jsbin.com/reveno/2/edit?js,output) - while maintaining data through route changes
 
+- [Click list item to remove](http://jsfiddle.net/ciscoheat/dkyc0ryc/) - Uses GreenSock (GSAP) animation to fade
+
+- [Treebeard - A hierarchical data renderer](http://caneruguz.github.io/treebeard/demo/index.html) - sort, search, filter data
 **Reviews and Experiences using the Mithril framework found on the internets**
 
 ***
@@ -574,3 +586,9 @@ Server-side framework written in Python and all the widgets are written with Mit
 [EquityEats](https://www.equityeats.com) - equity crowdfunding platform for restaurants and bars.
 
 [ArenaNet](https://register.arena.net/) - online registration (buried in scripts.e9b4ae10.js)
+
+[DSTLLRY&Co.](http://www.dstllry.co/) - Blog from Matt Keas, integrating pace.js(progress bar), showdown.js (for markdown) and Disqus (for blog comments)
+
+[Geut Studio](http://geutstudio.com) - Each layer of the logo is created with Mithril Components and animated with VelocityJS.
+
+[Dstllry](http://www.dstllry.co/) - personal blog (uses older Mithril v0.1.30) - [github repository](https://github.com/matthiasak/dstllry.co)
