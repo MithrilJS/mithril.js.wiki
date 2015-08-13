@@ -10,6 +10,7 @@
   - [Modals](#modals)
   - [Infinite Scroll](#infinite-scroll)
   - [Data](#data) - sort, search, filter
+  - [Twitter](#twitter)
 
 ## Collections
 
@@ -58,3 +59,6 @@
 
 - [Treebeard - A hierarchical data renderer](http://caneruguz.github.io/treebeard/demo/index.html) - sort, search, filter data
 
+### Twitter
+
+- Post to Twitter [ [javascript](http://jsbin.com/zeselo/edit?js,output) ] [ [coffeescript](http://jsbin.com/mihuja/edit?js,output) ]
