@@ -2,6 +2,8 @@
 
 ***Examples to study and emulate***
 
+*for something a little more basic, try one of the* [starter kits](https://github.com/lhorie/mithril.js/wiki/Community-Projects#starter-kits)
+
 ***
 
 - [kyill-thrill](https://github.com/eiriksm/kyll-thrill) - a small single-request blog tool that uses Jekyll and Mithril
