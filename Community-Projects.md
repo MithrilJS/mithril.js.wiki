@@ -41,6 +41,8 @@
 
 - [node-catapult](https://github.com/mindeavor/node-catapult) - A minimal starter project that includes express, browserify, and Mithril. Built for ease of extension for your own needs.
 
+- [Basic todo, with babel and msx](https://github.com/kolodny/mithril-todo-msx)
+
 ### Templating
 
 - [MSX](https://github.com/insin/msx) - React-based preprocessor that allows Mithril templates to be written with HTML syntax (e.g. `<div></div>` instead of `m("div")`)
