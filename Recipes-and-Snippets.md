@@ -104,4 +104,4 @@ Then come back here if you're still stuck.**
 
 - [Treebeard - A hierarchical data renderer](http://caneruguz.github.io/treebeard/demo/index.html) - sort, search, filter data
 
-- [Example using RxJS Observables](http://codepen.io/ericponto/pen/mJEyPL) - Fast search box with autocomplete
+- [Example using (Reactice) RxJS Observables](http://codepen.io/ericponto/pen/mJEyPL) - Fast search box with autocomplete
