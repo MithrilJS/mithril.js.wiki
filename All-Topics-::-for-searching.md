@@ -1,7 +1,9 @@
-Last Update: 150811
+Last Update: 150824
 #The entire wiki catted together for easy searching
 ##(not so good for reading)
 <br />
+
+***
 
 - [Starter Kits](#starter-kits)
 - [Templating](#templating)
@@ -41,6 +43,8 @@ Last Update: 150811
 - [mithril-quickstart](https://github.com/konsumer/mithril-quickstart) Quick start with NodeJs, Express, themable using bootswatch, authentication using JWT+bcrypt+mongodb and in-memory dev mongodb
 
 - [node-catapult](https://github.com/mindeavor/node-catapult) - A minimal starter project that includes express, browserify, and Mithril. Built for ease of extension for your own needs.
+
+- [Basic todo, with babel and msx](https://github.com/kolodny/mithril-todo-msx)
 
 ### Templating
 
@@ -160,6 +164,7 @@ Last Update: 150811
   - [Modals](#modals)
   - [Infinite Scroll](#infinite-scroll)
   - [Data](#data) - sort, search, filter
+  - [Twitter](#twitter)
 
 ## Collections
 
@@ -208,6 +213,9 @@ Last Update: 150811
 
 - [Treebeard - A hierarchical data renderer](http://caneruguz.github.io/treebeard/demo/index.html) - sort, search, filter data
 
+### Twitter
+
+- Post to Twitter [ [javascript](http://jsbin.com/zeselo/edit?js,output) ] [ [coffeescript](http://jsbin.com/mihuja/edit?js,output) ]
 - [Starter Kits](Community-Projects#starter-kits)
 
 - Sublime Text shortcuts - download the [sublime package](https://packagecontrol.io/packages/Mithrilizer) or add this [json file](https://gist.github.com/Bondifrench/5fab0beeddb901ddcea1) to your User packages
@@ -215,6 +223,8 @@ Last Update: 150811
 - [Livereload gulp plugin](https://github.com/AlexeyGrishin/gulp-livereload-mithril) for mithril views ([demo](https://github.com/AlexeyGrishin/live-reload-mithril-demo))**LINKS to independent applications using Mithril**
 
 ***Examples to study and emulate***
+
+*for something a little more basic, try one of the* [starter kits](https://github.com/lhorie/mithril.js/wiki/Community-Projects#starter-kits)
 
 ***
 
@@ -242,13 +252,13 @@ Last Update: 150811
 
 - [Treebeard](http://caneruguz.github.io/treebeard/demo/index.html) - Hierarchical data renderer built with Mithril
 
-- [ahdience](https://github.com/caneruguz/ahdience) -  a Mithril based presentation tool that gives you full control over your presentations. You can embed custom javascript actions into your presentationsand control all aspects of your design with CSS. Demo [here](http://caneruguz.github.io/ahdience/)
-
 - [ListKit on Github](https://github.com/ninive/listkit) - Public list manager - [DEMO](http://listkit.co/)
 
 - [Mithril/Haxe webshop](http://ciscoheat.github.io/webshop) - An simple online shopping demo site, written in [Haxe](http://haxe.org) (a js transpiler) and Mithril. Source code linked.
 
-- [Slide Presentation Tool](http://caneruguz.github.io/ahdience/) - impressive! (uses v0.1.21) - [github repository](https://github.com/caneruguz/ahdience)**Common questions found on [Gitter](https://gitter.im/lhorie/mithril.js), the [Google Group](https://groups.google.com/forum/#!forum/mithriljs), and [StackExchange](http://stackoverflow.com/search?tab=newest&q=mithril)**
+- [Slide Presentation Tool](http://caneruguz.github.io/ahdience/) - impressive! (uses v0.1.21) - [github repository](https://github.com/caneruguz/ahdience)
+
+- [Mithril-live-editing](https://github.com/JAForbes/mithril-live-edit) - A demonstration of a live editing using Mithril + Electron (formerly Atom)**Common questions found on [Gitter](https://gitter.im/lhorie/mithril.js), the [Google Group](https://groups.google.com/forum/#!forum/mithriljs), and [StackExchange](http://stackoverflow.com/search?tab=newest&q=mithril)**
 <BR>*Contributors: Please add links to gists instead of lengthy code examples*
 
 ***
@@ -520,6 +530,8 @@ Then come back here if you're still stuck.**
 - [Click list item to remove](http://jsfiddle.net/ciscoheat/dkyc0ryc/) - Uses GreenSock (GSAP) animation to fade
 
 - [Treebeard - A hierarchical data renderer](http://caneruguz.github.io/treebeard/demo/index.html) - sort, search, filter data
+
+- [Example using (Reactive) RxJS Observables](http://codepen.io/ericponto/pen/mJEyPL) - Fast search box with autocomplete
 **Reviews and Experiences using the Mithril framework found on the internets**
 
 ***
