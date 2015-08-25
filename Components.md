@@ -8,6 +8,7 @@
 - [Collections](#collections)
 - [Examples](#examples)
   - [Modals](#modals)
+  - [Select](#select)
   - [Infinite Scroll](#infinite-scroll)
   - [Data](#data) - sort, search, filter
   - [Twitter](#twitter)
@@ -48,6 +49,9 @@
 
 - [Bootstrap Modal](http://jsbin.com/fatupozopa/12/edit?html,css,js,output)
 
+### Select
+
+- [Select](http://jsbin.com/yoqiwu/edit?html,js,output)
 
 ### Infinite Scroll
 
