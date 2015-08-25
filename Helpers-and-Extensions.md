@@ -5,6 +5,7 @@
 - [Component Helpers](#component-helpers)
 - [Network Extensions](#network-extensions)
 - [Database Connectivity](Community-Projects#databases)
+- [Router Helpers](#router-helpers)
 
 ***
 
@@ -83,4 +84,26 @@ m.deferred.reject = function (value) {
   deferred.reject(value)
   return deferred.promise
 }
+```
+
+## Router Helpers
+
+#### Router Wrapper
+
+```javascript
+var Router = function(module, name) {
+    return {
+        controller: function() {
+        	// Do something generic like calling Google Analytics from here
+        	console.log("Router", name);
+            return new module.controller();
+        },
+        view: module.view
+    };
+};
+
+m.route(document.getElementById("page"), "/", {
+    "/": Router(app, "app"),
+    "/project/:id": Router(project, "project")
+});
 ```
