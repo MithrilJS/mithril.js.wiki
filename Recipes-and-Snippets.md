@@ -28,6 +28,7 @@ Then come back here if you're still stuck.**
 - [User Authentication with tokens 2](https://gitter.im/lhorie/mithril.js?at=55a39b2fadc533306a5d73f8)
 - [Minimal Authentication](http://jsfiddle.net/iamjohnlong/7qcd4tak)
 - [Authentication with conditional routing](https://gist.github.com/iamjohnlong/bf30a0bd32608fb7131f)
+- [Authentication with conditional routing (Generalized, IE11+)](https://gist.github.com/impinball/2e1a78f24f1979f2b7eb)
 
 #### Routing
 - [Wildcard routes](https://gitter.im/lhorie/mithril.js?at=553bdd1763c55be30636a16b)
