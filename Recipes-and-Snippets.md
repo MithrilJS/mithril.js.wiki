@@ -36,26 +36,37 @@ Then come back here if you're still stuck.**
 
 ### Community Contributions
 
+#### Authentication
+- [User Authentication with tokens](https://gitter.im/lhorie/mithril.js?at=553b5129dcf9be9c3da2b498)
+- [User Authentication with tokens 2](https://gitter.im/lhorie/mithril.js?at=55a39b2fadc533306a5d73f8)
+- [Minimal Authentication](http://jsfiddle.net/iamjohnlong/7qcd4tak)
+- [Authentication with conditional routing](https://gist.github.com/iamjohnlong/bf30a0bd32608fb7131f)
+
+#### Routing
+- [Wildcard routes](https://gitter.im/lhorie/mithril.js?at=553bdd1763c55be30636a16b)
+- [Simple router wrapper](https://gist.github.com/ArthurClemens/1b06a661c14bdb369f7c)
+- [Unique routes for page with/without overlay](http://jsbin.com/zutisu/4/edit?html,js,output)
+- [Persist controller between route changes](http://jsbin.com/jehumo/4/edit)
+- [Sort Routes Logically](https://gist.github.com/maranomynet/b3070a9aa08219566508) 
+- [Common header and footer on route change 1](http://jsfiddle.net/barney/7j4xgeye/)
+- [Common header and footer on route change 2](http://jsfiddle.net/7j4xgeye/72/)
+
+#### Scrolling
+- [Infinite Scroll](http://jsfiddle.net/7JNUy/1/)
+
+#### Loading Indicators
+- [Background AJAX Loading Indicator](https://gist.github.com/pelonpelon/06cfcb1d803e67f3f8cb)
+- [Loading... spinner](http://jsbin.com/zuwime/1/edit?js,output)
+
+
+####
 - [Autocomplete](http://codepen.io/ericponto/pen/mJEyPL)
  
-- [Background AJAX Loading Indicator](https://gist.github.com/pelonpelon/06cfcb1d803e67f3f8cb)
-
-- Common header and footer, different content determined by route changes
- ([1](http://jsfiddle.net/barney/7j4xgeye/), [2](http://jsfiddle.net/7j4xgeye/72/))
-
 - [Cursor Position](http://jsbin.com/mevuvi/1/edit?js,output) - uses config
 
 - [Dropdowns (select boxes)](https://gist.github.com/pelonpelon/2fd055ec190cb49e37f4)
 
 - [FLUX for Mithril](https://gist.github.com/MattMcFarland/25fb4f0241530d2f421a) - mini howto guide
-
-- [Infinite Scroll](http://jsfiddle.net/7JNUy/1/)
-
-- [Loading... spinner](http://jsbin.com/zuwime/1/edit?js,output)
-
-- [Persist controller between route changes](http://jsbin.com/jehumo/4/edit)
-
-- [Sort Routes Logically](https://gist.github.com/maranomynet/b3070a9aa08219566508) 
 
 - [Tabs, jQuery integration](http://jsfiddle.net/f29gn25u/) with some animation
 
@@ -77,30 +88,15 @@ Then come back here if you're still stuck.**
 
 - [Execute multiple functions where one is expected](https://gist.github.com/barneycarroll/6671463fbe593b2bd8a8) - Useful for event handling. See comments for use case.
 
-- [Simple router wrapper](https://gist.github.com/ArthurClemens/1b06a661c14bdb369f7c)
-
-#### Authentication
-
-- [User Authentication with tokens](https://gitter.im/lhorie/mithril.js?at=553b5129dcf9be9c3da2b498)
-- [User Authentication with tokens 2](https://gitter.im/lhorie/mithril.js?at=55a39b2fadc533306a5d73f8)
-- [Authentication with conditional routing](https://gist.github.com/iamjohnlong/bf30a0bd32608fb7131f)
-- [Minimal Authentication](http://jsfiddle.net/iamjohnlong/7qcd4tak/)
-
-- [Wildcard routes](https://gitter.im/lhorie/mithril.js?at=553bdd1763c55be30636a16b)
-
 - [Component inheritance](https://gist.github.com/pelonpelon/bd07b3b76ce70b580639)
 
 - [Different views](http://jsfiddle.net/537r54b5/7/) - Main showing 3 different views avoiding re-initialization of object and data
 
 - [Unicode, whitespace, and HTML entities in Mithril views](https://gist.github.com/pelonpelon/e4740d2337d4f81cd0f0) - beyond the basic use of `m.trust()`
 
-- [Unique routes for page with/without overlay](http://jsbin.com/zutisu/4/edit?html,js,output)
-
 - [Multi-Tenancy example](https://gist.github.com/pelonpelon/46e7f61fc6ad78844710)
 
 - [Multi-tenancy with component support](https://gist.github.com/dhinesh03/4408820e78d14738f979) - running multiple independently rendered modules
-
-- [Infinite Scroll](http://jsfiddle.net/7JNUy/1/)
 
 - [Pagination](http://jsbin.com/reveno/2/edit?js,output) - while maintaining data through route changes
 
