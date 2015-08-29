@@ -37,3 +37,5 @@
 - [Slide Presentation Tool](http://caneruguz.github.io/ahdience/) - impressive! (uses v0.1.21) - [github repository](https://github.com/caneruguz/ahdience)
 
 - [Mithril-live-editing](https://github.com/JAForbes/mithril-live-edit) - A demonstration of a live editing using Mithril + Electron (formerly Atom)
+
+- [mithril-slides](https://github.com/wulab/mithril-slides) - A simple presentation app written with Mithril
