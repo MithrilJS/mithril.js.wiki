@@ -79,8 +79,12 @@ Then come back here if you're still stuck.**
 
 - [Simple router wrapper](https://gist.github.com/ArthurClemens/1b06a661c14bdb369f7c)
 
+#### Authentication
+
 - [User Authentication with tokens](https://gitter.im/lhorie/mithril.js?at=553b5129dcf9be9c3da2b498)
 - [User Authentication with tokens 2](https://gitter.im/lhorie/mithril.js?at=55a39b2fadc533306a5d73f8)
+- [Authentication with routes](https://gist.github.com/iamjohnlong/bf30a0bd32608fb7131f)
+- [Minimal Authentication](http://jsfiddle.net/iamjohnlong/7qcd4tak/)
 
 - [Wildcard routes](https://gitter.im/lhorie/mithril.js?at=553bdd1763c55be30636a16b)
 
