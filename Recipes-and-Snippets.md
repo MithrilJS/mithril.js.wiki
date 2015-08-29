@@ -47,7 +47,7 @@ Then come back here if you're still stuck.**
 - [Loading... spinner](http://jsbin.com/zuwime/1/edit?js,output)
 
 
-####
+#### Misc
 - [Cursor Position](http://jsbin.com/mevuvi/1/edit?js,output) - uses config
 
 - [Dropdowns (select boxes)](https://gist.github.com/pelonpelon/2fd055ec190cb49e37f4)
