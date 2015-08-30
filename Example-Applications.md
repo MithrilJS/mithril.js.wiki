@@ -38,4 +38,4 @@
 
 - [Mithril-live-editing](https://github.com/JAForbes/mithril-live-edit) - A demonstration of a live editing using Mithril + Electron (formerly Atom)
 
-- [mithril-slides](https://github.com/wulab/mithril-slides) - A simple presentation app written with Mithril
+- [mithril-slides](https://github.com/wulab/mithril-slides) - A simple presentation app written with Mithril - [Demo](http://codepen.io/wulab/full/azxxvW)
