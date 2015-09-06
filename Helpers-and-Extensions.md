@@ -6,6 +6,7 @@
 - [Network Extensions](#network-extensions)
 - [Database Connectivity](Community-Projects#databases)
 - [Router Helpers](#router-helpers)
+- [Inline Editor](http://codepen.io/henn1nk/pen/GpgZxK) - minimal Mithril based WYSIWYG
 
 ***
 
