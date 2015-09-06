@@ -55,6 +55,8 @@
 
 ### Infinite Scroll
 
+- [Scroll Occlusion plugin](https://gist.github.com/barneycarroll/f4b4b37e5151a76debdb)
+
 - [A scroll-occluded bootstrap media-list example](https://github.com/konsumer/mithril-occluded-media-list) - see the [DEMO](http://konsumer.github.io/mithril-occluded-media-list)
 
 - [Infinite Scroll](http://jsfiddle.net/7JNUy/1/)
