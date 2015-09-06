@@ -41,6 +41,7 @@ Then come back here if you're still stuck.**
 
 #### Scrolling
 - [Infinite Scroll](http://jsfiddle.net/7JNUy/1/)
+- [Scroll Occlusion plugin](https://gist.github.com/barneycarroll/f4b4b37e5151a76debdb)
 
 #### Loading Indicators
 - [Background AJAX Loading Indicator](https://gist.github.com/pelonpelon/06cfcb1d803e67f3f8cb)
