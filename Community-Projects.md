@@ -117,7 +117,7 @@
 <a name="pubsub"></a>
 - [PubSub mixin](https://gist.github.com/webcss/98fba43578c2954dd5cb#file-eventsmixin-js) - uses custom events
 
-- [PubSub](https://gist.github.com/jakobdamjensen/c63f179023556ef68ac4)
+- [PubSub](https://gist.github.com/jakobdamjensen/c63f179023556ef68ac4) - utilizes the browser eventsystem - communication between components
 
 - [mithril.bindings with pub/sub](https://github.com/jsguy/mithril.bindings) Succinct `bi-directional bindings` with pub/sub and the ability to create custom bindings.
 
