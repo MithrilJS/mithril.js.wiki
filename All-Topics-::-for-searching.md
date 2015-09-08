@@ -1,7 +1,13 @@
-Last Update: 150824
+Last Update: 150908
 #The entire wiki catted together for easy searching
 ##(not so good for reading)
 <br />
+
+***
+
+### Oops!
+
+**[Go to the wiki home page](home)****Here you will find a list of projects and code snippets created by Mithril users. Feel free to contribute.**
 
 ***
 
@@ -17,6 +23,7 @@ Last Update: 150824
 - [Components](https://github.com/lhorie/mithril.js/wiki/Components)
 - [Storage](#storage)
 - [Miscellaneous](#miscellaneous)
+  - [Pub/Sub](#pubsub)
   - [Dependency Injection](#di)
   - [Bi-directional bindings](#bidi)
   - [Firebase integration](#firebase)
@@ -114,9 +121,14 @@ Last Update: 150824
 <a name="bidi"></a>
 - [mithril.bindings](https://github.com/jsguy/mithril.bindings) Succinct `bi-directional bindings` with pub/sub and the ability to create custom bindings.
 
+- [bidi.js by Barney Carroll](https://gist.github.com/barneycarroll/5b027897c6f07f131609) Component with `bi-directional bindings`. Can be used as extension to Mithril view language by patching m() [bidi example](http://jsfiddle.net/barney/g3zudyd3/) Uses the modulator extension.
+
+<a name="pubsub"></a>
 - [PubSub mixin](https://gist.github.com/webcss/98fba43578c2954dd5cb#file-eventsmixin-js) - uses custom events
 
-- [bidi.js by Barney Carroll](https://gist.github.com/barneycarroll/5b027897c6f07f131609) Component with `bi-directional bindings`. Can be used as extension to Mithril view language by patching m() [bidi example](http://jsfiddle.net/barney/g3zudyd3/) Uses the modulator extension.
+- [PubSub](https://gist.github.com/jakobdamjensen/c63f179023556ef68ac4) - utilizes the browser eventsystem - communication between components
+
+- [mithril.bindings with pub/sub](https://github.com/jsguy/mithril.bindings) Succinct `bi-directional bindings` with pub/sub and the ability to create custom bindings.
 
 <a name="firebase"></a>
 - [m.firebase](https://gist.github.com/webcss/5d59d15fb07204c7d732#file-m-firebase-js) - use `firebase` in conjunction with Mithril.
@@ -151,8 +163,7 @@ Last Update: 150824
 
 - [SVG icon example](https://www.snip2code.com/Snippet/196199/SVG-Icons-with-mithril-js) - Read about [SVG in the documentation](http://lhorie.github.io/mithril/mithril.html#svg)
 
-- [Finite State Machine (FSM)](https://gist.github.com/pelonpelon/aad56813a99946d64f38)
-**LINKS to Mithril component examples** 
+- [Finite State Machine (FSM)](https://gist.github.com/pelonpelon/aad56813a99946d64f38)**LINKS to Mithril component examples** 
 <BR>*Some of these code samples were developed with the old module pattern (pre 0.2.0). It shouldn't be difficult to convert them to the current component architecture*<br>
 **If you can't find it here, try the [Recipes-and-Snippets](Recipes-and-Snippets) page.**
 
@@ -162,6 +173,7 @@ Last Update: 150824
 - [Collections](#collections)
 - [Examples](#examples)
   - [Modals](#modals)
+  - [Select](#select)
   - [Infinite Scroll](#infinite-scroll)
   - [Data](#data) - sort, search, filter
   - [Twitter](#twitter)
@@ -196,14 +208,21 @@ Last Update: 150824
 
 ### Modals
 
+- [Basic modal/popup/dialog](http://jsbin.com/bajimi/edit?css,js,output)
+
 - [mithril-modal](https://github.com/HumanDesign/mithril-modal) from Human Design
 
 - [Modal dialog component](http://jsbin.com/besicu/1/edit?html,js,output)
 
 - [Bootstrap Modal](http://jsbin.com/fatupozopa/12/edit?html,css,js,output)
 
+### Select
+
+- [Select](http://jsbin.com/yoqiwu/edit?html,js,output)
 
 ### Infinite Scroll
+
+- [Scroll Occlusion plugin](https://gist.github.com/barneycarroll/f4b4b37e5151a76debdb)
 
 - [A scroll-occluded bootstrap media-list example](https://github.com/konsumer/mithril-occluded-media-list) - see the [DEMO](http://konsumer.github.io/mithril-occluded-media-list)
 
@@ -258,7 +277,13 @@ Last Update: 150824
 
 - [Slide Presentation Tool](http://caneruguz.github.io/ahdience/) - impressive! (uses v0.1.21) - [github repository](https://github.com/caneruguz/ahdience)
 
-- [Mithril-live-editing](https://github.com/JAForbes/mithril-live-edit) - A demonstration of a live editing using Mithril + Electron (formerly Atom)**Common questions found on [Gitter](https://gitter.im/lhorie/mithril.js), the [Google Group](https://groups.google.com/forum/#!forum/mithriljs), and [StackExchange](http://stackoverflow.com/search?tab=newest&q=mithril)**
+- [Mithril-live-editing](https://github.com/JAForbes/mithril-live-edit) - A demonstration of a live editing using Mithril + Electron (formerly Atom)
+
+- [mithril-slides](https://github.com/wulab/mithril-slides) - A simple presentation app written with Mithril - [Demo](http://codepen.io/wulab/full/azxxvW)
+
+- [github-event-viewer](https://github.com/meganemura/github-event-viewer) - GitHub Event Viewer for repository events - [Demo](https://meganemura.github.io/github-event-viewer/)
+
+- [Kakuzuge](https://github.com/hico-horiuchi/kakuzuke) - **Current Streak** table of Github users you follow  **Common questions found on [Gitter](https://gitter.im/lhorie/mithril.js), the [Google Group](https://groups.google.com/forum/#!forum/mithriljs), and [StackExchange](http://stackoverflow.com/search?tab=newest&q=mithril)**
 <BR>*Contributors: Please add links to gists instead of lengthy code examples*
 
 ***
@@ -301,6 +326,8 @@ Last Update: 150824
 - [Component Helpers](#component-helpers)
 - [Network Extensions](#network-extensions)
 - [Database Connectivity](Community-Projects#databases)
+- [Router Helpers](#router-helpers)
+- [Inline Editor](http://codepen.io/henn1nk/pen/GpgZxK) - minimal Mithril based WYSIWYG
 
 ***
 
@@ -317,6 +344,74 @@ m.withValue = function (callback) {
 ## Component Helpers
 
 Helpers that deal with components.
+
+#### Pub/Sub mixin
+
+Utilizes the browser eventsystem
+Usefull in cases where you need communication between independent components
+Registered events are automatically removed onunload with preserving any other onunload handler
+
+```javascript
+var eventsMixin = function(target) {
+	
+	var _subscriptions = [];
+
+    target.broadcast = function(type, payload) {
+        var ev = new CustomEvent(type, {
+            detail: payload,
+            bubbles: true,
+            cancelable: true
+        });
+        document.dispatchEvent(ev);
+    };
+
+    target.subscribe = function(type, callback, capture) {
+    	_subscriptions.push([type, callback, capture]);
+        document.addEventListener(type, callback, capture || false);
+    };
+
+    target.ignore = function(type, callback, capture) {
+        _subscriptions.splice(_subscriptions.indexOf([type, callback, capture]), 1);
+        document.removeEventListener(type, callback, capture || false);
+    };
+
+	// save a reference to a possible present unload method
+	var _savedUnload = (target.onunload)? target.onunload : null;
+	
+	target.onunload = function() {
+		while (_subscriptions.length) {
+			document.removeEventListener.apply(document, _subscriptions.pop());
+		}
+		_savedUnload && _savedUnload();
+	};
+
+	return target;
+};
+```
+Example Use:
+```javascript
+var obervableObject = eventsMixin({});
+
+var component1 = {
+  controller: function(){
+    observable.subscribe('myFancyEvent',function(e) {
+      
+    });
+    
+    observable.broadcast('myOtherEvent', 'data');
+  }
+}
+
+var component2 = {
+  controller: function(){
+    observable.subscribe('myOtherEvent',function(e) {
+      
+    });
+    
+    observable.broadcast('myFancyEvent', 'data');
+  }
+}
+```
 
 #### m.initComponent
 
@@ -380,7 +475,28 @@ m.deferred.reject = function (value) {
   return deferred.promise
 }
 ```
-## Welcome to the Mithril wiki!
+
+## Router Helpers
+
+#### Router Wrapper
+
+```javascript
+var Router = function(module, name) {
+    return {
+        controller: function() {
+        	// Do something generic like calling Google Analytics from here
+        	console.log("Router", name);
+            return new module.controller();
+        },
+        view: module.view
+    };
+};
+
+m.route(document.getElementById("page"), "/", {
+    "/": Router(app, "app"),
+    "/project/:id": Router(project, "project")
+});
+```## Welcome to the Mithril wiki!
 
 ##### Here you will find links to useful resources, tools and a few of the many projects that use Mithril.
 
@@ -420,7 +536,8 @@ _Did you build something with Mithril? Share it here!_
 ***
 
 - [The Muse](https://www.themuse.com/jobs/themuse/vp-of-engineering) - VP of Engineering
-- [Human Design](http://humandesign.agency/) - Senior Web Developer [Twitter @beinghumanis](https://twitter.com/iammattnull/status/610537914045313024)**Experiments by the community that may lead to future projects**
+- [Human Design](http://humandesign.agency/) - Senior Web Developer [Twitter @beinghumanis](https://twitter.com/iammattnull/status/610537914045313024)
+- [Looking for a JS developer interested in building a modern, responsive CMS](https://groups.google.com/forum/#!topic/mithriljs/jww4dqBh6Vc)**Experiments by the community that may lead to future projects**
 
 ***
 
@@ -434,55 +551,55 @@ Then come back here if you're still stuck.**
 ***
 
 ### Popular posts from Leo's [blog](http://lhorie.github.io/mithril-blog/)
-
 - [Layout helper](http://lhorie.github.io/mithril-blog/better-templates-with-fp.html) - Using higher order functions to create sub-templates
-
 - [Module partial application](http://lhorie.github.io/mithril-blog/module-partial-application.html) - Use of sub-modules, partial application
-
 - [Cache helper](http://lhorie.github.io/mithril-blog/piggybacking-requests-in-a-widgety-world.html) - Use of cache object to avoid duplication of m.requests
-
 - [View language](http://lhorie.github.io/mithril-blog/extending-the-view-language.html) - Use of wrapper function for attribute transformers, handling event handler conflicts by monkeypatching
-
 - [Mapping view models](http://lhorie.github.io/mithril-blog/mapping-view-models.html) - Use of view model, viewModel map, lazy map, separation UI state (application data) and domain data, Barney's animator function
-
 - [CSS componentization](http://lhorie.github.io/mithril-blog/when-css-lets-you-down.html) - Use of transformer functions and recursive pattern matching for handling of CSS
-
 - [Form handling](http://lhorie.github.io/mithril-blog/asymmetrical-data-bindings.html) - Use of data-binding helper function, bi-directional bindng, use of the browser's event delegation system
-
 - [Table sorting](http://lhorie.github.io/mithril-blog/vanilla-table-sorting.html) - Table sorting helper, taking advantage of event-propagation
-
 - [Dependency injection](http://lhorie.github.io/mithril-blog/just-what-the-doctor-prescribed.html) - Re-usable controllers, passing an 'options' argument to the controller
-
 - [Wrapping m.request](http://lhorie.github.io/mithril-blog/wait-for-it.html) - How to show Loading icon before m.request completes, use of cache object, use of 'background: true'
-
 - [Class and Models within Mithril controllers](http://lhorie.github.io/mithril-blog/prototypes-closures-and-the-zen-of-javascript-oop.html) - Closure-based approach or this.based approach, class  inheritance, private properties, lexical scoping, see also comments from Barney Carroll on use of factories, prototypal inheritance
-
 - [Use of Third party libraries, animations](http://lhorie.github.io/mithril-blog/velocity-animations-in-mithril.html) - Use of `config` to handle real DOM elements and arbitrary DOM manipulation, use of helper function with `element, isInitialized, context`, example of`fadesIn` and `fadesOut`, running an arbitrary callback when an animation finishes.
-
 - Another [example](https://gist.github.com/lhorie/07c61012aaa2f196c9d4) of using a third party libary (jQuery) and the `config` attribute to create a simple modal
 
 ### Community Contributions
 
-- [Autocomplete](http://codepen.io/ericponto/pen/mJEyPL)
- 
-- [Background AJAX Loading Indicator](https://gist.github.com/pelonpelon/06cfcb1d803e67f3f8cb)
+#### Authentication
+- [User Authentication with tokens](https://gitter.im/lhorie/mithril.js?at=553b5129dcf9be9c3da2b498)
+- [User Authentication with tokens 2](https://gitter.im/lhorie/mithril.js?at=55a39b2fadc533306a5d73f8)
+- [Minimal Authentication](http://jsfiddle.net/iamjohnlong/7qcd4tak)
+- [Authentication with conditional routing](https://gist.github.com/iamjohnlong/bf30a0bd32608fb7131f)
+- [Authentication with conditional routing (Generalized, IE11+)](https://gist.github.com/impinball/2e1a78f24f1979f2b7eb)
 
-- Common header and footer, different content determined by route changes
- ([1](http://jsfiddle.net/barney/7j4xgeye/), [2](http://jsfiddle.net/7j4xgeye/72/))
+#### Routing
+- [Wildcard routes](https://gitter.im/lhorie/mithril.js?at=553bdd1763c55be30636a16b)
+- [Simple router wrapper](https://gist.github.com/ArthurClemens/1b06a661c14bdb369f7c)
+- [Unique routes for page with/without overlay](http://jsbin.com/zutisu/4/edit?html,js,output)
+- [Persist controller between route changes](http://jsbin.com/jehumo/4/edit)
+- [Sort Routes Logically](https://gist.github.com/maranomynet/b3070a9aa08219566508) 
+- [Common header and footer on route change 1](http://jsfiddle.net/barney/7j4xgeye/)
+- [Common header and footer on route change 2](http://jsfiddle.net/7j4xgeye/72/)
+
+#### Scrolling
+- [Infinite Scroll](http://jsfiddle.net/7JNUy/1/)
+- [Scroll Occlusion plugin](https://gist.github.com/barneycarroll/f4b4b37e5151a76debdb)
+
+#### Loading Indicators
+- [Background AJAX Loading Indicator](https://gist.github.com/pelonpelon/06cfcb1d803e67f3f8cb)
+- [Loading... spinner](http://jsbin.com/zuwime/1/edit?js,output)
+
+
+#### Misc
+- [Single component redraw](https://github.com/lhorie/mithril.js/pull/743)
 
 - [Cursor Position](http://jsbin.com/mevuvi/1/edit?js,output) - uses config
 
 - [Dropdowns (select boxes)](https://gist.github.com/pelonpelon/2fd055ec190cb49e37f4)
 
 - [FLUX for Mithril](https://gist.github.com/MattMcFarland/25fb4f0241530d2f421a) - mini howto guide
-
-- [Infinite Scroll](http://jsfiddle.net/7JNUy/1/)
-
-- [Loading... spinner](http://jsbin.com/zuwime/1/edit?js,output)
-
-- [Persist controller between route changes](http://jsbin.com/jehumo/4/edit)
-
-- [Sort Routes Logically](https://gist.github.com/maranomynet/b3070a9aa08219566508) 
 
 - [Tabs, jQuery integration](http://jsfiddle.net/f29gn25u/) with some animation
 
@@ -504,26 +621,15 @@ Then come back here if you're still stuck.**
 
 - [Execute multiple functions where one is expected](https://gist.github.com/barneycarroll/6671463fbe593b2bd8a8) - Useful for event handling. See comments for use case.
 
-- [Simple router wrapper](https://gist.github.com/ArthurClemens/1b06a661c14bdb369f7c)
-
-- [User Authentication with tokens](https://gitter.im/lhorie/mithril.js?at=553b5129dcf9be9c3da2b498)
-- [User Authentication with tokens 2](https://gitter.im/lhorie/mithril.js?at=55a39b2fadc533306a5d73f8)
-
-- [Wildcard routes](https://gitter.im/lhorie/mithril.js?at=553bdd1763c55be30636a16b)
-
 - [Component inheritance](https://gist.github.com/pelonpelon/bd07b3b76ce70b580639)
 
 - [Different views](http://jsfiddle.net/537r54b5/7/) - Main showing 3 different views avoiding re-initialization of object and data
 
 - [Unicode, whitespace, and HTML entities in Mithril views](https://gist.github.com/pelonpelon/e4740d2337d4f81cd0f0) - beyond the basic use of `m.trust()`
 
-- [Unique routes for page with/without overlay](http://jsbin.com/zutisu/4/edit?html,js,output)
-
 - [Multi-Tenancy example](https://gist.github.com/pelonpelon/46e7f61fc6ad78844710)
 
 - [Multi-tenancy with component support](https://gist.github.com/dhinesh03/4408820e78d14738f979) - running multiple independently rendered modules
-
-- [Infinite Scroll](http://jsfiddle.net/7JNUy/1/)
 
 - [Pagination](http://jsbin.com/reveno/2/edit?js,output) - while maintaining data through route changes
 
@@ -531,8 +637,7 @@ Then come back here if you're still stuck.**
 
 - [Treebeard - A hierarchical data renderer](http://caneruguz.github.io/treebeard/demo/index.html) - sort, search, filter data
 
-- [Example using (Reactive) RxJS Observables](http://codepen.io/ericponto/pen/mJEyPL) - Fast search box with autocomplete
-**Reviews and Experiences using the Mithril framework found on the internets**
+- [Example using (Reactive) RxJS Observables](http://codepen.io/ericponto/pen/mJEyPL) - Fast search box with autocomplete**Reviews and Experiences using the Mithril framework found on the internets**
 
 ***
 
