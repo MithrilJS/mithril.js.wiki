@@ -43,6 +43,8 @@
 
 ### Modals
 
+- [Basic modal/popup/dialog](http://jsbin.com/bajimi/edit?css,js,output)
+
 - [mithril-modal](https://github.com/HumanDesign/mithril-modal) from Human Design
 
 - [Modal dialog component](http://jsbin.com/besicu/1/edit?html,js,output)
