@@ -490,7 +490,9 @@ m.route(document.getElementById("page"), "/", {
     "/": Router(app, "app"),
     "/project/:id": Router(project, "project")
 });
-```## Welcome to the Mithril wiki!
+```
+
+## Welcome to the Mithril wiki!
 
 ##### Here you will find links to useful resources, tools and a few of the many projects that use Mithril.
 
