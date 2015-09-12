@@ -72,6 +72,8 @@
 
 - [animator.js](https://gist.github.com/barneycarroll/c69fbe0786e37c941baf) A factory for decorating Mithril modules / views / elements with incoming and outgoing animations.
 
+- [mithril-transition](https://github.com/geut/mithril-transition) A lightweight library for Mithril to create your own custom transitions based on the lifecycle of your components.
+
 ### Custom Events
 
 - [Mithril-touch](https://gist.github.com/webcss/debc7b60451f2ad2af41) - handle touch and mouse events evenly with Mithril. Supports tap, dbltap, taphold (longpress), swipeleft, swiperight, swipeup, swipedown.
