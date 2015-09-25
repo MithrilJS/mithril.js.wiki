@@ -4,6 +4,8 @@
 
 [IconFinder](http://iconfinder.com) - IconFinder uses Mithril for its more complex user interfaces, such as sales analytics.
 
+[Memrise](https://memrise.com) - Memrise is an online learning platform for languages. We have been using mithril on various parts of our web application as well as internal content creation tools.
+
 [Mashape](http://mashape.com) - Mashape is rebuilding the frontend of apianalytics.com w/ Mithril
 
 [Flarum.org](http://flarum.org) - Flarum - a new generation forum software - used to Mithril to [replace its Ember-based frontend](http://tobyzerner.com/mithril/) and got noticeable performance and maintainability improvements
