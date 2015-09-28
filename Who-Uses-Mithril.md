@@ -1,5 +1,7 @@
 [Guild Wars 2](https://guildwars2.com) - Guild Wars 2 is using Mithril to power its in-game marketplace
 
+[Techwalla](https://techwalla.com) - Tech reviews you can trust: Techwalla cuts through the noise with a single metascore and purchase recommendation based on reviews from around the web. The entire front end is Mithril powered and we are using mithril-node-render on the backend for server side rendering.
+
 [90min.com](http://90min.com) - "After 3 intensive months, we deployed to production today our new front-end layer which is built upon Mithril and flux. For now, we are using it only for our post pages, though we plan to use it for other pages as well. Currently we have 27M unique users a month, so it may be one of the largest sites using Mithril" - Ron Schwartz
 
 [IconFinder](http://iconfinder.com) - IconFinder uses Mithril for its more complex user interfaces, such as sales analytics.
