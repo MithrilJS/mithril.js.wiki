@@ -16,7 +16,7 @@
 
 [Fusion TV](http://fusion.net/show/the-chris-gethard-show/) - The Chris Gethard Show website is a Mithril web app embedded into a Wordpress site
 
-[Apcera](http://Apcera) - Apcera
+[Apcera](http://www.apcera.com) - Apcera uses Mithril to power the web-based UI for their Hybrid Cloud OS.
 
 [Lichess.org](http://Lichess.org) - a free online chess website (and mobile app). There's open source code available in its [Chessground](https://github.com/ornicar/chessground) chess board engine project, and [Lichobile](https://github.com/veloce/lichobile), the mobile app.
 
