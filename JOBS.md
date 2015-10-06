@@ -6,3 +6,4 @@
 - [The Muse](https://www.themuse.com/jobs/themuse/vp-of-engineering) - VP of Engineering
 - [Human Design](http://humandesign.agency/) - Senior Web Developer [Twitter @beinghumanis](https://twitter.com/iammattnull/status/610537914045313024)
 - [Looking for a JS developer interested in building a modern, responsive CMS](https://groups.google.com/forum/#!topic/mithriljs/jww4dqBh6Vc)
+- [Yummly](http://www.jsco.re/4j55) - Front End Engineer
