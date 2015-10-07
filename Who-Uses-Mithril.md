@@ -1,5 +1,7 @@
 [Guild Wars 2](https://guildwars2.com) - Guild Wars 2 is using Mithril to power its in-game marketplace
 
+[Lichess.org](http://Lichess.org) - The second largest chess website in the world (and mobile app). There's open source code available in its [main site repo](https://github.com/ornicar/lila), its [board engine repo](https://github.com/ornicar/chessground) (Chessground), and [mobile app repo](https://github.com/veloce/lichobile) (Lichobile).
+
 [Techwalla](https://techwalla.com) - Tech reviews you can trust: Techwalla cuts through the noise with a single metascore and purchase recommendation based on reviews from around the web. The entire front end is Mithril powered and we are using mithril-node-render on the backend for server side rendering.
 
 [90min.com](http://90min.com) - "After 3 intensive months, we deployed to production today our new front-end layer which is built upon Mithril and flux. For now, we are using it only for our post pages, though we plan to use it for other pages as well. Currently we have 27M unique users a month, so it may be one of the largest sites using Mithril" - Ron Schwartz
@@ -17,8 +19,6 @@
 [Fusion TV](http://fusion.net/show/the-chris-gethard-show/) - The Chris Gethard Show website is a Mithril web app embedded into a Wordpress site
 
 [Apcera](http://www.apcera.com) - Apcera uses Mithril to power the web-based UI for their Hybrid Cloud OS.
-
-[Lichess.org](http://Lichess.org) - a free online chess website (and mobile app). There's open source code available in its [Chessground](https://github.com/ornicar/chessground) chess board engine project, and [Lichobile](https://github.com/veloce/lichobile), the mobile app.
 
 [RacingExtinction.com](http://RacingExtinction.com) - Racing Extinction is a documentary about the extinction of species by Oscar-winning director Louie Psihoyos, who directed the documentary The Cove. Racing Extinction premiered at the 2015 Sundance Film Festival and was picked up by Discovery Channel shortly after.
 
