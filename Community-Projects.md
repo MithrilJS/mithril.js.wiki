@@ -56,6 +56,9 @@
 
 - [mithril-n](https://github.com/tomekwi/mithril-n) - pure DOM nodes in Mithril templates
 
+- [Mithril Material Design Icons](https://github.com/ArthurClemens/mithril-material-design-icons) - Material Design SVG icons as Mithril elements
+
+
 ### Routing
 
 - [Mithril-Router](https://github.com/Nijikokun/mithril-router) - Django style router for Mithril.js
@@ -137,6 +140,9 @@
 
 <a name="infinite"></a>
 - [Infinite Scroll](https://github.com/ArthurClemens/mithril-infinite) - Infinite scroll for Mithril
+
+- [Mithril Slider](https://github.com/ArthurClemens/mithril-slider) - Content slider for Mithril
+- [Mithril Page Slider](https://github.com/ArthurClemens/mithril-page-slider) - Page slider for Mithril
 
 ## Pro Tips
 
