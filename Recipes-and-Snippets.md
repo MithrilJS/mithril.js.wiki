@@ -49,6 +49,9 @@ Then come back here if you're still stuck.**
 
 
 #### Misc
+
+- [Angular-like data filtering on user input](http://jsfiddle.net/mindeavor/rpxwedje/)
+
 - [Single component redraw](https://github.com/lhorie/mithril.js/pull/743)
 
 - [Cursor Position](http://jsbin.com/mevuvi/1/edit?js,output) - uses config
