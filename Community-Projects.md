@@ -24,6 +24,7 @@
 - [Pro Tips](#pro-tips)
 - [Forks](#forks)
 - [Uncategorized](#uncategorized)
+- [LAB](#lab) - experiments that may lead to future projects
 
 ## Tools
 
@@ -166,3 +167,7 @@
 - [SVG icon example](https://www.snip2code.com/Snippet/196199/SVG-Icons-with-mithril-js) - Read about [SVG in the documentation](http://lhorie.github.io/mithril/mithril.html#svg)
 
 - [Finite State Machine (FSM)](https://gist.github.com/pelonpelon/aad56813a99946d64f38)
+
+## LAB (experiments)
+
+- [MALT - Flux Experiments with alt.js](https://github.com/Satyam/malt)
