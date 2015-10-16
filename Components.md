@@ -11,6 +11,7 @@
   - [Select](#select)
   - [Infinite Scroll](#infinite-scroll)
   - [Data](#data) - sort, search, filter
+  - [Search Box](#search) - in-page & site
   - [Twitter](#twitter)
 
 ## Collections
@@ -66,6 +67,12 @@
 ### Data
 
 - [Treebeard - A hierarchical data renderer](http://caneruguz.github.io/treebeard/demo/index.html) - sort, search, filter data
+
+### Search
+
+- [Search page text](http://jsfiddle.net/barney/s2ktuh6L/) - highlights found text as you type
+
+- [Search Github for repository](http://codepen.io/ericponto/pen/mJEyPL) - with auto-complete
 
 ### Twitter
 
