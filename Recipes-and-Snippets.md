@@ -46,7 +46,7 @@ Then come back here if you're still stuck.**
 #### Loading Indicators
 - [Background AJAX Loading Indicator](https://gist.github.com/pelonpelon/06cfcb1d803e67f3f8cb)
 - [Loading... spinner](http://jsbin.com/zuwime/1/edit?js,output)
-
+- [Redraw after all m.requests are complete](http://jsbin.com/paluha/edit?js,output)
 
 #### Misc
 
