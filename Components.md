@@ -9,6 +9,7 @@
 - [Examples](#examples)
   - [Modals](#modals)
   - [Select](#select)
+  - [Radio Buttons](#radio)
   - [Infinite Scroll](#infinite-scroll)
   - [Data](#data) - sort, search, filter
   - [Search Box](#search) - in-page & site
@@ -55,6 +56,10 @@
 ### Select
 
 - [Select](http://jsbin.com/yoqiwu/edit?html,js,output)
+
+### Radio
+
+- [Radio Buttons example](http://jsfiddle.net/andrewbrown/mqznjdv0/)
 
 ### Infinite Scroll
 
