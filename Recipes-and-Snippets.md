@@ -6,6 +6,15 @@ Then come back here if you're still stuck.**
 
 ***
 
+- [Popular posts](#popular-posts) from Leo's [blog](http://lhorie.github.io/mithril-blog/)
+- [Community Contributions](#community-contributions)
+  - [Authentication](#authentication)
+  - [Scrolling](#scrolling)
+  - [Routing](#routing)
+  - [Loading indicators](#loading-indicators)
+  - [Mashups](#mashups) - Mithril integration with other technologies
+
+
 ### Popular posts from Leo's [blog](http://lhorie.github.io/mithril-blog/)
 - [Layout helper](http://lhorie.github.io/mithril-blog/better-templates-with-fp.html) - Using higher order functions to create sub-templates
 - [Module partial application](http://lhorie.github.io/mithril-blog/module-partial-application.html) - Use of sub-modules, partial application
@@ -47,6 +56,9 @@ Then come back here if you're still stuck.**
 - [Background AJAX Loading Indicator](https://gist.github.com/pelonpelon/06cfcb1d803e67f3f8cb)
 - [Loading... spinner](http://jsbin.com/zuwime/1/edit?js,output)
 - [Redraw after all m.requests are complete](http://jsbin.com/paluha/edit?js,output)
+
+#### Mashups
+- [mithril + meteor DDP](http://jsbin.com/kohifu/8/edit?html,js,output) Meteor's live data updating protocol
 
 #### Misc
 
