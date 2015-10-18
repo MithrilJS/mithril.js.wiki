@@ -24,7 +24,7 @@
 - [Pro Tips](#pro-tips)
 - [Forks](#forks)
 - [Uncategorized](#uncategorized)
-- [LAB](#lab) - experiments that may lead to future projects
+- [LAB](#lab-experiments) - experiments that may lead to future projects
 
 ## Tools
 
@@ -169,6 +169,6 @@
 
 - [Finite State Machine (FSM)](https://gist.github.com/pelonpelon/aad56813a99946d64f38)
 
-## LAB (experiments)
+## Lab experiments
 
 - [MALT - Flux Experiments with alt.js](https://github.com/Satyam/malt)
