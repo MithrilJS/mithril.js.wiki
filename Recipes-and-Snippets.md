@@ -13,6 +13,7 @@ Then come back here if you're still stuck.**
   - [Routing](#routing)
   - [Loading indicators](#loading-indicators)
   - [Mashups](#mashups) - Mithril integration with other technologies
+  - [Misc](#misc)
 
 
 ### Popular posts from Leo's [blog](http://lhorie.github.io/mithril-blog/)
