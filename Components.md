@@ -79,6 +79,8 @@
 
 - [Search Github for repository](http://codepen.io/ericponto/pen/mJEyPL) - with auto-complete
 
+- [Search using (Reactive) RxJS Observables](http://codepen.io/ericponto/pen/mJEyPL) - Fast search box with autocomplete
+
 ### Twitter
 
 - Post to Twitter [ [javascript](http://jsbin.com/zeselo/edit?js,output) ] [ [coffeescript](http://jsbin.com/mihuja/edit?js,output) ]
