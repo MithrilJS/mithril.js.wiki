@@ -62,7 +62,7 @@
 
 ### Styles
 
-- [mss - CSS library/compiler](https://www.google.com/url?q=https%3A%2F%2Fgithub.com%2Fwinterland1989%2Fmss%2F&sa=D&sntz=1&usg=AFQjCNHCzTcwPQPgDB11ACGrNYIqWgK1GA) - Compiles javascript objects into CSS then inserts it into the \<head\> of the document. [EXAMPLE](https://www.google.com/url?q=https%3A%2F%2Fgithub.com%2Fwinterland1989%2Fmss%2F%23applications&sa=D&sntz=1&usg=AFQjCNHDyD3wZ5Oyl53Z4JPchC_xIu9_2Q) with Mithril (uses coffeescript)  
+- [mss - CSS library/compiler](https://github.com/winterland1989/mss/) - Compiles javascript objects into CSS then inserts it into the \<head\> of the document. [EXAMPLE](https://github.com/winterland1989/mss/#applications) with Mithril (uses coffeescript)  
 ### Routing
 
 - [Mithril-Router](https://github.com/Nijikokun/mithril-router) - Django style router for Mithril.js
