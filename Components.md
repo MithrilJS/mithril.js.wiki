@@ -77,9 +77,7 @@
 
 - [Search page text](http://jsfiddle.net/barney/s2ktuh6L/) - highlights found text as you type
 
-- [Search Github for repository](http://codepen.io/ericponto/pen/mJEyPL) - with auto-complete
-
-- [Search using (Reactive) RxJS Observables](http://codepen.io/ericponto/pen/mJEyPL) - Fast search box with autocomplete
+- [Search Github for repository](http://codepen.io/ericponto/pen/mJEyPL) - uses (Reactive) RxJS Observables + auto-complete
 
 ### Twitter
 
