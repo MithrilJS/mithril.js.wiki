@@ -12,6 +12,7 @@ Then come back here if you're still stuck.**
   - [Scrolling](#scrolling)
   - [Routing](#routing)
   - [Loading indicators](#loading-indicators)
+  - [Animation](#animation)
   - [Mashups](#mashups) - Mithril integration with other technologies
   - [Misc](#misc)
 
@@ -57,6 +58,9 @@ Then come back here if you're still stuck.**
 - [Background AJAX Loading Indicator](https://gist.github.com/pelonpelon/06cfcb1d803e67f3f8cb)
 - [Loading... spinner](http://jsbin.com/zuwime/1/edit?js,output)
 - [Redraw after all m.requests are complete](http://jsbin.com/paluha/edit?js,output)
+
+#### Animation
+- []()
 
 #### Mashups
 - [mithril + meteor DDP](http://jsbin.com/kohifu/8/edit?html,js,output) Meteor's live data updating protocol
@@ -106,7 +110,3 @@ Then come back here if you're still stuck.**
 - [Pagination](http://jsbin.com/reveno/2/edit?js,output) - while maintaining data through route changes
 
 - [Click list item to remove](http://jsfiddle.net/ciscoheat/dkyc0ryc/) - Uses GreenSock (GSAP) animation to fade
-
-- [Treebeard - A hierarchical data renderer](http://caneruguz.github.io/treebeard/demo/index.html) - sort, search, filter data
-
-- [Example using (Reactive) RxJS Observables](http://codepen.io/ericponto/pen/mJEyPL) - Fast search box with autocomplete
