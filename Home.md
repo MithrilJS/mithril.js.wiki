@@ -6,6 +6,8 @@ _Did you build something with Mithril? Share it here!_
 
 **[Main site](http://lhorie.github.io/mithril/index.html) | [Guide](http://lhorie.github.io/mithril/getting-started.html) | [API](http://lhorie.github.io/mithril/mithril.html) | [Learn Mithril](http://lhorie.github.io/mithril-blog) | [Community](http://lhorie.github.io/mithril/community.html)**
 
+#### [☞ Quick Slideshow Introduction](http://codepen.io/wulab/full/azxxvW)
+
 - [Community Projects](./Community-Projects)
 - [JOBS](./JOBS)
 <br><br>
