@@ -12,7 +12,7 @@ Then come back here if you're still stuck.**
   - [Scrolling](#scrolling)
   - [Routing](#routing)
   - [Loading indicators](#loading-indicators)
-  - [Animation](#animation)
+  - [Animation](#animation) - also see [Animation](./Community-Projects#animation) section of Community Projects
   - [Mashups](#mashups) - Mithril integration with other technologies
   - [Misc](#misc)
 
@@ -60,7 +60,8 @@ Then come back here if you're still stuck.**
 - [Redraw after all m.requests are complete](http://jsbin.com/paluha/edit?js,output)
 
 #### Animation
-- []()
+- [Basic CSS animation](http://jsbin.com/radaze/4/edit?js,output)
+
 
 #### Mashups
 - [mithril + meteor DDP](http://jsbin.com/kohifu/8/edit?html,js,output) Meteor's live data updating protocol
@@ -88,8 +89,6 @@ Then come back here if you're still stuck.**
 - [Sync 2 or more inputs](http://jsbin.com/dunagewudu/edit?html,js,output) - data binding
 
 - [Date stored in model](http://jsbin.com/rujuxo/1/edit?js,output)
-
-- [Basic CSS animation](http://jsbin.com/radaze/4/edit?js,output)
 
 - [POST with a CORS XHR](https://gist.github.com/barneycarroll/6836bdb13f00048f920b) - Avoid preflight OPTIONS conflicts
 
