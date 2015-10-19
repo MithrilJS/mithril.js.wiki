@@ -4,9 +4,9 @@
 
 - [Starter Kits](#starter-kits)
 - [Templating](#templating)
-- [CSS Styles](#styles) - see Animation for CSS animations
+- [CSS Styles](#styles) - for CSS animations see next section
+- [Animation](#animation) - also see [Animation](./Recipes-and-Snippets#animation) section in Recipes and Snippets
 - [Routing](#routing)
-- [Animation](#animation)
 - [Custom events](#custom-events)
 - [Testing](#testing)
 - [Isomorphism](#isomorphism)
