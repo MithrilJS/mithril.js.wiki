@@ -11,3 +11,5 @@
 - [Mithril as a Game Engine](https://github.com/JoshGalvin/techdocs/blob/master/mithril-for-gaming.md)
 
 - [Introductory Slideshow](http://www.slideshare.net/ShoyoKyo/js-framework-mithril) - in Japanese, but Mithril code clear
+
+- [(Youtube) Let's Code - building a chat app](https://www.youtube.com/watch?v=8Pzqxla9u1s) - Mithril integration begins in lesson 5
