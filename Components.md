@@ -11,6 +11,7 @@
   - [Select](#select)
   - [Radio Buttons](#radio)
   - [Infinite Scroll](#infinite-scroll)
+  - [Content Sliders](#content-sliders)
   - [Data](#data) - sort, search, filter
   - [Search Box](#search) - in-page & site
   - [Twitter](#twitter)
@@ -69,9 +70,15 @@
 
 - [Infinite Scroll](http://jsfiddle.net/7JNUy/1/)
 
-### Data
+- [Infinite Scroll](https://github.com/ArthurClemens/mithril-infinite) - Infinite scroll for Mithril
 
+### Data
 - [Treebeard - A hierarchical data renderer](http://caneruguz.github.io/treebeard/demo/index.html) - sort, search, filter data
+
+### Content Sliders
+- [Mithril Slider](https://github.com/ArthurClemens/mithril-slider) - Content slider for Mithril
+- [Mithril Page Slider](https://github.com/ArthurClemens/mithril-page-slider) - Page slider for Mithril
+
 
 ### Search
 
