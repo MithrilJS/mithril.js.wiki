@@ -42,4 +42,6 @@
 
 - [github-event-viewer](https://github.com/meganemura/github-event-viewer) - GitHub Event Viewer for repository events - [Demo](https://meganemura.github.io/github-event-viewer/)
 
-- [Kakuzuge](https://github.com/hico-horiuchi/kakuzuke) - **Current Streak** table of Github users you follow  
+- [Kakuzuge](https://github.com/hico-horiuchi/kakuzuke) - **Current Streak** table of Github users you follow
+
+- [mithril-admin](https://github.com/kopa-app/mithril-admin) - Admin interface for RestFull web-services
