@@ -53,7 +53,9 @@ Then come back here if you're still stuck.**
 
 #### Scrolling
 - [Infinite Scroll](http://jsfiddle.net/7JNUy/1/)
+- [Infinite Scroll](https://github.com/ArthurClemens/mithril-infinite) - Infinite scroll for Mithril
 - [Scroll Occlusion plugin](https://gist.github.com/barneycarroll/f4b4b37e5151a76debdb)
+
 
 #### Drag-and-Drop
 
