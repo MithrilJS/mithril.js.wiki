@@ -10,6 +10,7 @@ Then come back here if you're still stuck.**
 - [Community Contributions](#community-contributions)
   - [Authentication](#authentication)
   - [Scrolling](#scrolling)
+  - [Drag-and-Drop](#drag-and-drop)
   - [Routing](#routing)
   - [Loading indicators](#loading-indicators)
   - [Animation](#animation) - also see [Animation](./Community-Projects#animation) section of Community Projects
@@ -53,6 +54,10 @@ Then come back here if you're still stuck.**
 #### Scrolling
 - [Infinite Scroll](http://jsfiddle.net/7JNUy/1/)
 - [Scroll Occlusion plugin](https://gist.github.com/barneycarroll/f4b4b37e5151a76debdb)
+
+#### Drag-and-Drop
+
+- [integration with Dragula](http://codepen.io/henn1nk/pen/RWWrGo?editors=001)
 
 #### Loading Indicators
 - [Background AJAX Loading Indicator](https://gist.github.com/pelonpelon/06cfcb1d803e67f3f8cb)
