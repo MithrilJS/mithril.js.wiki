@@ -10,7 +10,7 @@
 - [Routing](#routing)
 - [Custom events](#custom-events)
 - [Testing](#testing)
-- [Isomorphism](#isomorphism)
+- [Isomorphism](#isomorphism) (server-side javascript)
 - [Database Connectivity](#databases)
 - [I18N](#i18n)
 - [Components](https://github.com/lhorie/mithril.js/wiki/Components)
@@ -61,6 +61,8 @@
 
 - [Mithril Material Design Icons](https://github.com/ArthurClemens/mithril-material-design-icons) - Material Design SVG icons as Mithril elements
 
+- [jade-mithrilier](https://github.com/imrefazekas/jade-mithrilier) - A design-focused abstraction layer over Mithril. Provides a small utility library to allow you to better harmonise your MVC strategy with server-side models and rendering processes
+
 ### Styles
 
 - [mss - CSS library/compiler](https://github.com/winterland1989/mss/) - Compiles javascript objects into CSS then inserts it into the \<head\> of the document. [EXAMPLE](https://github.com/winterland1989/mss/#applications) with Mithril (uses coffeescript)
@@ -100,6 +102,8 @@
 - [misojs](https://github.com/jsguy/misojs): MIthril [iSOmorphic](https://groups.google.com/forum/#!topic/mithriljs/pxpj2MMIRYs) JavaScript framework
 
 - [Another attempt](https://github.com/Satyam/mithril-isomorphic) at making Mithril work both [on the client and the server](https://gist.github.com/StephanHoyer/bddccd9e159828867d2a)
+
+- see jade-mithrilier under [Templating](./Community-Projects/_edit#templating)
 
 ### Databases
 
