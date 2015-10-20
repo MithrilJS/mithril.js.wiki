@@ -103,7 +103,7 @@
 
 - [Another attempt](https://github.com/Satyam/mithril-isomorphic) at making Mithril work both [on the client and the server](https://gist.github.com/StephanHoyer/bddccd9e159828867d2a)
 
-- see jade-mithrilier under [Templating](./Community-Projects/_edit#templating)
+- see jade-mithrilier under [Templating](./Community-Projects#templating)
 
 ### Databases
 
