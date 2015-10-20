@@ -9,7 +9,7 @@ Then come back here if you're still stuck.**
 - [Popular posts](#popular-posts) from Leo's [blog](http://lhorie.github.io/mithril-blog/)
 - [Community Contributions](#community-contributions)
   - [Authentication](#authentication)
-  - [Scrolling](#scrolling)
+  - [Infinite Scroll](./Components#infinite-scroll)
   - [Drag-and-Drop](#drag-and-drop)
   - [Routing](#routing)
   - [Loading indicators](#loading-indicators)
@@ -50,12 +50,6 @@ Then come back here if you're still stuck.**
 - [Sort Routes Logically](https://gist.github.com/maranomynet/b3070a9aa08219566508) 
 - [Common header and footer on route change 1](http://jsfiddle.net/barney/7j4xgeye/)
 - [Common header and footer on route change 2](http://jsfiddle.net/7j4xgeye/72/)
-
-#### Scrolling
-- [Infinite Scroll](http://jsfiddle.net/7JNUy/1/)
-- [Infinite Scroll](https://github.com/ArthurClemens/mithril-infinite) - Infinite scroll for Mithril
-- [Scroll Occlusion plugin](https://gist.github.com/barneycarroll/f4b4b37e5151a76debdb)
-
 
 #### Drag-and-Drop
 
