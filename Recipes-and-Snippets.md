@@ -51,6 +51,10 @@ Then come back here if you're still stuck.**
 - [Common header and footer on route change 1](http://jsfiddle.net/barney/7j4xgeye/)
 - [Common header and footer on route change 2](http://jsfiddle.net/7j4xgeye/72/)
 
+#### Model Patterns
+
+- [A store-based model layer](https://gist.github.com/mindeavor/f7f88c1fe093159328a0)
+
 #### Drag-and-Drop
 
 - [integration with Dragula](http://codepen.io/henn1nk/pen/RWWrGo?editors=001)
