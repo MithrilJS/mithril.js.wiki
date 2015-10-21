@@ -47,6 +47,8 @@
 
 - [Basic todo, with babel and msx](https://github.com/kolodny/mithril-todo-msx)
 
+- [generator-mithril-webpack](https://www.npmjs.com/package/generator-mithril-webpack) - Yeoman generator for Mithril.js applications utililizing ES6 and WebPack
+
 ### Templating
 
 - [MSX](https://github.com/insin/msx) - React-based preprocessor that allows Mithril templates to be written with HTML syntax (e.g. `<div></div>` instead of `m("div")`)
