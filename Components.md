@@ -28,7 +28,7 @@
 
 - [Polythene](http://polythene.js.org/) - Polymer inspired modular implementation of Material Design
 
-- [mithril-mdl](https://github.com/PaulAvery/node-mithril-mdl) - Material Design Lite components via mithril.js
+- [mithril-mdl](https://github.com/PaulAvery/node-mithril-mdl) - Material Design Lite components
 
 ## Examples
 
