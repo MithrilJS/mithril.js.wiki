@@ -43,6 +43,7 @@ Then come back here if you're still stuck.**
 - [Authentication with conditional routing (Generalized, IE11+)](https://gist.github.com/impinball/2e1a78f24f1979f2b7eb)
 
 #### Routing
+- [Basic routing example](http://jsbin.com/gonuvo/edit?js,output) - switch routes from component
 - [Wildcard routes](https://gitter.im/lhorie/mithril.js?at=553bdd1763c55be30636a16b)
 - [Simple router wrapper](https://gist.github.com/ArthurClemens/1b06a661c14bdb369f7c)
 - [Unique routes for page with/without overlay](http://jsbin.com/zutisu/4/edit?html,js,output)
