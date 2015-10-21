@@ -14,7 +14,9 @@
   - [Content Sliders](#content-sliders)
   - [Data](#data) - sort, search, filter
   - [Search Box](#search) - in-page & site
+  - [Tooltips](#tooltips)
   - [Twitter](#twitter)
+  - [Misc](#misc)
 
 ## Collections
 
@@ -30,20 +32,6 @@
 
 ## Examples
 
-- [sm-table](https://github.com/pinguxx/sm-table) -- semantic-ui data table widget with optional [pagination](https://github.com/pinguxx/sm-pagination)
-
-- [simple select component](https://github.com/lhorie/mithril.js/issues/81) - a simple component that wraps around 
-
-- [Nested Components](http://jsbin.com/yabuwa/edit?html,js,output) - DEPRECATED. USE MODERN COMPONENTS
-
-- [Animated Page Flip](http://jsfiddle.net/tinchoz49/up27xn2v/6/) - with velocity.js
-
-- [Video chooser/player](http://jsfiddle.net/up2nv7Lm/) + example of paging a long list
-
-- [Tooltips](http://jsfiddle.net/up27xn2v/8/)
-
-- [Autocomplete](http://codepen.io/ericponto/pen/mJEyPL)
-
 ### Modals
 
 - [Basic modal/popup/dialog](http://jsbin.com/bajimi/edit?css,js,output)
@@ -57,6 +45,8 @@
 ### Select
 
 - [Select](http://jsbin.com/yoqiwu/edit?html,js,output)
+
+- [simple select component](https://github.com/lhorie/mithril.js/issues/81) - a simple component that wraps around 
 
 ### Radio
 
@@ -86,6 +76,23 @@
 
 - [Search Github for repository](http://codepen.io/ericponto/pen/mJEyPL) - uses (Reactive) RxJS Observables + auto-complete
 
+### Tooltips
+
+- [basic tooltip](https://gist.github.com/StephanHoyer/640fa4cb29eaa9d45b78) - always appears below
+
+- [Tooltips](http://jsfiddle.net/up27xn2v/8/)
+
 ### Twitter
 
 - Post to Twitter [ [javascript](http://jsbin.com/zeselo/edit?js,output) ] [ [coffeescript](http://jsbin.com/mihuja/edit?js,output) ]
+
+### Misc
+
+- [sm-table](https://github.com/pinguxx/sm-table) -- semantic-ui data table widget with optional [pagination](https://github.com/pinguxx/sm-pagination)
+
+- [Nested Components](http://jsbin.com/yabuwa/edit?html,js,output) - DEPRECATED. USE MODERN COMPONENTS
+
+- [Animated Page Flip](http://jsfiddle.net/tinchoz49/up27xn2v/6/) - with velocity.js
+
+- [Video chooser/player](http://jsfiddle.net/up2nv7Lm/) + example of paging a long list
+
