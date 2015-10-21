@@ -1,5 +1,25 @@
-- [Starter Kits](Community-Projects#starter-kits)
+- [Starter Kits](#starter-kits)
 
 - Sublime Text shortcuts - download the [sublime package](https://packagecontrol.io/packages/Mithrilizer) or add this [json file](https://gist.github.com/Bondifrench/5fab0beeddb901ddcea1) to your User packages
 
 - [Livereload gulp plugin](https://github.com/AlexeyGrishin/gulp-livereload-mithril) for mithril views ([demo](https://github.com/AlexeyGrishin/live-reload-mithril-demo))
+
+### Starter Kits
+
+- [mithril-rails](https://github.com/mrsweaters/mithril-rails) - a Rails gem that includes MSX
+
+- [mithril boilerplate](https://github.com/velveteer/mithril-boilerplate) - A setup to get up and running with Mithril in an NodeJS environment. Includes LESS.
+
+- [another mithril boilerplate](https://github.com/ng-vu/mithril-boilerplate) - Another setup to get up and running with Mithril in NodeJS. Includes MSX, LESS and Bootstrap.
+
+- [mithril coffee starter](https://github.com/Whoaa512/mithril-coffee-gulp-seed) Basic setup for Mithril with CoffeeScript, Browserify, LESS, and Bootstrap out of the box.
+
+- [mithril-hx](https://github.com/ciscoheat/mithril-hx) Mithril for the modern cross-platform language [Haxe](http://haxe.org).
+
+- [mithril-quickstart](https://github.com/konsumer/mithril-quickstart) Quick start with NodeJs, Express, themable using bootswatch, authentication using JWT+bcrypt+mongodb and in-memory dev mongodb
+
+- [node-catapult](https://github.com/mindeavor/node-catapult) - A minimal starter project that includes express, browserify, and Mithril. Built for ease of extension for your own needs.
+
+- [Basic todo, with babel and msx](https://github.com/kolodny/mithril-todo-msx)
+
+- [generator-mithril-webpack](https://www.npmjs.com/package/generator-mithril-webpack) - Yeoman generator for Mithril.js applications utililizing ES6 and WebPack
