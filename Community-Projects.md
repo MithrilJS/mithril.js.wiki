@@ -3,7 +3,7 @@
 
 ***
 
-- [Starter Kits](./Developer-Tools/_edit#starter-kits)
+- [Starter Kits](./Developer-Tools#starter-kits)
 - [Templating](#templating)
 - [CSS Styles](#styles) - for CSS animations see next section
 - [Animation](#animation) - also see [Animation](./Recipes-and-Snippets#animation) section in Recipes and Snippets
