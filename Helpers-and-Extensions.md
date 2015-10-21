@@ -6,6 +6,7 @@
 - [Network Extensions](#network-extensions)
 - [Database Connectivity](Community-Projects#databases)
 - [Router Helpers](#router-helpers)
+- [Events](#events)
 - [Inline Editor](http://codepen.io/henn1nk/pen/GpgZxK) - minimal Mithril based WYSIWYG
 
 ***
@@ -176,4 +177,6 @@ m.route(document.getElementById("page"), "/", {
     "/project/:id": Router(project, "project")
 });
 ```
+## Events
 
+- [Pub/Sub mixin](https://gist.github.com/webcss/98fba43578c2954dd5cb)
