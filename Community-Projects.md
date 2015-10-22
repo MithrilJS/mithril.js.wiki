@@ -140,8 +140,6 @@
 
 ## Uncategorized
 
-- [Mixed MVC framework - Mithril.js Controller,View + Backbone Event,Model,Collection](https://github.com/y0ke/MithrilBackboneMVC)
-
 - [Talk with Slides to fork](https://github.com/StephanHoyer/mithril-talk) to introduce mithril to you local meetup
 
 - Proposals for event delegation/capturing ([1](https://groups.google.com/d/msg/mithriljs/EHBD2cHDiY8/ZfsiLdXBYwUJ), [2](https://gist.github.com/barneycarroll/16cdf52722f6addbdcd9), [3](https://www.npmjs.com/package/delegated))
