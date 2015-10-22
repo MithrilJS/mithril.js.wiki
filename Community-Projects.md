@@ -19,7 +19,7 @@
   - [Dependency Injection](#di)
   - [Bi-directional bindings](#bidi)
   - [Firebase integration](#firebase)
-- [Example Applications](./Example-Applications)
+- [Example Applications](./Example-Applications) - with code
 - [Pro Tips](#pro-tips)
 - [Forks](#forks)
 - [Uncategorized](#uncategorized)
