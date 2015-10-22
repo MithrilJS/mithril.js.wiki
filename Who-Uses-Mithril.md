@@ -48,3 +48,5 @@ Server-side framework written in Python and all the widgets are written with Mit
 [Dstllry](http://www.dstllry.co/) - personal blog (uses older Mithril v0.1.30) - [github repository](https://github.com/matthiasak/dstllry.co)
 
 [Spanish Level Test for Android](https://play.google.com/store/apps/details?id=com.listenandlearn.spanishleveltest) - An educational spanish level test created with Mithril v2.1(next)
+
+[Mail Developer](https://maildeveloper.com/demo) - HTML email editor.
