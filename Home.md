@@ -9,7 +9,7 @@ _Did you build something with Mithril? Share it here!_
 - [Community Projects](./Community-Projects)
 - [JOBS](./JOBS)
 <br><br>
-- [Tutorials](./Tutorials)
+- [Tutorials](./Tutorials-&-Videos-&-Slides)
 - [Starter Kits](./Community-Projects#starter-kits)
 - [Example Applications](./Example-Applications) - apps to study and emulate
 - [Developer Tools](./Developer-Tools)
