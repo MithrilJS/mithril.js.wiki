@@ -8,7 +8,7 @@
 - [CSS Styles](#styles) - for CSS animations see next section
 - [Animation](#animation) - also see [Animation](./Recipes-and-Snippets#animation) section in Recipes and Snippets
 - [Routing](#routing)
-- [Custom events](#custom-events)
+- [Custom events](#custom-events) - incl.Pub/Sub
 - [Testing](#testing)
 - [Isomorphism](#isomorphism) (server-side javascript)
 - [Database Connectivity](#databases)
@@ -16,7 +16,6 @@
 - [Components](https://github.com/lhorie/mithril.js/wiki/Components)
 - [Storage](#storage)
 - [Miscellaneous](#miscellaneous)
-  - [Pub/Sub](#pubsub)
   - [Dependency Injection](#di)
   - [Bi-directional bindings](#bidi)
   - [Firebase integration](#firebase)
@@ -72,6 +71,13 @@
 
 - [eventsMixin](https://gist.github.com/webcss/98fba43578c2954dd5cb#file-eventsmixin-js) - eventsMixin for Mithril for pain-free cross-component communication. Uses browser DOM events. Registered events are automatically removed on unload of component controller.
 
+- [PubSub mixin](https://gist.github.com/webcss/98fba43578c2954dd5cb#file-eventsmixin-js) - uses custom events
+
+- [PubSub](https://gist.github.com/jakobdamjensen/c63f179023556ef68ac4) - utilizes the browser eventsystem - communication between components
+
+- [mithril.bindings with pub/sub](https://github.com/jsguy/mithril.bindings) Succinct `bi-directional bindings` with pub/sub and the ability to create custom bindings.
+
+
 ### Testing
 
 - [mithril-query](https://github.com/StephanHoyer/mithril-query) A virtual Dom querying library to make traversal of templates easier for testing.
@@ -109,13 +115,6 @@
 - [mithril.bindings](https://github.com/jsguy/mithril.bindings) Succinct `bi-directional bindings` with pub/sub and the ability to create custom bindings.
 
 - [bidi.js by Barney Carroll](https://gist.github.com/barneycarroll/5b027897c6f07f131609) Component with `bi-directional bindings`. Can be used as extension to Mithril view language by patching m() [bidi example](http://jsfiddle.net/barney/g3zudyd3/) Uses the modulator extension.
-
-<a name="pubsub"></a>
-- [PubSub mixin](https://gist.github.com/webcss/98fba43578c2954dd5cb#file-eventsmixin-js) - uses custom events
-
-- [PubSub](https://gist.github.com/jakobdamjensen/c63f179023556ef68ac4) - utilizes the browser eventsystem - communication between components
-
-- [mithril.bindings with pub/sub](https://github.com/jsguy/mithril.bindings) Succinct `bi-directional bindings` with pub/sub and the ability to create custom bindings.
 
 <a name="firebase"></a>
 - [m.firebase](https://gist.github.com/webcss/5d59d15fb07204c7d732#file-m-firebase-js) - use `firebase` in conjunction with Mithril.
