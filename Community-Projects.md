@@ -19,6 +19,7 @@
   - [Dependency Injection](#di)
   - [Bi-directional bindings](#bidi)
   - [Firebase integration](#firebase)
+  - [Composable Apps](https://github.com/kopa-app/mithril-app)
 - [Example Applications](./Example-Applications) - with code
 - [Pro Tips](#pro-tips)
 - [Forks](#forks)
