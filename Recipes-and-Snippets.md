@@ -51,6 +51,7 @@ Then come back here if you're still stuck.**
 - [Sort Routes Logically](https://gist.github.com/maranomynet/b3070a9aa08219566508) 
 - [Common header and footer on route change 1](http://jsfiddle.net/barney/7j4xgeye/)
 - [Common header and footer on route change 2](http://jsfiddle.net/7j4xgeye/72/)
+- [Route dispatcher](http://jsbin.com/zenolu/edit?js,output) - deal with variable and unknown/unfound 404 routes
 
 #### Model Patterns
 
