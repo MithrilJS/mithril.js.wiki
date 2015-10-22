@@ -19,7 +19,6 @@
   - [Dependency Injection](#di)
   - [Bi-directional bindings](#bidi)
   - [Firebase integration](#firebase)
-  - [Infinite Scroll](#infinite)
 - [Example Applications](./Example-Applications)
 - [Pro Tips](#pro-tips)
 - [Forks](#forks)
@@ -127,9 +126,6 @@
 
 - [Mithril Solr](https://github.com/PebbleRoad/mithril-solr) - A Front-end Interface to Solr
 - [Mithril Pagination](https://github.com/PebbleRoad/mithril.paginate) - A Pagination component
-
-<a name="infinite"></a>
-- [Infinite Scroll](https://github.com/ArthurClemens/mithril-infinite) - Infinite scroll for Mithril
 
 - [Mithril Slider](https://github.com/ArthurClemens/mithril-slider) - Content slider for Mithril
 - [Mithril Page Slider](https://github.com/ArthurClemens/mithril-page-slider) - Page slider for Mithril
