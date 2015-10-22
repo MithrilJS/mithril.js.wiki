@@ -23,3 +23,7 @@
 - [Basic todo, with babel and msx](https://github.com/kolodny/mithril-todo-msx)
 
 - [generator-mithril-webpack](https://www.npmjs.com/package/generator-mithril-webpack) - Yeoman generator for Mithril.js applications utililizing ES6 and WebPack
+
+- [Mixed MVC framework - Mithril.js Controller,View + Backbone Event,Model,Collection](https://github.com/y0ke/MithrilBackboneMVC)
+
+
