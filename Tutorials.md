@@ -15,3 +15,6 @@
 - [(Youtube) Let's Code - building a chat app](https://www.youtube.com/watch?v=8Pzqxla9u1s) - Mithril integration begins in lesson 5
 
 - [(Youtube) Mithril Intro at rvk.js meetup](https://www.youtube.com/watch?v=J-zTZtFdjFw) - includes online examples and slides
+
+- [Talk with Slides to fork](https://github.com/StephanHoyer/mithril-talk) to introduce mithril to you local meetup
+
