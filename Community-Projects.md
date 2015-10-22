@@ -8,7 +8,7 @@
 - [CSS Styles](#styles) - for CSS animations see next section
 - [Animation](#animation) - also see [Animation](./Recipes-and-Snippets#animation) section in Recipes and Snippets
 - [Routing](#routing)
-- [Custom events](#custom-events) - incl.Pub/Sub
+- [Custom events](#custom-events) - incl.Pub/Sub - also see [here](./Helpers-and-Extensions#events)
 - [Testing](#testing)
 - [Isomorphism](#isomorphism) (server-side javascript)
 - [Database Connectivity](#databases)
