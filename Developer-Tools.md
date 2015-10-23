@@ -26,5 +26,5 @@
 
 - [Mixed MVC framework - Mithril.js Controller,View + Backbone Event,Model,Collection](https://github.com/y0ke/MithrilBackboneMVC)
 
-- [jspm-mithril](https://github.com/capaj/jspm-mithril) - Mithril.js boilerplate with hot reloading modules: standard, husky, grunt, chai
+- [jspm-mithril](https://github.com/capaj/jspm-mithril) - Mithril.js boilerplate with hot reloading modules: standard, jsdom, husky, grunt, chai
 
