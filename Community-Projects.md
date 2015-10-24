@@ -145,6 +145,8 @@
 
 - [SVG icon example](https://www.snip2code.com/Snippet/196199/SVG-Icons-with-mithril-js) - Read about [SVG in the documentation](http://lhorie.github.io/mithril/mithril.html#svg)
 
+- [MMSVG - Mithril-ified SVG icons](https://github.com/ArthurClemens/mmsvg) - to `require` SVG icons in JS code
+
 - [Finite State Machine (FSM)](https://gist.github.com/pelonpelon/aad56813a99946d64f38)
 
 ## Lab experiments
