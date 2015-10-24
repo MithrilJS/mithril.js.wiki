@@ -15,6 +15,7 @@
 - [I18N](#i18n)
 - [Components](https://github.com/lhorie/mithril.js/wiki/Components)
 - [Storage](#storage)
+- [User Interface](#user-interface)
 - [Miscellaneous](#miscellaneous)
   - [Dependency Injection](#di)
   - [Bi-directional bindings](#bidi)
@@ -106,6 +107,16 @@
 
 - [Mithril-storage](https://github.com/kawan16/mithril-storage) - A storage library for your Mithril applications (cookies, localStorage, sessionStorage, in-memory). 
 
+
+### User Interface
+
+- [Mithril Pagination](https://github.com/PebbleRoad/mithril.paginate) - A Pagination component
+- [Mithril Slider](https://github.com/ArthurClemens/mithril-slider) - Content slider for Mithril
+- [Mithril Page Slider](https://github.com/ArthurClemens/mithril-page-slider) - Page slider for Mithril
+- [SVG icon example](https://www.snip2code.com/Snippet/196199/SVG-Icons-with-mithril-js) - Read about [SVG in the documentation](http://lhorie.github.io/mithril/mithril.html#svg)
+- [MMSVG - Mithril-ified SVG icons](https://github.com/ArthurClemens/mmsvg) - to `require` SVG icons in JS code
+
+
 ### Miscellaneous
 
 <a name="di"></a>
@@ -126,10 +137,6 @@
 - [Superflux](https://github.com/dvcolgan/superflux), an opinionated model layer for Mithril based on Flux
 
 - [Mithril Solr](https://github.com/PebbleRoad/mithril-solr) - A Front-end Interface to Solr
-- [Mithril Pagination](https://github.com/PebbleRoad/mithril.paginate) - A Pagination component
-
-- [Mithril Slider](https://github.com/ArthurClemens/mithril-slider) - Content slider for Mithril
-- [Mithril Page Slider](https://github.com/ArthurClemens/mithril-page-slider) - Page slider for Mithril
 
 ## Pro Tips
 
@@ -142,10 +149,6 @@
 ## Uncategorized
 
 - Proposals for event delegation/capturing ([1](https://groups.google.com/d/msg/mithriljs/EHBD2cHDiY8/ZfsiLdXBYwUJ), [2](https://gist.github.com/barneycarroll/16cdf52722f6addbdcd9), [3](https://www.npmjs.com/package/delegated))
-
-- [SVG icon example](https://www.snip2code.com/Snippet/196199/SVG-Icons-with-mithril-js) - Read about [SVG in the documentation](http://lhorie.github.io/mithril/mithril.html#svg)
-
-- [MMSVG - Mithril-ified SVG icons](https://github.com/ArthurClemens/mmsvg) - to `require` SVG icons in JS code
 
 - [Finite State Machine (FSM)](https://gist.github.com/pelonpelon/aad56813a99946d64f38)
 
