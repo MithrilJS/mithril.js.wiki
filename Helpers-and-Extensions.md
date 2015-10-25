@@ -8,6 +8,7 @@
 - [Router Helpers](#router-helpers)
 - [Events](#events)
 - [Inline Editor](http://codepen.io/henn1nk/pen/GpgZxK) - minimal Mithril based WYSIWYG
+- [m.prop with callback](#mprop-with-callback)
 
 ***
 
@@ -176,4 +177,21 @@ var component2 = {
   }
 }
 ```
+## m.prop with callback
 
+```javascript
+var propCallback = function(store, callback){
+  return function(value){
+    if(arguments.length){
+      callback(value);
+      store = value;
+    }
+   return store;
+  }
+};
+
+//which could then be use like so:
+myDomDestroyer = propCallback('', function(){
+  //destroy DOM
+});
+```
