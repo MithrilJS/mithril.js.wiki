@@ -45,3 +45,5 @@
 - [Kakuzuge](https://github.com/hico-horiuchi/kakuzuke) - **Current Streak** table of Github users you follow
 
 - [mithril-admin](https://github.com/kopa-app/mithril-admin) - Admin interface for RestFull web-services
+
+- [funkollect.io](http://funkollect.io/) - Funko Pop! collection manager.
