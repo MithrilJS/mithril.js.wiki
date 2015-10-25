@@ -8,7 +8,7 @@
 - [Router Helpers](#router-helpers)
 - [Events](#events)
 - [Inline Editor](http://codepen.io/henn1nk/pen/GpgZxK) - minimal Mithril based WYSIWYG
-- [m.prop with callback](#mprop-with-callback)
+- [m.prop with callback](#mprop-with-callback) - do something when set/get
 
 ***
 
