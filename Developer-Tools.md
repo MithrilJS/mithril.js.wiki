@@ -28,3 +28,4 @@
 
 - [jspm-mithril](https://github.com/capaj/jspm-mithril) - Mithril.js boilerplate with hot reloading modules: standard, jsdom, husky, grunt, chai
 
+- [Mithril-Redux Starter](https://github.com/bmartel/mithril-redux-starter-webpack) - uses webpack
