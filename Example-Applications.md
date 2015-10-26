@@ -48,4 +48,6 @@
 
 - [mithril-admin](https://github.com/kopa-app/mithril-admin) - Admin interface for RestFull web-services
 
-- [funkollect.io](http://funkollect.io/) - Funko Pop! collection manager.
+- [funkollect.io](http://funkollect.io/) - Funko Pop! collection manager
+
+- [Mithril version of React-employee-directory](https://github.com/Bondifrench/mithril-employee-directory) - Sample Mobile Application with Mithril and Cordova
