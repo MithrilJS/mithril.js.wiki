@@ -16,6 +16,10 @@
 
 - [todoMVC by nordfjord](https://github.com/nordfjord/mithrilexamples/tree/master/todomvc)
 
+- [Infinite Scroll](https://github.com/ArthurClemens/mithril-infinite) - by ArthurClemens
+- [Slider](https://github.com/ArthurClemens/mithril-slider) - by ArthurClemens
+- [Page Slider](https://github.com/ArthurClemens/mithril-page-slider) - by ArthurClemens
+
 - [chessground](https://github.com/ornicar/chessground) A featureful, multipurpose chess board UI with mobile support. To be used standalone, or as a Mithril component.
 
 - [lichess.org](https://github.com/ornicar/lila/tree/master/ui) The second most popular chess server. Uses 7 distinct mithril projects to handle playing, puzzles, analysis, tournaments, and more.
