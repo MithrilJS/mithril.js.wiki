@@ -42,6 +42,8 @@
 
 - [Bootstrap Modal](http://jsbin.com/fatupozopa/12/edit?html,css,js,output)
 
+- [mithril-modal](https://github.com/llambda/mithril-modal) - common.js with inline styles
+
 ### Select
 
 - [Select](http://jsbin.com/yoqiwu/edit?html,js,output)
