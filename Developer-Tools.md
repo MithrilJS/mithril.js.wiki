@@ -4,6 +4,8 @@
 
 - [Livereload gulp plugin](https://github.com/AlexeyGrishin/gulp-livereload-mithril) for mithril views ([demo](https://github.com/AlexeyGrishin/live-reload-mithril-demo))
 
+- [Mithril with Amok](https://gist.github.com/barneycarroll/de16bdff255344873439) - Amok is a js hot-loader
+
 ### Starter Kits
 
 - [mithril-rails](https://github.com/mrsweaters/mithril-rails) - a Rails gem that includes MSX
