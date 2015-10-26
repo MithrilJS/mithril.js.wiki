@@ -12,7 +12,9 @@
 
 - [TodoMVC.com](https://github.com/tastejs/todomvc/tree/gh-pages/examples/mithril) - not always up-to-date with the current version of Mithril, but worth a look.
 
-- [todomvc in livescript](https://github.com/farzher/mithril-livescript-todomvc) Possibly the smallest todomvc implementation
+- [todoMVC in livescript](https://github.com/farzher/mithril-livescript-todomvc) Possibly the smallest todomvc implementation
+
+- [todoMVC by nordfjord](https://github.com/nordfjord/mithrilexamples/tree/master/todomvc)
 
 - [chessground](https://github.com/ornicar/chessground) A featureful, multipurpose chess board UI with mobile support. To be used standalone, or as a Mithril component.
 
