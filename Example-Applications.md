@@ -6,8 +6,6 @@
 
 ***
 
-- [kyill-thrill](https://github.com/eiriksm/kyll-thrill) - a small single-request blog tool that uses Jekyll and Mithril
-
 - [todomvc-mithril](https://github.com/jpmonette/todomvc-mithril) - an implementation of TodoMVC in Mithril
 
 - [TodoMVC.com](https://github.com/tastejs/todomvc/tree/gh-pages/examples/mithril) - not always up-to-date with the current version of Mithril, but worth a look.
@@ -55,3 +53,6 @@
 - [funkollect.io](http://funkollect.io/) - Funko Pop! collection manager
 
 - [Mithril version of React-employee-directory](https://github.com/Bondifrench/mithril-employee-directory) - Sample Mobile Application with Mithril and Cordova
+
+- [kyill-thrill](https://github.com/eiriksm/kyll-thrill) - a small single-request blog tool that uses Jekyll and Mithril
+
