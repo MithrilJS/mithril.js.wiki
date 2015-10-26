@@ -1,8 +1,7 @@
 **LINKS to independent applications using Mithril**
 
-***Examples to study and emulate***
-
-*for something a little more basic, try one of the* [starter kits](https://github.com/lhorie/mithril.js/wiki/Community-Projects#starter-kits)
+***Examples to study and emulate***<br>
+*for something a little more basic, the* [starter kits](https://github.com/lhorie/mithril.js/wiki/Community-Projects#starter-kits) *tend to have an example application*
 
 ***
 
