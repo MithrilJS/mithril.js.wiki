@@ -12,7 +12,7 @@
 - [Testing](#testing)
 - [Isomorphism](#isomorphism) (server-side javascript)
 - [Database Connectivity](#databases)
-- [I18N](#i18n)
+- [I18N](#i18n) - translation
 - [Components](https://github.com/lhorie/mithril.js/wiki/Components)
 - [Storage](#storage)
 - [User Interface](#user-interface)
@@ -97,11 +97,13 @@
 
 [Mithril Postrest](https://github.com/catarse/mithril.postgrest) - Help you authenticating in a PostgREST server
 
-### I18N
+### I18N Translation
 
 - [Mithril-translate](https://github.com/kawan16/mithril-translate) - i18n for your Mithril applications
 
 - [translate.js](https://github.com/StephanHoyer/translate.js) - i18n translations with support for placeholders and multiple plural forms
+
+- [Example in production](https://github.com/flarum/core/blob/master/js/lib/Translator.js)
 
 ### Storage
 
