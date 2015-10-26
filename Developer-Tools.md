@@ -31,3 +31,5 @@
 - [jspm-mithril](https://github.com/capaj/jspm-mithril) - Mithril.js boilerplate with hot reloading modules: standard, jsdom, husky, grunt, chai
 
 - [Mithril-Redux Starter](https://github.com/bmartel/mithril-redux-starter-webpack) - uses webpack
+
+- [Mithril-Redux Starter](https://github.com/mijime/mithril-redux-starter-hmr) - uses Browserfy-hmr (hot model replacement)
