@@ -78,6 +78,8 @@
 
 - [Search Github for repository](http://codepen.io/ericponto/pen/mJEyPL) - uses (Reactive) RxJS Observables + auto-complete
 
+- [Incremental Search](http://jsfiddle.net/mindeavor/rpxwedje/)
+
 ### Tooltips
 
 - [basic tooltip](https://gist.github.com/StephanHoyer/640fa4cb29eaa9d45b78) - always appears below
