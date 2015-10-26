@@ -10,7 +10,8 @@
 1. How can I add animation to my Mithril app?
 
   - Leo wrote an article on integrating velocity.js [here](http://lhorie.github.io/mithril-blog/velocity-animations-in-mithril.html).
-  - There are community projects dealing with animation [here](https://github.com/lhorie/mithril.js/wiki/Community-Projects-and-Snippets#animation).
+  - There are community projects dealing with animation [here](./Community-Projects#animation).
+  - The Recipes and Snippets page has a few suggestions [here](./Recipes-and-Snippets#animation)
   - [Animated Page Flip](http://jsfiddle.net/tinchoz49/up27xn2v/6/)
   - [CSS translate](http://jsbin.com/sewoza/5/edit?js,output)
 
