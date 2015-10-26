@@ -22,6 +22,8 @@ m.withValue = function (callback) {
 }
 ```
 
+- [Stephan Hoyer's collection of view helpers](https://gist.github.com/StephanHoyer/85068ae7b0a174216d00)
+
 ## Component Helpers
 
 #### m.initComponent
