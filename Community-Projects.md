@@ -155,3 +155,4 @@
 ## Lab experiments
 
 - [MALT - Flux Experiments with alt.js](https://github.com/Satyam/malt)
+- [mithril-objectify](https://github.com/tivac/mithril-objectify/) - Optimize m() calls into simple JS objects via API, CLI, or Browserify
