@@ -37,6 +37,7 @@
   - call m.route in a setTimeout with duration 0 (This is a quirk of v0.2.0)
 
 1. Why is the view redrawn on every key press?
-  - oninput fires at each single character change in the field (all on- events cause a redraw)
+  - all on- events cause a redraw
+  - oninput fires at each single character change in the field
   - onchange fires when the field is blurred etc. (try this) 
   - https://developer.mozilla.org/en-US/docs/Web/Events/change
