@@ -7,6 +7,7 @@ Then come back here if you're still stuck.**
 ***
 
 - [Popular posts](#popular-posts) from Leo's [blog](http://lhorie.github.io/mithril-blog/)
+- [Common problems/questions](#common-problems) - culled from the [forum](https://groups.google.com/forum/#!forum/mithriljs) and the [chat room](https://gitter.im/lhorie/mithril.js)
 - [Community Contributions](#community-contributions)
   - [Authentication](#authentication)
   - [Infinite Scroll](./Components#infinite-scroll)
@@ -32,6 +33,14 @@ Then come back here if you're still stuck.**
 - [Class and Models within Mithril controllers](http://lhorie.github.io/mithril-blog/prototypes-closures-and-the-zen-of-javascript-oop.html) - Closure-based approach or this.based approach, class  inheritance, private properties, lexical scoping, see also comments from Barney Carroll on use of factories, prototypal inheritance
 - [Use of Third party libraries, animations](http://lhorie.github.io/mithril-blog/velocity-animations-in-mithril.html) - Use of `config` to handle real DOM elements and arbitrary DOM manipulation, use of helper function with `element, isInitialized, context`, example of`fadesIn` and `fadesOut`, running an arbitrary callback when an animation finishes.
 - Another [example](https://gist.github.com/lhorie/07c61012aaa2f196c9d4) of using a third party libary (jQuery) and the `config` attribute to create a simple modal
+
+### Common Problems
+
+- View is redrawn on every key press
+  - oninput fires at each single character change in the field
+  - onchange fires when the field is blurred etc.
+  - https://developer.mozilla.org/en-US/docs/Web/Events/change
+
 
 ### Community Contributions
 
