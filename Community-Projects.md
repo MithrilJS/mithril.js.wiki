@@ -158,3 +158,4 @@
 
 - [MALT - Flux Experiments with alt.js](https://github.com/Satyam/malt)
 - [mithril-objectify](https://github.com/tivac/mithril-objectify/) - Optimize m() calls into simple JS objects via API, CLI, or Browserify
+- [arkenstone](https://github.com/barneycarroll/arkenstone) - Powerful and flexible componentization for Mithril
