@@ -9,6 +9,7 @@
 - [Events](#events)
 - [Inline Editor](http://codepen.io/henn1nk/pen/GpgZxK) - minimal Mithril based WYSIWYG
 - [m.prop with callback](#mprop-with-callback) - do something when set/get
+- [replace m.prop with POJO](https://gist.github.com/mindeavor/0bf02f1f21c72de9fb49) - m.prop is difficult to debug
 
 ***
 
