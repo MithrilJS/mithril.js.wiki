@@ -12,7 +12,8 @@
 
 - [Introductory Slideshow](http://www.slideshare.net/ShoyoKyo/js-framework-mithril) - in Japanese, but Mithril code clear
 
-- [(Youtube) Let's Code - building a chat app](https://www.youtube.com/watch?v=8Pzqxla9u1s) - Mithril integration begins in lesson 5
+- [(Youtube) Let's Code - Building a chat app](https://www.youtube.com/watch?v=8Pzqxla9u1s) - Mithril integration  in lessons 5 and 6 (backend, socket.io, ui)
+
 
 - [(Youtube) Mithril Intro at rvk.js meetup](https://www.youtube.com/watch?v=J-zTZtFdjFw) - includes online examples and slides
 
