@@ -51,3 +51,8 @@ m.route(body, '/', {
 '/:other': my404component
 });
 ```
+
+1. How do I re-initialize all controllers in my app?
+```
+m.route( m.route() )
+```
