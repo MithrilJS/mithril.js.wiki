@@ -53,5 +53,7 @@
 
 - [Mithril version of React-employee-directory](https://github.com/Bondifrench/mithril-employee-directory) - Sample Mobile Application with Mithril and Cordova
 
+- [mithril-trader](https://github.com/Bondifrench/mithril-trader) - Real Time Trader Desktop with Mithril, Node.js and Socket.io
+
 - [kyill-thrill](https://github.com/eiriksm/kyll-thrill) - a small single-request blog tool that uses Jekyll and Mithril
 
