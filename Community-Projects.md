@@ -4,8 +4,9 @@
 ***
 
 - [Starter Kits](./Developer-Tools#starter-kits)
-- [Templating](#templating)
+- [Precompilers](#precompilers) -(preprocessors) JS • MSX • CSS 
 - [CSS Styles](#styles) - for CSS animations see next section
+- [Theming]()(#theming) - bootstrap, polymer, material design components/themes
 - [Animation](#animation) - also see [Animation](./Recipes-and-Snippets#animation) section in Recipes and Snippets
 - [Routing](#routing)
 - [Custom events](#custom-events) - incl.Pub/Sub - also see [here](./Helpers-and-Extensions#events)
@@ -28,25 +29,15 @@
 - [LAB](#lab-experiments) - experiments that may lead to future projects
 
 
-### Templating
+### Theming
 
-- [MSX](https://github.com/insin/msx) - React-based preprocessor that allows Mithril templates to be written with HTML syntax (e.g. `<div></div>` instead of `m("div")`)
+- [mithril-bootstrap](https://github.com/ng-vu/mithril-bootstrap) - a lot of work has been done porting bootstrap to Mithril but the project is still in development.
 
-- [msx-reader](https://github.com/sdemjanenko/msx-reader) - another MSX reader for JavaScript, powered by sweet.js
+- [Polythene](http://polythene.js.org/) - Polymer inspired modular implementation of Material Design
 
-- [mithrilify](https://github.com/sectore/mithrilify) Browserify transform for converting Mithril view templates
-
-- [mithril.sugarTags](https://github.com/jsguy/mithril.sugartags) Sugar'd tags for use with Mithril views, much nicer and succinct compared to normal view definitions with the same benefits
-
-- [mithril-n](https://github.com/tomekwi/mithril-n) - pure DOM nodes in Mithril templates
+- [mithril-mdl](https://github.com/PaulAvery/node-mithril-mdl) - Material Design Lite components
 
 - [Mithril Material Design Icons](https://github.com/ArthurClemens/mithril-material-design-icons) - Material Design SVG icons as Mithril elements
-
-- [jade-mithrilier](https://github.com/imrefazekas/jade-mithrilier) - A design-focused abstraction layer over Mithril. Provides a small utility library to allow you to better harmonise your MVC strategy with server-side models and rendering processes
-
-### Styles
-
-- [mss - CSS library/compiler](https://github.com/winterland1989/mss/) - Compiles javascript objects into CSS then inserts it into the \<head\> of the document. [EXAMPLE](https://github.com/winterland1989/mss/#applications) with Mithril (uses coffeescript)
 
 ### Routing
 
