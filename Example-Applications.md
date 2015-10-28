@@ -23,6 +23,8 @@
 
 - [Myth player](https://github.com/altunyurt/myth-player) A simple html5 video player
 
+- [Node-Mithril-Chat](https://github.com/Bondifrench/Node-Mithril-Chat) - A sample chat app using NodeJS ExpressJS Socket.io and Mithril (Bondifrench)
+
 - [SchoolHouseRock](http://collegequest.js.org/) demo game built with Mithril in a week-end game jam by [Josh Galvin](https://github.com/JoshGalvin), source code can be found [here](https://github.com/SchoolHouseRock/CollegeQuest)
 
 - [Captain Vocab](http://ludumdare.com/compo/ludum-dare-32/?action=preview&uid=2293) MMO demo game, defeat monsters by learning Spanish vocabulary, that you can play [here](http://captainvocab.com/) and where you can see the source [here](https://github.com/denaje/captainvocab) 
