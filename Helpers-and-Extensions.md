@@ -9,6 +9,7 @@
 - [Events](#events)
 - [Inline Editor](http://codepen.io/henn1nk/pen/GpgZxK) - minimal Mithril based WYSIWYG
 - [m.prop with callback](#mprop-with-callback) - do something when set/get
+- [redraw on m.prop update](#redraw-on-mprop-update)
 - [replace m.prop with POJO](https://gist.github.com/mindeavor/0bf02f1f21c72de9fb49) - m.prop is difficult to debug
 
 ***
@@ -197,4 +198,19 @@ var propCallback = function(store, callback){
 myDomDestroyer = propCallback('', function(){
   //destroy DOM
 });
+```
+
+## redraw on m.prop update
+```
+m.prop = function( value ){
+    return function( input ){
+        if( arguments.length ){
+            value = input
+
+            m.redraw()
+        }
+
+        return value
+    }
+}
 ```
