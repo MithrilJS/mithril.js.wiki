@@ -1,7 +1,7 @@
 - [Starter Kits](#starter-kits)
 - [Precompilers](#precompilers) - (preprocessors) JS • MSX • CSS 
 - [Livereload gulp plugin](https://github.com/AlexeyGrishin/gulp-livereload-mithril) for mithril views ([demo](https://github.com/AlexeyGrishin/live-reload-mithril-demo))
-- [Mithril with Amok](https://gist.github.com/barneycarroll/de16bdff255344873439) - Amok is a js hot-loader
+- [Mithril with Amok](https://gist.github.com/barneycarroll/de16bdff255344873439) - Amok is a JS hot-loader
 - Sublime Text shortcuts - [sublime package](https://packagecontrol.io/packages/Mithrilizer) or add [json file](https://gist.github.com/Bondifrench/5fab0beeddb901ddcea1) to User packages
 
 ### Starter Kits
