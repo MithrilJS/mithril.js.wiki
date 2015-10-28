@@ -19,3 +19,4 @@
 
 - [Talk with Slides to fork](https://github.com/StephanHoyer/mithril-talk) to introduce mithril to you local meetup
 
+- [Slides](http://slides.com/einarnordfjord/deck#/) - (@nordfjord)
