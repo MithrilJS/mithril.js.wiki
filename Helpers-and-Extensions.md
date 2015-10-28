@@ -15,16 +15,14 @@
 ***
 
 ## View Helpers
-
-Helpers that can make your view more succinct.
+- [mithril-n](https://github.com/tomekwi/mithril-n) - pure DOM nodes in Mithril templates
+- [Stephan Hoyer's collection of view helpers](https://gist.github.com/StephanHoyer/85068ae7b0a174216d00)
 
 ```javascript
 m.withValue = function (callback) {
   return m.withAttr('value', callback)
 }
 ```
-
-- [Stephan Hoyer's collection of view helpers](https://gist.github.com/StephanHoyer/85068ae7b0a174216d00)
 
 ## Component Helpers
 
