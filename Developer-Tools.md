@@ -1,9 +1,9 @@
 - [Starter Kits](#starter-kits)
 - [Pre-compilers](./Community-Projects#templating) - in the **Templating** and **CSS Styles** sections of the Community Projects page
+- Pre-compiler [mithril-objectify](https://github.com/tivac/mithril-objectify) - API, CLI, or Browserify transform - optimize `m()` calls to JS objects - for speed
 - Sublime Text shortcuts - download the [sublime package](https://packagecontrol.io/packages/Mithrilizer) or add this [json file](https://gist.github.com/Bondifrench/5fab0beeddb901ddcea1) to your User packages
 - [Livereload gulp plugin](https://github.com/AlexeyGrishin/gulp-livereload-mithril) for mithril views ([demo](https://github.com/AlexeyGrishin/live-reload-mithril-demo))
 - [Mithril with Amok](https://gist.github.com/barneycarroll/de16bdff255344873439) - Amok is a js hot-loader
-
 ### Starter Kits
 
 - [mithril-rails](https://github.com/mrsweaters/mithril-rails) - a Rails gem that includes MSX
