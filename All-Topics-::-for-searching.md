@@ -1,51 +1,33 @@
-Last Update: 151019
+Last Update: 151027
 #The entire wiki catted together for easy searching
 ##(not so good for reading)
 <br />
 ***
-- [Starter Kits](#starter-kits)
+
+- [Starter Kits](./Developer-Tools#starter-kits)
 - [Templating](#templating)
 - [CSS Styles](#styles) - for CSS animations see next section
 - [Animation](#animation) - also see [Animation](./Recipes-and-Snippets#animation) section in Recipes and Snippets
 - [Routing](#routing)
-- [Custom events](#custom-events)
+- [Custom events](#custom-events) - incl.Pub/Sub - also see [here](./Helpers-and-Extensions#events)
 - [Testing](#testing)
-- [Isomorphism](#isomorphism)
+- [Isomorphism](#isomorphism) (server-side javascript)
 - [Database Connectivity](#databases)
-- [I18N](#i18n)
+- [I18N](#i18n) - translation
 - [Components](https://github.com/lhorie/mithril.js/wiki/Components)
 - [Storage](#storage)
+- [User Interface](#user-interface)
 - [Miscellaneous](#miscellaneous)
-  - [Pub/Sub](#pubsub)
   - [Dependency Injection](#di)
   - [Bi-directional bindings](#bidi)
   - [Firebase integration](#firebase)
-  - [Infinite Scroll](#infinite)
-- [Example Applications](./Example-Applications)
+  - [Composable Apps](https://github.com/kopa-app/mithril-app)
+- [Example Applications](./Example-Applications) - with code
 - [Pro Tips](#pro-tips)
 - [Forks](#forks)
 - [Uncategorized](#uncategorized)
 - [LAB](#lab-experiments) - experiments that may lead to future projects
 
-## Tools
-
-### Starter Kits
-
-- [mithril-rails](https://github.com/mrsweaters/mithril-rails) - a Rails gem that includes MSX
-
-- [mithril boilerplate](https://github.com/velveteer/mithril-boilerplate) - A setup to get up and running with Mithril in an NodeJS environment. Includes LESS.
-
-- [another mithril boilerplate](https://github.com/ng-vu/mithril-boilerplate) - Another setup to get up and running with Mithril in NodeJS. Includes MSX, LESS and Bootstrap.
-
-- [mithril coffee starter](https://github.com/Whoaa512/mithril-coffee-gulp-seed) Basic setup for Mithril with CoffeeScript, Browserify, LESS, and Bootstrap out of the box.
-
-- [mithril-hx](https://github.com/ciscoheat/mithril-hx) Mithril for the modern cross-platform language [Haxe](http://haxe.org).
-
-- [mithril-quickstart](https://github.com/konsumer/mithril-quickstart) Quick start with NodeJs, Express, themable using bootswatch, authentication using JWT+bcrypt+mongodb and in-memory dev mongodb
-
-- [node-catapult](https://github.com/mindeavor/node-catapult) - A minimal starter project that includes express, browserify, and Mithril. Built for ease of extension for your own needs.
-
-- [Basic todo, with babel and msx](https://github.com/kolodny/mithril-todo-msx)
 
 ### Templating
 
@@ -60,6 +42,8 @@ Last Update: 151019
 - [mithril-n](https://github.com/tomekwi/mithril-n) - pure DOM nodes in Mithril templates
 
 - [Mithril Material Design Icons](https://github.com/ArthurClemens/mithril-material-design-icons) - Material Design SVG icons as Mithril elements
+
+- [jade-mithrilier](https://github.com/imrefazekas/jade-mithrilier) - A design-focused abstraction layer over Mithril. Provides a small utility library to allow you to better harmonise your MVC strategy with server-side models and rendering processes
 
 ### Styles
 
@@ -89,6 +73,13 @@ Last Update: 151019
 
 - [eventsMixin](https://gist.github.com/webcss/98fba43578c2954dd5cb#file-eventsmixin-js) - eventsMixin for Mithril for pain-free cross-component communication. Uses browser DOM events. Registered events are automatically removed on unload of component controller.
 
+- [PubSub mixin](https://gist.github.com/webcss/98fba43578c2954dd5cb#file-eventsmixin-js) - uses custom events
+
+- [PubSub](https://gist.github.com/jakobdamjensen/c63f179023556ef68ac4) - utilizes the browser eventsystem - communication between components
+
+- [mithril.bindings with pub/sub](https://github.com/jsguy/mithril.bindings) Succinct `bi-directional bindings` with pub/sub and the ability to create custom bindings.
+
+
 ### Testing
 
 - [mithril-query](https://github.com/StephanHoyer/mithril-query) A virtual Dom querying library to make traversal of templates easier for testing.
@@ -101,19 +92,33 @@ Last Update: 151019
 
 - [Another attempt](https://github.com/Satyam/mithril-isomorphic) at making Mithril work both [on the client and the server](https://gist.github.com/StephanHoyer/bddccd9e159828867d2a)
 
+- see jade-mithrilier under [Templating](./Community-Projects#templating)
+
 ### Databases
 
 [Mithril Postrest](https://github.com/catarse/mithril.postgrest) - Help you authenticating in a PostgREST server
 
-### I18N
+### I18N Translation
 
 - [Mithril-translate](https://github.com/kawan16/mithril-translate) - i18n for your Mithril applications
 
 - [translate.js](https://github.com/StephanHoyer/translate.js) - i18n translations with support for placeholders and multiple plural forms
 
+- [Example in production](https://github.com/flarum/core/blob/master/js/lib/Translator.js)
+
 ### Storage
 
 - [Mithril-storage](https://github.com/kawan16/mithril-storage) - A storage library for your Mithril applications (cookies, localStorage, sessionStorage, in-memory). 
+
+
+### User Interface
+
+- [Mithril Pagination](https://github.com/PebbleRoad/mithril.paginate) - A Pagination component
+- [Mithril Slider](https://github.com/ArthurClemens/mithril-slider) - Content slider for Mithril
+- [Mithril Page Slider](https://github.com/ArthurClemens/mithril-page-slider) - Page slider for Mithril
+- [SVG icon example](https://www.snip2code.com/Snippet/196199/SVG-Icons-with-mithril-js) - Read about [SVG in the documentation](http://lhorie.github.io/mithril/mithril.html#svg)
+- [MMSVG - Mithril-ified SVG icons](https://github.com/ArthurClemens/mmsvg) - to `require` SVG icons in JS code
+
 
 ### Miscellaneous
 
@@ -125,13 +130,6 @@ Last Update: 151019
 
 - [bidi.js by Barney Carroll](https://gist.github.com/barneycarroll/5b027897c6f07f131609) Component with `bi-directional bindings`. Can be used as extension to Mithril view language by patching m() [bidi example](http://jsfiddle.net/barney/g3zudyd3/) Uses the modulator extension.
 
-<a name="pubsub"></a>
-- [PubSub mixin](https://gist.github.com/webcss/98fba43578c2954dd5cb#file-eventsmixin-js) - uses custom events
-
-- [PubSub](https://gist.github.com/jakobdamjensen/c63f179023556ef68ac4) - utilizes the browser eventsystem - communication between components
-
-- [mithril.bindings with pub/sub](https://github.com/jsguy/mithril.bindings) Succinct `bi-directional bindings` with pub/sub and the ability to create custom bindings.
-
 <a name="firebase"></a>
 - [m.firebase](https://gist.github.com/webcss/5d59d15fb07204c7d732#file-m-firebase-js) - use `firebase` in conjunction with Mithril.
 
@@ -142,13 +140,6 @@ Last Update: 151019
 - [Superflux](https://github.com/dvcolgan/superflux), an opinionated model layer for Mithril based on Flux
 
 - [Mithril Solr](https://github.com/PebbleRoad/mithril-solr) - A Front-end Interface to Solr
-- [Mithril Pagination](https://github.com/PebbleRoad/mithril.paginate) - A Pagination component
-
-<a name="infinite"></a>
-- [Infinite Scroll](https://github.com/ArthurClemens/mithril-infinite) - Infinite scroll for Mithril
-
-- [Mithril Slider](https://github.com/ArthurClemens/mithril-slider) - Content slider for Mithril
-- [Mithril Page Slider](https://github.com/ArthurClemens/mithril-page-slider) - Page slider for Mithril
 
 ## Pro Tips
 
@@ -160,20 +151,15 @@ Last Update: 151019
 
 ## Uncategorized
 
-- [Mixed MVC framework - Mithril.js Controller,View + Backbone Event,Model,Collection](https://github.com/y0ke/MithrilBackboneMVC)
-
-- [Talk with Slides to fork](https://github.com/StephanHoyer/mithril-talk) to introduce mithril to you local meetup
-
 - Proposals for event delegation/capturing ([1](https://groups.google.com/d/msg/mithriljs/EHBD2cHDiY8/ZfsiLdXBYwUJ), [2](https://gist.github.com/barneycarroll/16cdf52722f6addbdcd9), [3](https://www.npmjs.com/package/delegated))
-
-- [SVG icon example](https://www.snip2code.com/Snippet/196199/SVG-Icons-with-mithril-js) - Read about [SVG in the documentation](http://lhorie.github.io/mithril/mithril.html#svg)
 
 - [Finite State Machine (FSM)](https://gist.github.com/pelonpelon/aad56813a99946d64f38)
 
 ## Lab experiments
 
 - [MALT - Flux Experiments with alt.js](https://github.com/Satyam/malt)
-**LINKS to Mithril component examples** 
+- [mithril-objectify](https://github.com/tivac/mithril-objectify/) - Optimize m() calls into simple JS objects via API, CLI, or Browserify
+- [arkenstone](https://github.com/barneycarroll/arkenstone) - Powerful and flexible componentization for Mithril**LINKS to Mithril component examples** 
 <BR>*Some of these code samples were developed with the old module pattern (pre 0.2.0). It shouldn't be difficult to convert them to the current component architecture*<br>
 **If you can't find it here, try the [Recipes-and-Snippets](Recipes-and-Snippets) page.**
 
@@ -186,9 +172,12 @@ Last Update: 151019
   - [Select](#select)
   - [Radio Buttons](#radio)
   - [Infinite Scroll](#infinite-scroll)
+  - [Content Sliders](#content-sliders)
   - [Data](#data) - sort, search, filter
   - [Search Box](#search) - in-page & site
+  - [Tooltips](#tooltips)
   - [Twitter](#twitter)
+  - [Misc](#misc)
 
 ## Collections
 
@@ -200,23 +189,9 @@ Last Update: 151019
 
 - [Polythene](http://polythene.js.org/) - Polymer inspired modular implementation of Material Design
 
-- [mithril-mdl](https://github.com/PaulAvery/node-mithril-mdl) - Material Design Lite components via mithril.js
+- [mithril-mdl](https://github.com/PaulAvery/node-mithril-mdl) - Material Design Lite components
 
 ## Examples
-
-- [sm-table](https://github.com/pinguxx/sm-table) -- semantic-ui data table widget with optional [pagination](https://github.com/pinguxx/sm-pagination)
-
-- [simple select component](https://github.com/lhorie/mithril.js/issues/81) - a simple component that wraps around 
-
-- [Nested Components](http://jsbin.com/yabuwa/edit?html,js,output) - DEPRECATED. USE MODERN COMPONENTS
-
-- [Animated Page Flip](http://jsfiddle.net/tinchoz49/up27xn2v/6/) - with velocity.js
-
-- [Video chooser/player](http://jsfiddle.net/up2nv7Lm/) + example of paging a long list
-
-- [Tooltips](http://jsfiddle.net/up27xn2v/8/)
-
-- [Autocomplete](http://codepen.io/ericponto/pen/mJEyPL)
 
 ### Modals
 
@@ -228,15 +203,21 @@ Last Update: 151019
 
 - [Bootstrap Modal](http://jsbin.com/fatupozopa/12/edit?html,css,js,output)
 
+- [mithril-modal](https://github.com/llambda/mithril-modal) - common.js with inline styles
+
 ### Select
 
 - [Select](http://jsbin.com/yoqiwu/edit?html,js,output)
+
+- [simple select component](https://github.com/lhorie/mithril.js/issues/81) - a simple component that wraps around 
 
 ### Radio
 
 - [Radio Buttons example](http://jsfiddle.net/andrewbrown/mqznjdv0/)
 
 ### Infinite Scroll
+
+- [Infinite Scroll](https://github.com/ArthurClemens/mithril-infinite) - Infinite scroll for Mithril (ArthurClemens)
 
 - [Scroll Occlusion plugin](https://gist.github.com/barneycarroll/f4b4b37e5151a76debdb)
 
@@ -245,8 +226,12 @@ Last Update: 151019
 - [Infinite Scroll](http://jsfiddle.net/7JNUy/1/)
 
 ### Data
-
 - [Treebeard - A hierarchical data renderer](http://caneruguz.github.io/treebeard/demo/index.html) - sort, search, filter data
+
+### Content Sliders
+- [Mithril Slider](https://github.com/ArthurClemens/mithril-slider) - Content slider for Mithril
+- [Mithril Page Slider](https://github.com/ArthurClemens/mithril-page-slider) - Page slider for Mithril
+
 
 ### Search
 
@@ -254,34 +239,89 @@ Last Update: 151019
 
 - [Search Github for repository](http://codepen.io/ericponto/pen/mJEyPL) - uses (Reactive) RxJS Observables + auto-complete
 
+- [Incremental Search](http://jsfiddle.net/mindeavor/rpxwedje/)
+
+### Tooltips
+
+- [basic tooltip](https://gist.github.com/StephanHoyer/640fa4cb29eaa9d45b78) - always appears below
+
+- [Tooltips](http://jsfiddle.net/up27xn2v/8/)
+
 ### Twitter
 
 - Post to Twitter [ [javascript](http://jsbin.com/zeselo/edit?js,output) ] [ [coffeescript](http://jsbin.com/mihuja/edit?js,output) ]
-- [Starter Kits](Community-Projects#starter-kits)
+
+### Misc
+
+- [sm-table](https://github.com/pinguxx/sm-table) -- semantic-ui data table widget with optional [pagination](https://github.com/pinguxx/sm-pagination)
+
+- [Nested Components](http://jsbin.com/yabuwa/edit?html,js,output) - DEPRECATED. USE MODERN COMPONENTS
+
+- [Animated Page Flip](http://jsfiddle.net/tinchoz49/up27xn2v/6/) - with velocity.js
+
+- [Video chooser/player](http://jsfiddle.net/up2nv7Lm/) + example of paging a long list
+
+- [Starter Kits](#starter-kits)
 
 - Sublime Text shortcuts - download the [sublime package](https://packagecontrol.io/packages/Mithrilizer) or add this [json file](https://gist.github.com/Bondifrench/5fab0beeddb901ddcea1) to your User packages
 
-- [Livereload gulp plugin](https://github.com/AlexeyGrishin/gulp-livereload-mithril) for mithril views ([demo](https://github.com/AlexeyGrishin/live-reload-mithril-demo))**LINKS to independent applications using Mithril**
+- [Livereload gulp plugin](https://github.com/AlexeyGrishin/gulp-livereload-mithril) for mithril views ([demo](https://github.com/AlexeyGrishin/live-reload-mithril-demo))
 
-***Examples to study and emulate***
+- [Mithril with Amok](https://gist.github.com/barneycarroll/de16bdff255344873439) - Amok is a js hot-loader
 
-*for something a little more basic, try one of the* [starter kits](https://github.com/lhorie/mithril.js/wiki/Community-Projects#starter-kits)
+### Starter Kits
+
+- [mithril-rails](https://github.com/mrsweaters/mithril-rails) - a Rails gem that includes MSX
+
+- [mithril boilerplate](https://github.com/velveteer/mithril-boilerplate) - A setup to get up and running with Mithril in an NodeJS environment. Includes LESS.
+
+- [another mithril boilerplate](https://github.com/ng-vu/mithril-boilerplate) - Another setup to get up and running with Mithril in NodeJS. Includes MSX, LESS and Bootstrap.
+
+- [mithril coffee starter](https://github.com/Whoaa512/mithril-coffee-gulp-seed) Basic setup for Mithril with CoffeeScript, Browserify, LESS, and Bootstrap out of the box.
+
+- [mithril-hx](https://github.com/ciscoheat/mithril-hx) Mithril for the modern cross-platform language [Haxe](http://haxe.org).
+
+- [mithril-quickstart](https://github.com/konsumer/mithril-quickstart) Quick start with NodeJs, Express, themable using bootswatch, authentication using JWT+bcrypt+mongodb and in-memory dev mongodb
+
+- [node-catapult](https://github.com/mindeavor/node-catapult) - A minimal starter project that includes express, browserify, and Mithril. Built for ease of extension for your own needs.
+
+- [Basic todo, with babel and msx](https://github.com/kolodny/mithril-todo-msx)
+
+- [generator-mithril-webpack](https://www.npmjs.com/package/generator-mithril-webpack) - Yeoman generator for Mithril.js applications utililizing ES6 and WebPack
+
+- [Mixed MVC framework - Mithril.js Controller,View + Backbone Event,Model,Collection](https://github.com/y0ke/MithrilBackboneMVC)
+
+- [jspm-mithril](https://github.com/capaj/jspm-mithril) - Mithril.js boilerplate with hot reloading modules: standard, jsdom, husky, grunt, chai
+
+- [Mithril-Redux Starter](https://github.com/bmartel/mithril-redux-starter-webpack) - uses webpack
+
+- [Mithril-Redux Starter](https://github.com/mijime/mithril-redux-starter-hmr) - uses Browserfy-hmr (hot model replacement)
+**LINKS to independent applications using Mithril**
+
+***Examples to study and emulate***<br>
+*for something a little more basic, the* [starter kits](https://github.com/lhorie/mithril.js/wiki/Community-Projects#starter-kits) *tend to have an example application*
 
 ***
-
-- [kyill-thrill](https://github.com/eiriksm/kyll-thrill) - a small single-request blog tool that uses Jekyll and Mithril
 
 - [todomvc-mithril](https://github.com/jpmonette/todomvc-mithril) - an implementation of TodoMVC in Mithril
 
 - [TodoMVC.com](https://github.com/tastejs/todomvc/tree/gh-pages/examples/mithril) - not always up-to-date with the current version of Mithril, but worth a look.
 
-- [todomvc in livescript](https://github.com/farzher/mithril-livescript-todomvc) Possibly the smallest todomvc implementation
+- [todoMVC in livescript](https://github.com/farzher/mithril-livescript-todomvc) Possibly the smallest todomvc implementation
+
+- [todoMVC by nordfjord](https://github.com/nordfjord/mithrilexamples/tree/master/todomvc)
+
+- [Infinite Scroll](https://github.com/ArthurClemens/mithril-infinite) - by ArthurClemens
+- [Slider](https://github.com/ArthurClemens/mithril-slider) - by ArthurClemens
+- [Page Slider](https://github.com/ArthurClemens/mithril-page-slider) - by ArthurClemens
 
 - [chessground](https://github.com/ornicar/chessground) A featureful, multipurpose chess board UI with mobile support. To be used standalone, or as a Mithril component.
 
 - [lichess.org](https://github.com/ornicar/lila/tree/master/ui) The second most popular chess server. Uses 7 distinct mithril projects to handle playing, puzzles, analysis, tournaments, and more.
 
 - [Myth player](https://github.com/altunyurt/myth-player) A simple html5 video player
+
+- [Node-Mithril-Chat](https://github.com/Bondifrench/Node-Mithril-Chat) - A sample chat app using NodeJS ExpressJS Socket.io and Mithril (Bondifrench)
 
 - [SchoolHouseRock](http://collegequest.js.org/) demo game built with Mithril in a week-end game jam by [Josh Galvin](https://github.com/JoshGalvin), source code can be found [here](https://github.com/SchoolHouseRock/CollegeQuest)
 
@@ -305,7 +345,19 @@ Last Update: 151019
 
 - [github-event-viewer](https://github.com/meganemura/github-event-viewer) - GitHub Event Viewer for repository events - [Demo](https://meganemura.github.io/github-event-viewer/)
 
-- [Kakuzuge](https://github.com/hico-horiuchi/kakuzuke) - **Current Streak** table of Github users you follow  **Common questions found on [Gitter](https://gitter.im/lhorie/mithril.js), the [Google Group](https://groups.google.com/forum/#!forum/mithriljs), and [StackExchange](http://stackoverflow.com/search?tab=newest&q=mithril)**
+- [Kakuzuge](https://github.com/hico-horiuchi/kakuzuke) - **Current Streak** table of Github users you follow
+
+- [mithril-admin](https://github.com/kopa-app/mithril-admin) - Admin interface for RestFull web-services
+
+- [funkollect.io](http://funkollect.io/) - Funko Pop! collection manager
+
+- [Mithril version of React-employee-directory](https://github.com/Bondifrench/mithril-employee-directory) - Sample Mobile Application with Mithril and Cordova
+
+- [mithril-trader](https://github.com/Bondifrench/mithril-trader) - Real Time Trader Desktop with Mithril, Node.js and Socket.io
+
+- [kyill-thrill](https://github.com/eiriksm/kyll-thrill) - a small single-request blog tool that uses Jekyll and Mithril
+
+**Common questions found on [Gitter](https://gitter.im/lhorie/mithril.js), the [Google Group](https://groups.google.com/forum/#!forum/mithriljs), and [StackExchange](http://stackoverflow.com/search?tab=newest&q=mithril)**
 <BR>*Contributors: Please add links to gists instead of lengthy code examples*
 
 ***
@@ -317,7 +369,8 @@ Last Update: 151019
 1. How can I add animation to my Mithril app?
 
   - Leo wrote an article on integrating velocity.js [here](http://lhorie.github.io/mithril-blog/velocity-animations-in-mithril.html).
-  - There are community projects dealing with animation [here](https://github.com/lhorie/mithril.js/wiki/Community-Projects-and-Snippets#animation).
+  - There are community projects dealing with animation [here](./Community-Projects#animation).
+  - The Recipes and Snippets page has a few suggestions [here](./Recipes-and-Snippets#animation)
   - [Animated Page Flip](http://jsfiddle.net/tinchoz49/up27xn2v/6/)
   - [CSS translate](http://jsbin.com/sewoza/5/edit?js,output)
 
@@ -341,7 +394,27 @@ Last Update: 151019
   - [Unloading a Component](http://lhorie.github.io/mithril/mithril.component.html#unloading-components)
 
 1. How do I make an m.route change without scrolling the page?
-  - call m.route in a setTimeout with duration 0 (This is a quirk of v0.2.0)**A collection of extensions to vanilla Mithril that you might find useful.**
+  - call m.route in a setTimeout with duration 0 (This is a quirk of v0.2.0)
+
+1. Why is my view redrawn on every key press?
+  - all on- events cause a redraw
+  - oninput fires at each single character change in the field
+  - onchange fires when the field is blurred etc. (try this) 
+  - https://developer.mozilla.org/en-US/docs/Web/Events/change
+
+1. How do I define a catch-all route (404)?
+```
+m.route(body, '/', {
+'/': home,
+'/test': test,
+'/:other': my404component
+});
+```
+
+1. How do I re-initialize all controllers in my app?
+```
+m.route( m.route() )
+```**A collection of extensions to vanilla Mithril that you might find useful.**
 
 
 - [View Helpers](#view-helpers)
@@ -349,7 +422,11 @@ Last Update: 151019
 - [Network Extensions](#network-extensions)
 - [Database Connectivity](Community-Projects#databases)
 - [Router Helpers](#router-helpers)
+- [Events](#events)
 - [Inline Editor](http://codepen.io/henn1nk/pen/GpgZxK) - minimal Mithril based WYSIWYG
+- [m.prop with callback](#mprop-with-callback) - do something when set/get
+- [redraw on m.prop update](#redraw-on-mprop-update)
+- [replace m.prop with POJO](https://gist.github.com/mindeavor/0bf02f1f21c72de9fb49) - m.prop is difficult to debug
 
 ***
 
@@ -363,77 +440,9 @@ m.withValue = function (callback) {
 }
 ```
 
+- [Stephan Hoyer's collection of view helpers](https://gist.github.com/StephanHoyer/85068ae7b0a174216d00)
+
 ## Component Helpers
-
-Helpers that deal with components.
-
-#### Pub/Sub mixin
-
-Utilizes the browser eventsystem
-Usefull in cases where you need communication between independent components
-Registered events are automatically removed onunload with preserving any other onunload handler
-
-```javascript
-var eventsMixin = function(target) {
-	
-	var _subscriptions = [];
-
-    target.broadcast = function(type, payload) {
-        var ev = new CustomEvent(type, {
-            detail: payload,
-            bubbles: true,
-            cancelable: true
-        });
-        document.dispatchEvent(ev);
-    };
-
-    target.subscribe = function(type, callback, capture) {
-    	_subscriptions.push([type, callback, capture]);
-        document.addEventListener(type, callback, capture || false);
-    };
-
-    target.ignore = function(type, callback, capture) {
-        _subscriptions.splice(_subscriptions.indexOf([type, callback, capture]), 1);
-        document.removeEventListener(type, callback, capture || false);
-    };
-
-	// save a reference to a possible present unload method
-	var _savedUnload = (target.onunload)? target.onunload : null;
-	
-	target.onunload = function() {
-		while (_subscriptions.length) {
-			document.removeEventListener.apply(document, _subscriptions.pop());
-		}
-		_savedUnload && _savedUnload();
-	};
-
-	return target;
-};
-```
-Example Use:
-```javascript
-var obervableObject = eventsMixin({});
-
-var component1 = {
-  controller: function(){
-    observable.subscribe('myFancyEvent',function(e) {
-      
-    });
-    
-    observable.broadcast('myOtherEvent', 'data');
-  }
-}
-
-var component2 = {
-  controller: function(){
-    observable.subscribe('myOtherEvent',function(e) {
-      
-    });
-    
-    observable.broadcast('myFancyEvent', 'data');
-  }
-}
-```
 
 #### m.initComponent
 
@@ -519,7 +528,108 @@ m.route(document.getElementById("page"), "/", {
     "/project/:id": Router(project, "project")
 });
 ```
+## Events
 
+#### Pub/Sub mixin - [gist](https://gist.github.com/webcss/98fba43578c2954dd5cb)
+
+Utilizes the browser eventsystem
+Usefull in cases where you need communication between independent components
+Registered events are automatically removed onunload with preserving any other onunload handler
+
+```javascript
+var eventsMixin = function(target) {
+	
+	var _subscriptions = [];
+
+    target.broadcast = function(type, payload) {
+        var ev = new CustomEvent(type, {
+            detail: payload,
+            bubbles: true,
+            cancelable: true
+        });
+        document.dispatchEvent(ev);
+    };
+
+    target.subscribe = function(type, callback, capture) {
+    	_subscriptions.push([type, callback, capture]);
+        document.addEventListener(type, callback, capture || false);
+    };
+
+    target.ignore = function(type, callback, capture) {
+        _subscriptions.splice(_subscriptions.indexOf([type, callback, capture]), 1);
+        document.removeEventListener(type, callback, capture || false);
+    };
+
+	// save a reference to a possible present unload method
+	var _savedUnload = (target.onunload)? target.onunload : null;
+	
+	target.onunload = function() {
+		while (_subscriptions.length) {
+			document.removeEventListener.apply(document, _subscriptions.pop());
+		}
+		_savedUnload && _savedUnload();
+	};
+
+	return target;
+};
+```
+Example Use:
+```javascript
+var obervableObject = eventsMixin({});
+
+var component1 = {
+  controller: function(){
+    observable.subscribe('myFancyEvent',function(e) {
+      
+    });
+    
+    observable.broadcast('myOtherEvent', 'data');
+  }
+}
+
+var component2 = {
+  controller: function(){
+    observable.subscribe('myOtherEvent',function(e) {
+      
+    });
+    
+    observable.broadcast('myFancyEvent', 'data');
+  }
+}
+```
+## m.prop with callback
+
+```javascript
+var propCallback = function(store, callback){
+  return function(value){
+    if(arguments.length){
+      callback(value);
+      store = value;
+    }
+   return store;
+  }
+};
+
+//which could then be use like so:
+myDomDestroyer = propCallback('', function(){
+  //destroy DOM
+});
+```
+
+## redraw on m.prop update
+```
+m.prop = function( value ){
+    return function( input ){
+        if( arguments.length ){
+            value = input
+
+            m.redraw()
+        }
+
+        return value
+    }
+}
+```
 ## Welcome to the Mithril wiki!
 
 ##### Here you will find links to useful resources, tools and a few of the many projects that use Mithril.
@@ -531,7 +641,7 @@ _Did you build something with Mithril? Share it here!_
 - [Community Projects](./Community-Projects)
 - [JOBS](./JOBS)
 <br><br>
-- [Tutorials](./Tutorials)
+- [Tutorials](./Tutorials-&-Videos-&-Slides)
 - [Starter Kits](./Community-Projects#starter-kits)
 - [Example Applications](./Example-Applications) - apps to study and emulate
 - [Developer Tools](./Developer-Tools)
@@ -567,14 +677,17 @@ _Did you build something with Mithril? Share it here!_
 Look over [the docs](http://lhorie.github.io/mithril-blog/),<br />
 Check the pertinent section of [the API](http://lhorie.github.io/mithril/mithril.html),<br />
 Scour [Leo's excellent blog posts](http://lhorie.github.io/mithril-blog/).<br />
-Then come back here if you're still stuck.**
+See if your question is answered in [the FAQ](./FAQ)**
+
+**Then come back here if you're still stuck.**
 
 ***
 
 - [Popular posts](#popular-posts) from Leo's [blog](http://lhorie.github.io/mithril-blog/)
 - [Community Contributions](#community-contributions)
   - [Authentication](#authentication)
-  - [Scrolling](#scrolling)
+  - [Infinite Scroll](./Components#infinite-scroll)
+  - [Drag-and-Drop](#drag-and-drop)
   - [Routing](#routing)
   - [Loading indicators](#loading-indicators)
   - [Animation](#animation) - also see [Animation](./Community-Projects#animation) section of Community Projects
@@ -597,6 +710,7 @@ Then come back here if you're still stuck.**
 - [Use of Third party libraries, animations](http://lhorie.github.io/mithril-blog/velocity-animations-in-mithril.html) - Use of `config` to handle real DOM elements and arbitrary DOM manipulation, use of helper function with `element, isInitialized, context`, example of`fadesIn` and `fadesOut`, running an arbitrary callback when an animation finishes.
 - Another [example](https://gist.github.com/lhorie/07c61012aaa2f196c9d4) of using a third party libary (jQuery) and the `config` attribute to create a simple modal
 
+
 ### Community Contributions
 
 #### Authentication
@@ -607,6 +721,7 @@ Then come back here if you're still stuck.**
 - [Authentication with conditional routing (Generalized, IE11+)](https://gist.github.com/impinball/2e1a78f24f1979f2b7eb)
 
 #### Routing
+- [Basic routing example](http://jsbin.com/gonuvo/edit?js,output) - switch routes from component
 - [Wildcard routes](https://gitter.im/lhorie/mithril.js?at=553bdd1763c55be30636a16b)
 - [Simple router wrapper](https://gist.github.com/ArthurClemens/1b06a661c14bdb369f7c)
 - [Unique routes for page with/without overlay](http://jsbin.com/zutisu/4/edit?html,js,output)
@@ -614,10 +729,15 @@ Then come back here if you're still stuck.**
 - [Sort Routes Logically](https://gist.github.com/maranomynet/b3070a9aa08219566508) 
 - [Common header and footer on route change 1](http://jsfiddle.net/barney/7j4xgeye/)
 - [Common header and footer on route change 2](http://jsfiddle.net/7j4xgeye/72/)
+- [Route dispatcher](http://jsbin.com/zenolu/edit?js,output) - deal with variable and unknown/unfound 404 routes
 
-#### Scrolling
-- [Infinite Scroll](http://jsfiddle.net/7JNUy/1/)
-- [Scroll Occlusion plugin](https://gist.github.com/barneycarroll/f4b4b37e5151a76debdb)
+#### Model Patterns
+
+- [A store-based model layer](https://gist.github.com/mindeavor/f7f88c1fe093159328a0)
+
+#### Drag-and-Drop
+
+- [integration with Dragula](http://codepen.io/henn1nk/pen/RWWrGo?editors=001)
 
 #### Loading Indicators
 - [Background AJAX Loading Indicator](https://gist.github.com/pelonpelon/06cfcb1d803e67f3f8cb)
@@ -674,7 +794,8 @@ Then come back here if you're still stuck.**
 - [Pagination](http://jsbin.com/reveno/2/edit?js,output) - while maintaining data through route changes
 
 - [Click list item to remove](http://jsfiddle.net/ciscoheat/dkyc0ryc/) - Uses GreenSock (GSAP) animation to fade
-**Reviews and Experiences using the Mithril framework found on the internets**
+
+- [Form validation example](http://codepen.io/dontwork/pen/dYdOgo) - with Parsley, use of Regex in validation**Reviews and Experiences using the Mithril framework found on the internets**
 
 ***
 
@@ -704,9 +825,15 @@ Then come back here if you're still stuck.**
 
 - [Introductory Slideshow](http://www.slideshare.net/ShoyoKyo/js-framework-mithril) - in Japanese, but Mithril code clear
 
-- [(Youtube) Let's Code - building a chat app](https://www.youtube.com/watch?v=8Pzqxla9u1s) - Mithril integration begins in lesson 5
+- [(Youtube) Let's Code - Building a chat app](https://www.youtube.com/watch?v=8Pzqxla9u1s) - Mithril integration  in lessons 5 and 6 (backend, socket.io, ui)
 
-- [(Youtube) Mithril Intro at rvk.js meetup](https://www.youtube.com/watch?v=J-zTZtFdjFw) - includes online examples and slides[Guild Wars 2](https://guildwars2.com) - Guild Wars 2 is using Mithril to power its in-game marketplace
+
+- [(Youtube) Mithril Intro at rvk.js meetup](https://www.youtube.com/watch?v=J-zTZtFdjFw) - includes online examples and slides
+
+- [Talk with Slides to fork](https://github.com/StephanHoyer/mithril-talk) to introduce mithril to you local meetup
+
+- [Intro - Slides](http://slides.com/einarnordfjord/deck#/) - (@nordfjord)
+[Guild Wars 2](https://guildwars2.com) - Guild Wars 2 is using Mithril to power its in-game marketplace
 
 [Lichess.org](http://Lichess.org) - The second largest chess website in the world (and mobile app). There's open source code available in its [main site repo](https://github.com/ornicar/lila), its [board engine repo](https://github.com/ornicar/chessground) (Chessground), and [mobile app repo](https://github.com/veloce/lichobile) (Lichobile).
 
@@ -756,3 +883,7 @@ Server-side framework written in Python and all the widgets are written with Mit
 [Dstllry](http://www.dstllry.co/) - personal blog (uses older Mithril v0.1.30) - [github repository](https://github.com/matthiasak/dstllry.co)
 
 [Spanish Level Test for Android](https://play.google.com/store/apps/details?id=com.listenandlearn.spanishleveltest) - An educational spanish level test created with Mithril v2.1(next)
+
+[Mail Developer](https://maildeveloper.com/demo) - HTML email editor.
+
+[Abyss](https://abyss.online) - EPHEMERAL GROUP MESSAGING AND FILE SHARING
