@@ -6,7 +6,7 @@
 - [Starter Kits](./Developer-Tools#starter-kits)
 - [Precompilers](#precompilers) -(preprocessors) JS • MSX • CSS 
 - [CSS Styles](#styles) - for CSS animations see next section
-- [Theming]()(#theming) - bootstrap, polymer, material design components/themes
+- [Theming](#theming) - bootstrap, polymer, material design components/themes
 - [Animation](#animation) - also see [Animation](./Recipes-and-Snippets#animation) section in Recipes and Snippets
 - [Routing](#routing)
 - [Custom events](#custom-events) - incl.Pub/Sub - also see [here](./Helpers-and-Extensions#events)
