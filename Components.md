@@ -56,7 +56,7 @@
 
 ### Infinite Scroll
 
-- [Infinite Scroll](https://github.com/ArthurClemens/mithril-infinite) - Infinite scroll for Mithril (AurthurClemens)
+- [Infinite Scroll](https://github.com/ArthurClemens/mithril-infinite) - Infinite scroll for Mithril (ArthurClemens)
 
 - [Scroll Occlusion plugin](https://gist.github.com/barneycarroll/f4b4b37e5151a76debdb)
 
