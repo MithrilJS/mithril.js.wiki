@@ -1,5 +1,5 @@
 - [Starter Kits](#starter-kits)
-- [Pre-compilers](#precompilers) - JS • MSX • CSS 
+- [Precompilers](#precompilers) -(preprocessors) JS • MSX • CSS 
 <br><br>
 - Sublime Text shortcuts - download the [sublime package](https://packagecontrol.io/packages/Mithrilizer) or add this [json file](https://gist.github.com/Bondifrench/5fab0beeddb901ddcea1) to your User packages
 - [Livereload gulp plugin](https://github.com/AlexeyGrishin/gulp-livereload-mithril) for mithril views ([demo](https://github.com/AlexeyGrishin/live-reload-mithril-demo))
@@ -33,7 +33,7 @@
 
 - [Mithril-Redux Starter](https://github.com/mijime/mithril-redux-starter-hmr) - uses Browserfy-hmr (hot model replacement)
 
-### Precompilers (preprocessors)
+### Precompilers
 
 - [mithril-objectify](https://github.com/tivac/mithril-objectify) - API, CLI, or Browserify transform - optimize `m()` calls to JS objects - for speed
 
