@@ -6,6 +6,7 @@
 ***
 
 - [Collections](#collections)
+- [Cross Component Communication](#communication)
 - [Examples](#examples)
   - [Modals](#modals)
   - [Select](#select)
@@ -29,6 +30,10 @@
 - [Polythene](http://polythene.js.org/) - Polymer inspired modular implementation of Material Design
 
 - [mithril-mdl](https://github.com/PaulAvery/node-mithril-mdl) - Material Design Lite components
+
+## Communication
+
+- [childA -> childB](http://jsbin.com/fehiqu/edit?js,output) - see this [Discussion](http://stackoverflow.com/questions/33425274/forcing-a-component-to-redraw-from-a-different-component-in-mithril-js/33425952#33425952)
 
 ## Examples
 
