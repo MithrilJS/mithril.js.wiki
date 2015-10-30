@@ -70,7 +70,7 @@
 ### Content Sliders
 - [Mithril Slider](https://github.com/ArthurClemens/mithril-slider) - Content slider for Mithril
 - [Mithril Page Slider](https://github.com/ArthurClemens/mithril-page-slider) - Page slider for Mithril
-
+- [Page Slider example](http://jsfiddle.net/tinchoz49/ckounhoz/) - uses mithril-transition and pure CSS
 
 ### Search
 
