@@ -11,7 +11,7 @@
   - [Select](#select)
   - [Radio Buttons](#radio)
   - [Infinite Scroll](#infinite-scroll)
-  - [Content Sliders](#content-sliders)
+  - [Content Sliders](#content-sliders) and Page Flips
   - [Data](#data) - sort, search, filter
   - [Search Box](#search) - in-page & site
   - [Tooltips](#tooltips)
@@ -71,6 +71,7 @@
 - [Mithril Slider](https://github.com/ArthurClemens/mithril-slider) - Content slider for Mithril
 - [Mithril Page Slider](https://github.com/ArthurClemens/mithril-page-slider) - Page slider for Mithril
 - [Page Slider example](http://jsfiddle.net/tinchoz49/ckounhoz/) - uses mithril-transition and pure CSS
+- [Animated Page Flip](http://jsfiddle.net/tinchoz49/up27xn2v/6/) - with velocity.js
 
 ### Search
 
@@ -95,8 +96,6 @@
 - [sm-table](https://github.com/pinguxx/sm-table) -- semantic-ui data table widget with optional [pagination](https://github.com/pinguxx/sm-pagination)
 
 - [Nested Components](http://jsbin.com/yabuwa/edit?html,js,output) - DEPRECATED. USE MODERN COMPONENTS
-
-- [Animated Page Flip](http://jsfiddle.net/tinchoz49/up27xn2v/6/) - with velocity.js
 
 - [Video chooser/player](http://jsfiddle.net/up2nv7Lm/) + example of paging a long list
 
