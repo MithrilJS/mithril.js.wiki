@@ -62,7 +62,8 @@ See if your question is answered in [the FAQ](./FAQ)**
 
 #### Drag-and-Drop
 
-- [integration with Dragula](http://codepen.io/henn1nk/pen/RWWrGo?editors=001)
+- [Integration with Dragula](http://codepen.io/henn1nk/pen/RWWrGo?editors=001)
+- [Integration with Dragabilly](http://jsfiddle.net/barney/fog513ec/7/)
 
 #### Loading Indicators
 - [Background AJAX Loading Indicator](https://gist.github.com/pelonpelon/06cfcb1d803e67f3f8cb)
