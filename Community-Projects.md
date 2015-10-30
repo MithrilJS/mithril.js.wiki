@@ -55,7 +55,7 @@
 
 - [animator.js](https://gist.github.com/barneycarroll/c69fbe0786e37c941baf) A factory for decorating Mithril modules / views / elements with incoming and outgoing animations.
 
-- [mithril-transition](https://github.com/geut/mithril-transition) A lightweight library for Mithril to create your own custom transitions based on the lifecycle of your components. [DEMO](https://jsfiddle.net/tinchoz49/4vqwjehk/)
+- [mithril-transition](https://github.com/geut/mithril-transition) A lightweight library for Mithril to create your own custom transitions based on the lifecycle of your components. ~~[DEMO](https://jsfiddle.net/tinchoz49/4vqwjehk/)~~ [Improved DEMO](http://jsfiddle.net/tinchoz49/ckounhoz/)
 
 ### Custom Events
 
