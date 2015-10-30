@@ -28,7 +28,7 @@
 - [Uncategorized](#uncategorized)
 - [LAB](#lab-experiments) - experiments that may lead to future projects
 
-### Style
+### Styles
 
 - [messed-up-style](https://github.com/winterland1989/mss) - write modular, composable CSS in a functional way with pure javascript.
 
