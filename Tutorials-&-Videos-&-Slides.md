@@ -20,3 +20,5 @@
 - [Talk with Slides to fork](https://github.com/StephanHoyer/mithril-talk) to introduce mithril to you local meetup
 
 - [Intro - Slides](http://slides.com/einarnordfjord/deck#/) - (@nordfjord)
+
+- [Flux for Mithril](https://gist.github.com/MattMcFarland/25fb4f0241530d2f421a) - mini-howto guide
