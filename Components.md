@@ -33,7 +33,7 @@
 
 ## Communication
 
-- [childA -> childB](http://jsbin.com/fehiqu/edit?js,output) - see this [Discussion](http://stackoverflow.com/questions/33425274/forcing-a-component-to-redraw-from-a-different-component-in-mithril-js/33425952#33425952)
+- [childA -> childB](http://jsbin.com/fehiqu/edit?js,output) - coffeescript (click language dropdown to convert to JS) - Also see this [Discussion](http://stackoverflow.com/questions/33425274/forcing-a-component-to-redraw-from-a-different-component-in-mithril-js/33425952#33425952)
 
 ## Examples
 
