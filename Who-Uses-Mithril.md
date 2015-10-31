@@ -41,11 +41,9 @@ Server-side framework written in Python and all the widgets are written with Mit
 
 [ArenaNet](https://register.arena.net/) - online registration (buried in scripts.e9b4ae10.js)
 
-[DSTLLRY&Co.](http://www.dstllry.co/) - Blog from Matt Keas, integrating pace.js(progress bar), showdown.js (for markdown) and Disqus (for blog comments)
+[DSTLLRY&Co.](http://www.dstllry.co/) - Blog from Matt Keas, (using older Mithril v0.1.30) integrating pace.js(progress bar), showdown.js (for markdown) and Disqus (for blog comments) - [github repository](https://github.com/matthiasak/dstllry.co)
 
 [Geut Studio](http://geutstudio.com) - Each layer of the logo is created with Mithril Components and animated with VelocityJS.
-
-[Dstllry](http://www.dstllry.co/) - personal blog (uses older Mithril v0.1.30) - [github repository](https://github.com/matthiasak/dstllry.co)
 
 [Spanish Level Test for Android](https://play.google.com/store/apps/details?id=com.listenandlearn.spanishleveltest) - An educational spanish level test created with Mithril v2.1(next)
 
