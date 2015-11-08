@@ -87,6 +87,8 @@
 
 - see jade-mithrilier under [Templating](./Community-Projects#templating)
 
+- [m-iso](https://github.com/impinball/m-iso) A server side utility to generate HTML and XML fragments as well as full documents and web pages, along with ports of many of Mithril's other features. It can also work on the client with Browserify, Webpack, and friends.
+
 ### Databases
 
 [Mithril Postrest](https://github.com/catarse/mithril.postgrest) - Help you authenticating in a PostgREST server
