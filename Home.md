@@ -23,6 +23,8 @@ _Did you build something with Mithril? Share it here!_
 - [Reviews, Experiences, Use Cases, Performance](./Reviews-&-Experiences)
 - [FAQ](./FAQ)
 
+- [RECENT ADDITIONS](https://github.com/lhorie/mithril.js/wiki/_history)
+
 ### Finding Answers
 
 - Do a local search on the [All Topics](./All-Topics-::-for-searching) page of the wiki
