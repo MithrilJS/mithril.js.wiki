@@ -1,7 +1,42 @@
 Last Update: 151109
-#The entire wiki catted together for easy searching
-##(not so good for reading)
+## The entire wiki catted together for easy searching
+## (not so good for reading)
 <br />
+***
+
+## RECENT ADDITIONS
+
+
+commit 99296497be7a55e66a23308eb5cf2c3ab0a6ea07
+Author: Isiah Meadows <impinball@gmail.com>
+Date:   Sun Nov 8 14:32:17 2015 -0500
+
+    Add m-iso
+
+commit 57e2d6f84a913710ae00d71a8bcbad2b2544c834
+Author: MakiBM <mdesign.grunge@gmail.com>
+Date:   Fri Nov 6 13:13:56 2015 +0200
+
+    Addition of mithril-starter-kit
+
+commit 6ea9d41891e564edb8df8317c3f9c058d790f1e3
+Author: Dominik Dumaine <d_dumaine@yahoo.com>
+Date:   Sat Oct 31 14:33:36 2015 +1100
+
+    Deleting redundant dstllry entry
+
+commit c1837a09fc2c1eefca5c43c36a6560aa4a5b573c
+Author: Dominik Dumaine <d_dumaine@yahoo.com>
+Date:   Sat Oct 31 14:31:08 2015 +1100
+
+    Adding skunktime
+
+
+## THE ENTIRE WIKI
+
+**Here you will find a list of projects created by Mithril users. Feel free to contribute.**<br>
+*Smaller code snippets can be found in [Recipes and Snippets](./Recipes-and-Snippets)*
+
 ***
 
 - [Starter Kits](./Developer-Tools#starter-kits)
