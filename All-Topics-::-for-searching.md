@@ -1,12 +1,13 @@
-Last Update: 151027
+Last Update: 151109
 #The entire wiki catted together for easy searching
 ##(not so good for reading)
 <br />
 ***
 
 - [Starter Kits](./Developer-Tools#starter-kits)
-- [Templating](#templating)
+- [Precompilers](#precompilers) -(preprocessors) JS • MSX • CSS 
 - [CSS Styles](#styles) - for CSS animations see next section
+- [Theming](#theming) - bootstrap, polymer, material design components/themes
 - [Animation](#animation) - also see [Animation](./Recipes-and-Snippets#animation) section in Recipes and Snippets
 - [Routing](#routing)
 - [Custom events](#custom-events) - incl.Pub/Sub - also see [here](./Helpers-and-Extensions#events)
@@ -28,26 +29,19 @@ Last Update: 151027
 - [Uncategorized](#uncategorized)
 - [LAB](#lab-experiments) - experiments that may lead to future projects
 
-
-### Templating
-
-- [MSX](https://github.com/insin/msx) - React-based preprocessor that allows Mithril templates to be written with HTML syntax (e.g. `<div></div>` instead of `m("div")`)
-
-- [msx-reader](https://github.com/sdemjanenko/msx-reader) - another MSX reader for JavaScript, powered by sweet.js
-
-- [mithrilify](https://github.com/sectore/mithrilify) Browserify transform for converting Mithril view templates
-
-- [mithril.sugarTags](https://github.com/jsguy/mithril.sugartags) Sugar'd tags for use with Mithril views, much nicer and succinct compared to normal view definitions with the same benefits
-
-- [mithril-n](https://github.com/tomekwi/mithril-n) - pure DOM nodes in Mithril templates
-
-- [Mithril Material Design Icons](https://github.com/ArthurClemens/mithril-material-design-icons) - Material Design SVG icons as Mithril elements
-
-- [jade-mithrilier](https://github.com/imrefazekas/jade-mithrilier) - A design-focused abstraction layer over Mithril. Provides a small utility library to allow you to better harmonise your MVC strategy with server-side models and rendering processes
-
 ### Styles
 
-- [mss - CSS library/compiler](https://github.com/winterland1989/mss/) - Compiles javascript objects into CSS then inserts it into the \<head\> of the document. [EXAMPLE](https://github.com/winterland1989/mss/#applications) with Mithril (uses coffeescript)
+- [messed-up-style](https://github.com/winterland1989/mss) - write modular, composable CSS in a functional way with pure javascript.
+
+### Theming
+
+- [mithril-bootstrap](https://github.com/ng-vu/mithril-bootstrap) - a lot of work has been done porting bootstrap to Mithril but the project is still in development.
+
+- [Polythene](http://polythene.js.org/) - Polymer inspired modular implementation of Material Design
+
+- [mithril-mdl](https://github.com/PaulAvery/node-mithril-mdl) - Material Design Lite components
+
+- [Mithril Material Design Icons](https://github.com/ArthurClemens/mithril-material-design-icons) - Material Design SVG icons as Mithril elements
 
 ### Routing
 
@@ -65,7 +59,7 @@ Last Update: 151027
 
 - [animator.js](https://gist.github.com/barneycarroll/c69fbe0786e37c941baf) A factory for decorating Mithril modules / views / elements with incoming and outgoing animations.
 
-- [mithril-transition](https://github.com/geut/mithril-transition) A lightweight library for Mithril to create your own custom transitions based on the lifecycle of your components. [DEMO](https://jsfiddle.net/tinchoz49/4vqwjehk/)
+- [mithril-transition](https://github.com/geut/mithril-transition) A lightweight library for Mithril to create your own custom transitions based on the lifecycle of your components. ~~[DEMO](https://jsfiddle.net/tinchoz49/4vqwjehk/)~~ [Improved DEMO](http://jsfiddle.net/tinchoz49/ckounhoz/)
 
 ### Custom Events
 
@@ -93,6 +87,8 @@ Last Update: 151027
 - [Another attempt](https://github.com/Satyam/mithril-isomorphic) at making Mithril work both [on the client and the server](https://gist.github.com/StephanHoyer/bddccd9e159828867d2a)
 
 - see jade-mithrilier under [Templating](./Community-Projects#templating)
+
+- [m-iso](https://github.com/impinball/m-iso) A server side utility to generate HTML and XML fragments as well as full documents and web pages, along with ports of many of Mithril's other features. It can also work on the client with Browserify, Webpack, and friends.
 
 ### Databases
 
@@ -167,12 +163,13 @@ Last Update: 151027
 ***
 
 - [Collections](#collections)
+- [Cross Component Communication](#communication)
 - [Examples](#examples)
   - [Modals](#modals)
   - [Select](#select)
   - [Radio Buttons](#radio)
   - [Infinite Scroll](#infinite-scroll)
-  - [Content Sliders](#content-sliders)
+  - [Content Sliders](#content-sliders) and Page Flips
   - [Data](#data) - sort, search, filter
   - [Search Box](#search) - in-page & site
   - [Tooltips](#tooltips)
@@ -190,6 +187,10 @@ Last Update: 151027
 - [Polythene](http://polythene.js.org/) - Polymer inspired modular implementation of Material Design
 
 - [mithril-mdl](https://github.com/PaulAvery/node-mithril-mdl) - Material Design Lite components
+
+## Communication
+
+- [childA -> childB](http://jsbin.com/fehiqu/edit?js,output) - coffeescript (click language dropdown to convert to JS) - Also see this [Discussion](http://stackoverflow.com/questions/33425274/forcing-a-component-to-redraw-from-a-different-component-in-mithril-js/33425952#33425952)
 
 ## Examples
 
@@ -231,7 +232,8 @@ Last Update: 151027
 ### Content Sliders
 - [Mithril Slider](https://github.com/ArthurClemens/mithril-slider) - Content slider for Mithril
 - [Mithril Page Slider](https://github.com/ArthurClemens/mithril-page-slider) - Page slider for Mithril
-
+- [Page Slider example](http://jsfiddle.net/tinchoz49/ckounhoz/) - uses mithril-transition and pure CSS
+- [Animated Page Flip](http://jsfiddle.net/tinchoz49/up27xn2v/6/) - with velocity.js
 
 ### Search
 
@@ -257,19 +259,17 @@ Last Update: 151027
 
 - [Nested Components](http://jsbin.com/yabuwa/edit?html,js,output) - DEPRECATED. USE MODERN COMPONENTS
 
-- [Animated Page Flip](http://jsfiddle.net/tinchoz49/up27xn2v/6/) - with velocity.js
-
 - [Video chooser/player](http://jsfiddle.net/up2nv7Lm/) + example of paging a long list
 
 - [Starter Kits](#starter-kits)
-
-- Sublime Text shortcuts - download the [sublime package](https://packagecontrol.io/packages/Mithrilizer) or add this [json file](https://gist.github.com/Bondifrench/5fab0beeddb901ddcea1) to your User packages
-
-- [Livereload gulp plugin](https://github.com/AlexeyGrishin/gulp-livereload-mithril) for mithril views ([demo](https://github.com/AlexeyGrishin/live-reload-mithril-demo))
-
-- [Mithril with Amok](https://gist.github.com/barneycarroll/de16bdff255344873439) - Amok is a js hot-loader
+- [Precompilers](#precompilers) - (preprocessors) JS • MSX • CSS 
+- [Livereload gulp plugin](https://github.com/AlexeyGrishin/gulp-livereload-mithril) - livereload for JS files ([demo](https://github.com/AlexeyGrishin/live-reload-mithril-demo))
+- [Mithril with Amok](https://gist.github.com/barneycarroll/de16bdff255344873439) - Amok offers live editing of running JS scripts [VIDEO DEMO](https://www.youtube.com/watch?v=J_03XPotBoQ)
+- Sublime Text shortcuts - [sublime package](https://packagecontrol.io/packages/Mithrilizer) or add [json file](https://gist.github.com/Bondifrench/5fab0beeddb901ddcea1) to User packages
 
 ### Starter Kits
+
+- [mithril-starter-kit](https://github.com/MakiBM/mithril-starter-kit) - Functional, test driven and modern js toolset for building webapps
 
 - [mithril-rails](https://github.com/mrsweaters/mithril-rails) - a Rails gem that includes MSX
 
@@ -296,7 +296,24 @@ Last Update: 151027
 - [Mithril-Redux Starter](https://github.com/bmartel/mithril-redux-starter-webpack) - uses webpack
 
 - [Mithril-Redux Starter](https://github.com/mijime/mithril-redux-starter-hmr) - uses Browserfy-hmr (hot model replacement)
-**LINKS to independent applications using Mithril**
+
+### Precompilers
+
+- [mithril-objectify](https://github.com/tivac/mithril-objectify) - API, CLI, or Browserify transform - optimize `m()` calls to JS objects - for speed
+
+- [MSX](https://github.com/insin/msx) - React-based preprocessor that allows Mithril templates to be written with HTML syntax (e.g. `<div></div>` instead of `m("div")`)
+
+- [msx-reader](https://github.com/sdemjanenko/msx-reader) - another MSX reader for JavaScript, powered by sweet.js
+
+- [mithrilify](https://github.com/sectore/mithrilify) Browserify transform for converting Mithril view templates
+
+- [mithril.sugarTags](https://github.com/jsguy/mithril.sugartags) Sugar'd tags for use with Mithril views, much nicer and succinct compared to normal view definitions with the same benefits
+
+- [Mithril Material Design Icons](https://github.com/ArthurClemens/mithril-material-design-icons) - Material Design SVG icons as Mithril elements
+
+- [jade-mithrilier](https://github.com/imrefazekas/jade-mithrilier) - A design-focused abstraction layer over Mithril. Provides a small utility library to allow you to better harmonise your MVC strategy with server-side models and rendering processes
+
+- [mss - CSS library/compiler](https://github.com/winterland1989/mss/) - Compiles javascript objects into CSS then inserts it into the \<head\> of the document. [EXAMPLE](https://github.com/winterland1989/mss/#applications) with Mithril (uses coffeescript)**LINKS to independent applications using Mithril**
 
 ***Examples to study and emulate***<br>
 *for something a little more basic, the* [starter kits](https://github.com/lhorie/mithril.js/wiki/Community-Projects#starter-kits) *tend to have an example application*
@@ -431,16 +448,14 @@ m.route( m.route() )
 ***
 
 ## View Helpers
-
-Helpers that can make your view more succinct.
+- [mithril-n](https://github.com/tomekwi/mithril-n) - pure DOM nodes in Mithril templates
+- [Stephan Hoyer's collection of view helpers](https://gist.github.com/StephanHoyer/85068ae7b0a174216d00)
 
 ```javascript
 m.withValue = function (callback) {
   return m.withAttr('value', callback)
 }
 ```
-
-- [Stephan Hoyer's collection of view helpers](https://gist.github.com/StephanHoyer/85068ae7b0a174216d00)
 
 ## Component Helpers
 
@@ -737,7 +752,8 @@ See if your question is answered in [the FAQ](./FAQ)**
 
 #### Drag-and-Drop
 
-- [integration with Dragula](http://codepen.io/henn1nk/pen/RWWrGo?editors=001)
+- [Integration with Dragula](http://codepen.io/henn1nk/pen/RWWrGo?editors=001)
+- [Integration with Dragabilly](http://jsfiddle.net/barney/fog513ec/7/)
 
 #### Loading Indicators
 - [Background AJAX Loading Indicator](https://gist.github.com/pelonpelon/06cfcb1d803e67f3f8cb)
@@ -833,6 +849,8 @@ See if your question is answered in [the FAQ](./FAQ)**
 - [Talk with Slides to fork](https://github.com/StephanHoyer/mithril-talk) to introduce mithril to you local meetup
 
 - [Intro - Slides](http://slides.com/einarnordfjord/deck#/) - (@nordfjord)
+
+- [Flux for Mithril](https://gist.github.com/MattMcFarland/25fb4f0241530d2f421a) - mini-howto guide
 [Guild Wars 2](https://guildwars2.com) - Guild Wars 2 is using Mithril to power its in-game marketplace
 
 [Lichess.org](http://Lichess.org) - The second largest chess website in the world (and mobile app). There's open source code available in its [main site repo](https://github.com/ornicar/lila), its [board engine repo](https://github.com/ornicar/chessground) (Chessground), and [mobile app repo](https://github.com/veloce/lichobile) (Lichobile).
@@ -876,14 +894,14 @@ Server-side framework written in Python and all the widgets are written with Mit
 
 [ArenaNet](https://register.arena.net/) - online registration (buried in scripts.e9b4ae10.js)
 
-[DSTLLRY&Co.](http://www.dstllry.co/) - Blog from Matt Keas, integrating pace.js(progress bar), showdown.js (for markdown) and Disqus (for blog comments)
+[DSTLLRY&Co.](http://www.dstllry.co/) - Blog from Matt Keas, (using older Mithril v0.1.30) integrating pace.js(progress bar), showdown.js (for markdown) and Disqus (for blog comments) - [github repository](https://github.com/matthiasak/dstllry.co)
 
 [Geut Studio](http://geutstudio.com) - Each layer of the logo is created with Mithril Components and animated with VelocityJS.
-
-[Dstllry](http://www.dstllry.co/) - personal blog (uses older Mithril v0.1.30) - [github repository](https://github.com/matthiasak/dstllry.co)
 
 [Spanish Level Test for Android](https://play.google.com/store/apps/details?id=com.listenandlearn.spanishleveltest) - An educational spanish level test created with Mithril v2.1(next)
 
 [Mail Developer](https://maildeveloper.com/demo) - HTML email editor.
 
 [Abyss](https://abyss.online) - EPHEMERAL GROUP MESSAGING AND FILE SHARING
+
+[Skunktime](http://skunktime.com/) - App to find what's open late at night in Thunder bay, Ontario
