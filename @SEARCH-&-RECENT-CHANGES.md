@@ -1,33 +1,20 @@
 Last Update: 151109
 ## The entire wiki catted together for easy searching (not so good for reading)
 
-
 ### RECENT ADDITIONS
-####(or see [complete history](https://github.com/lhorie/mithril.js/wiki/_history))
+#### (or see [complete history](https://github.com/lhorie/mithril.js/wiki/_history))
+Isiah Meadows impinball@gmail.com
+<pre>Add m-iso</pre>
+MakiBM mdesign.grunge@gmail.com
+<pre>Addition of mithril-starter-kit</pre>
+Dominik Dumaine d_dumaine@yahoo.com
+<pre>Deleting redundant dstllry entry</pre>
+Dominik Dumaine d_dumaine@yahoo.com
+<pre>Adding skunktime</pre>
+pelonpelon pelonpelon@users.noreply.github.com
+<pre>Updated Components (markdown)</pre>
 
-
-Author: Isiah Meadows <impinball@gmail.com>
-Date:   Sun Nov 8 14:32:17 2015 -0500
-
-    Add m-iso
-
-Author: MakiBM <mdesign.grunge@gmail.com>
-Date:   Fri Nov 6 13:13:56 2015 +0200
-
-    Addition of mithril-starter-kit
-
-Author: Dominik Dumaine <d_dumaine@yahoo.com>
-Date:   Sat Oct 31 14:33:36 2015 +1100
-
-    Deleting redundant dstllry entry
-
-Author: Dominik Dumaine <d_dumaine@yahoo.com>
-Date:   Sat Oct 31 14:31:08 2015 +1100
-
-    Adding skunktime
-
-
-## THE ENTIRE WIKI
+### THE ENTIRE WIKI
 
 **Here you will find a list of projects created by Mithril users. Feel free to contribute.**<br>
 *Smaller code snippets can be found in [Recipes and Snippets](./Recipes-and-Snippets)*
