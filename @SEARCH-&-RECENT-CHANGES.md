@@ -1,6 +1,5 @@
 Last Update: 151109
-## The entire wiki catted together for easy searching
-## (not so good for reading)
+## The entire wiki catted together for easy searching (not so good for reading)
 <br />
 ***
 
