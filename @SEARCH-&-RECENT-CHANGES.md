@@ -1,9 +1,8 @@
 Last Update: 151109
 ## The entire wiki catted together for easy searching (not so good for reading)
-<br />
-***
 
-## RECENT ADDITIONS
+
+### RECENT ADDITIONS
 ####(or see [complete history](https://github.com/lhorie/mithril.js/wiki/_history))
 
 
