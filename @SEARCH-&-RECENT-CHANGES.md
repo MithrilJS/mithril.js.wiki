@@ -5,6 +5,7 @@ Last Update: 151109
 ***
 
 ## RECENT ADDITIONS
+####(or see [complete history](https://github.com/lhorie/mithril.js/wiki/_history))
 
 
 commit 99296497be7a55e66a23308eb5cf2c3ab0a6ea07
