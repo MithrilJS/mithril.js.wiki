@@ -762,6 +762,7 @@ See if your question is answered in [the FAQ](./FAQ)**
 - [Common header and footer on route change 1](http://jsfiddle.net/barney/7j4xgeye/)
 - [Common header and footer on route change 2](http://jsfiddle.net/7j4xgeye/72/)
 - [Route dispatcher](http://jsbin.com/zenolu/edit?js,output) - deal with variable and unknown/unfound 404 routes
+- [Mithril-map-router](https://www.npmjs.com/package/mithril-map-router) - by @JAForbes, router-proxy with shared-proxy
 
 #### Model Patterns
 
