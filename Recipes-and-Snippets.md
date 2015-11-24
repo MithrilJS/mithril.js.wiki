@@ -71,9 +71,9 @@ See if your question is answered in [the FAQ](./FAQ)**
 - [Redraw after all m.requests are complete](http://jsbin.com/paluha/edit?js,output)
 
 ### SVG Charts and Mithril
-- [Example 1](http://jsfiddle.net/ramnathv/kmkL2gvr/6/) with D3.js
-- [Example 2](http://jsfiddle.net/ramnathv/fzLazo6y/6/) with D3.js
-- [Example 3](http://codepen.io/bondifrench/pen/EVMQNL) with Paths-js
+- [Bar chart Example](http://jsfiddle.net/ramnathv/kmkL2gvr/6/) with D3.js
+- [Scatter chart Example](http://jsfiddle.net/ramnathv/fzLazo6y/6/) with D3.js
+- [Pie, Bar, Line & Scatter chart examples](http://codepen.io/bondifrench/pen/EVMQNL) with Paths-js
 
 #### Animation
 - [Basic CSS animation](http://jsbin.com/radaze/4/edit?js,output)
