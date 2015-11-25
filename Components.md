@@ -57,7 +57,11 @@
 
 ### Radio
 
-- [Radio Buttons example](http://jsfiddle.net/andrewbrown/mqznjdv0/)
+- [Radio Buttons example](http://jsfiddle.net/andrewbrown/mqznjdv0/)  
+
+### Checkbox
+
+- [Mithril Styled Checkbox](https://github.com/arabyalhomsi/mithril-checkbox)
 
 ### Infinite Scroll
 
