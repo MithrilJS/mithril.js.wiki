@@ -44,15 +44,19 @@
   - https://developer.mozilla.org/en-US/docs/Web/Events/change
 
 1. How do I define a catch-all route (404)?
-```
-m.route(body, '/', {
-'/': home,
-'/test': test,
-'/:other': my404component
-});
-```
+  ```
+  m.route(body, '/', {
+    '/': home,
+    '/test': test,
+    '/:other': my404component
+  });
+  ```
 
 1. How do I re-initialize all controllers in my app?
-```
-m.route( m.route() )
-```
+  ```
+  m.route(m.route())
+  ```
+
+1. What's next for Mithril?
+
+  Check out [#802](https://github.com/lhorie/mithril.js/issues/802) for a curated list of what is being discussed/developed for future Mithril additions.
