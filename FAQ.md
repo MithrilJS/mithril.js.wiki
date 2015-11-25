@@ -17,7 +17,29 @@ See the [Mithril Community Page](http://mithril.js.org/community.html). We are a
 
 ### How do I fix this error: `"Please ensure the DOM element exists before rendering a template into it."`
 
-Try putting the script tag for the offending javascript as the last thing inside the body tag. 
+Try putting the script tag for the offending JavaScript as the last thing inside the body tag or loading it on page load.
+
+```html
+<!-- Option 1 -->
+<div id="app"></div>
+<script>
+m.mount(document.getElementById("app"), App)
+</script>
+
+<!-- Option 2 -->
+<script>
+window.onload = function () {
+  m.mount(document.getElementById("app"), App)
+}
+
+document.addEventListener("DOMReady", function () {
+  m.mount(document.getElementById("app"), App)
+})
+
+// etc.
+</script>
+<div id="app"></div>
+```
 
 ### <a name="what_is_a_top-most_component"></a>What is a top-most component?
 
@@ -25,7 +47,7 @@ A component that has no component ancestors (see [Why doesn't my component rende
 
 ### <a name="why_doesnt_my_component_render"></a>Why doesn't my component render?
 
-1. The component view function must return a virtual element, not an array of elements:
+1. The component view function must return a virtual element, not an array of elements.
 
   ```js
   // This works
@@ -39,7 +61,7 @@ A component that has no component ancestors (see [Why doesn't my component rende
   }
   ```
 
-2. Only a [top-most component](#what-is-a-top-most-component) may return an array:
+2. Only a [top-most component](#what-is-a-top-most-component) may return an array.
 
   ```js
   App.view = function () {
