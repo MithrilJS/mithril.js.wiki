@@ -7,7 +7,6 @@
 - [Database Connectivity](Community-Projects#databases)
 - [Router Helpers](#router-helpers)
 - [Events](#events)
-- [Inline Editor](http://codepen.io/henn1nk/pen/GpgZxK) - minimal Mithril based WYSIWYG
 - [Helpers for m.prop](#utilities-for-mprop)
 
 ***
