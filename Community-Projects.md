@@ -6,7 +6,7 @@
 ## Table of Contents
 
 - [Starter Kits](./Developer-Tools#starter-kits)
-- [Preprocessors - JS • MSX • CSS](./Developer-Tools#precompilers)
+- [Preprocessors - JS • MSX • CSS](./Developer-Tools#preprocessors)
 - [CSS Styles](#styles) - for CSS animations see next section
 - [Theming](#theming) - bootstrap, polymer, material design components/themes
 - [Animation](#animation) - also see [Animation](./Recipes-and-Snippets#animation) section in Recipes and Snippets
