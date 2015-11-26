@@ -118,7 +118,9 @@ m.route(document.getElementById("page"), "/", {
 
 ## Events
 
-### Pub/Sub mixin - [gist](https://gist.github.com/webcss/98fba43578c2954dd5cb)
+### Pub/Sub mixin
+
+See this [gist](https://gist.github.com/webcss/98fba43578c2954dd5cb).
 
 Utilizes the browser's event system. Useful in cases where you need communication between independent components. Registered events are automatically removed with onunload while preserving any pre-existing onunload handler.
 
