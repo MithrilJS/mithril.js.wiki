@@ -39,6 +39,7 @@ See if your question is answered in [the FAQ](./FAQ)**
 ### Community Contributions
 
 #### Authentication
+
 - [User Authentication with tokens](https://gitter.im/lhorie/mithril.js?at=553b5129dcf9be9c3da2b498)
 - [User Authentication with tokens 2](https://gitter.im/lhorie/mithril.js?at=55a39b2fadc533306a5d73f8)
 - [Minimal Authentication](http://jsfiddle.net/iamjohnlong/7qcd4tak)
@@ -46,6 +47,7 @@ See if your question is answered in [the FAQ](./FAQ)**
 - [Authentication with conditional routing (Generalized, IE11+)](https://gist.github.com/impinball/2e1a78f24f1979f2b7eb)
 
 #### Routing
+
 - [Basic routing example](http://jsbin.com/gonuvo/edit?js,output) - switch routes from component
 - [Wildcard routes](https://gitter.im/lhorie/mithril.js?at=553bdd1763c55be30636a16b)
 - [Simple router wrapper](https://gist.github.com/ArthurClemens/1b06a661c14bdb369f7c)
@@ -66,23 +68,28 @@ See if your question is answered in [the FAQ](./FAQ)**
 - [Integration with Dragabilly](http://jsfiddle.net/barney/fog513ec/7/)
 
 #### Loading Indicators
+
 - [Background AJAX Loading Indicator](https://gist.github.com/pelonpelon/06cfcb1d803e67f3f8cb)
 - [Loading... spinner](http://jsbin.com/zuwime/1/edit?js,output)
 - [Redraw after all m.requests are complete](http://jsbin.com/paluha/edit?js,output)
 
 ### SVG Charts and Mithril
+
 - [Bar chart Example](http://jsfiddle.net/ramnathv/kmkL2gvr/6/) with D3.js
 - [Scatter chart Example](http://jsfiddle.net/ramnathv/fzLazo6y/6/) with D3.js
 - [Pie, Bar, Line & Scatter chart examples](http://codepen.io/bondifrench/pen/EVMQNL) with Paths-js
 
 #### Animation
+
 - [Basic CSS animation](http://jsbin.com/radaze/4/edit?js,output)
 
 #### Mashups
+
 - [mithril + meteor DDP](http://jsbin.com/kohifu/8/edit?html,js,output) Meteor's live data updating protocol
 
 #### Misc
 
+- [Minimal inline MYSIWYG editor](http://codepen.io/henn1nk/pen/GpgZxK)
 - [Angular-like data filtering on user input](http://jsfiddle.net/mindeavor/rpxwedje/)
 - [Single component redraw](https://github.com/lhorie/mithril.js/pull/743)
 - [Cursor Position](http://jsbin.com/mevuvi/1/edit?js,output) - uses config
