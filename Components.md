@@ -2,7 +2,7 @@
 
 *Note: Some of these code samples were developed with the old module pattern (pre 0.2.0). It shouldn't be difficult to convert them to the current component architecture*
 
-**If you can't find what you're looking for here, try the [Recipes-and-Snippets](Recipes-and-Snippets) page.**
+**If you can't find what you're looking for here, try looking in [Recipes and Snippets](Recipes-and-Snippets).**
 
 ***
 
