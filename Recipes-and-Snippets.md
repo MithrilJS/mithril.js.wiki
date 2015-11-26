@@ -1,14 +1,17 @@
-**Have a problem?<br />
-Look over [the docs](http://lhorie.github.io/mithril-blog/),<br />
-Check the pertinent section of [the API](http://lhorie.github.io/mithril/mithril.html),<br />
-Scour [Leo's excellent blog posts](http://lhorie.github.io/mithril-blog/).<br />
-See if your question is answered in [the FAQ](./FAQ)**
+**Have a problem?**
 
-**Then come back here if you're still stuck.**
+- Check out the [FAQ](./FAQ).
+- Check out the [Getting Started](http://mithril.js.org/getting-started.html) page.
+- Check the pertinent section of [the API](http://mithril.js.org/mithril.html).
+- Check out [Leo's excellent blog posts on Mithril](http://lhorie.github.io/mithril-blog).
+
+Then come back here if you're still stuck.
 
 ***
 
-- [Popular posts](#popular-posts) from Leo's [blog](http://lhorie.github.io/mithril-blog/)
+## Table of Contents
+
+- [Popular posts](#popular-posts) from [Leo's blog](http://lhorie.github.io/mithril-blog/)
 - [Community Contributions](#community-contributions)
   - [Authentication](#authentication)
   - [Infinite Scroll](./Components#infinite-scroll)
@@ -20,7 +23,8 @@ See if your question is answered in [the FAQ](./FAQ)**
   - [Misc](#misc)
 
 
-### Popular posts from Leo's [blog](http://lhorie.github.io/mithril-blog/)
+## Popular posts from [Leo's blog](http://lhorie.github.io/mithril-blog/)
+
 - [Layout helper](http://lhorie.github.io/mithril-blog/better-templates-with-fp.html) - Using higher order functions to create sub-templates
 - [Module partial application](http://lhorie.github.io/mithril-blog/module-partial-application.html) - Use of sub-modules, partial application
 - [Cache helper](http://lhorie.github.io/mithril-blog/piggybacking-requests-in-a-widgety-world.html) - Use of cache object to avoid duplication of m.requests
@@ -35,10 +39,9 @@ See if your question is answered in [the FAQ](./FAQ)**
 - [Use of Third party libraries, animations](http://lhorie.github.io/mithril-blog/velocity-animations-in-mithril.html) - Use of `config` to handle real DOM elements and arbitrary DOM manipulation, use of helper function with `element, isInitialized, context`, example of`fadesIn` and `fadesOut`, running an arbitrary callback when an animation finishes.
 - Another [example](https://gist.github.com/lhorie/07c61012aaa2f196c9d4) of using a third party libary (jQuery) and the `config` attribute to create a simple modal
 
+## Community Contributions
 
-### Community Contributions
-
-#### Authentication
+### Authentication
 
 - [User Authentication with tokens](https://gitter.im/lhorie/mithril.js?at=553b5129dcf9be9c3da2b498)
 - [User Authentication with tokens 2](https://gitter.im/lhorie/mithril.js?at=55a39b2fadc533306a5d73f8)
@@ -46,7 +49,7 @@ See if your question is answered in [the FAQ](./FAQ)**
 - [Authentication with conditional routing](https://gist.github.com/iamjohnlong/bf30a0bd32608fb7131f)
 - [Authentication with conditional routing (Generalized, IE11+)](https://gist.github.com/impinball/2e1a78f24f1979f2b7eb)
 
-#### Routing
+### Routing
 
 - [Basic routing example](http://jsbin.com/gonuvo/edit?js,output) - switch routes from component
 - [Wildcard routes](https://gitter.im/lhorie/mithril.js?at=553bdd1763c55be30636a16b)
@@ -58,16 +61,16 @@ See if your question is answered in [the FAQ](./FAQ)**
 - [Common header and footer on route change 2](http://jsfiddle.net/7j4xgeye/72/)
 - [Route dispatcher](http://jsbin.com/zenolu/edit?js,output) - deal with variable and unknown/unfound 404 routes
 
-#### Model Patterns
+### Model Patterns
 
 - [A store-based model layer](https://gist.github.com/mindeavor/f7f88c1fe093159328a0)
 
-#### Drag-and-Drop
+### Drag-and-Drop
 
 - [Integration with Dragula](http://codepen.io/henn1nk/pen/RWWrGo?editors=001)
 - [Integration with Dragabilly](http://jsfiddle.net/barney/fog513ec/7/)
 
-#### Loading Indicators
+### Loading Indicators
 
 - [Background AJAX Loading Indicator](https://gist.github.com/pelonpelon/06cfcb1d803e67f3f8cb)
 - [Loading... spinner](http://jsbin.com/zuwime/1/edit?js,output)
@@ -79,15 +82,15 @@ See if your question is answered in [the FAQ](./FAQ)**
 - [Scatter chart Example](http://jsfiddle.net/ramnathv/fzLazo6y/6/) with D3.js
 - [Pie, Bar, Line & Scatter chart examples](http://codepen.io/bondifrench/pen/EVMQNL) with Paths-js
 
-#### Animation
+### Animation
 
 - [Basic CSS animation](http://jsbin.com/radaze/4/edit?js,output)
 
-#### Mashups
+### Mashups
 
-- [mithril + meteor DDP](http://jsbin.com/kohifu/8/edit?html,js,output) Meteor's live data updating protocol
+- [Mithril + Meteor DDP](http://jsbin.com/kohifu/8/edit?html,js,output) Meteor's live data updating protocol
 
-#### Misc
+### Miscellaneous
 
 - [Minimal inline MYSIWYG editor](http://codepen.io/henn1nk/pen/GpgZxK)
 - [Angular-like data filtering on user input](http://jsfiddle.net/mindeavor/rpxwedje/)
