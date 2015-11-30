@@ -20,7 +20,7 @@ Then come back here if you're still stuck.
   - [Loading indicators](#loading-indicators)
   - [Animation](#animation) - also see [Animation](./Community-Projects#animation) section of Community Projects
   - [Mashups](#mashups) - Mithril integration with other technologies
-  - [Misc](#misc)
+  - [Misc](#miscellaneous)
 
 
 ## Popular posts from [Leo's blog](http://lhorie.github.io/mithril-blog/)
