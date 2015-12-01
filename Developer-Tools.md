@@ -34,6 +34,6 @@
 - [msx-reader](https://github.com/sdemjanenko/msx-reader) - another MSX reader for JavaScript, powered by sweet.js
 - [mithrilify](https://github.com/sectore/mithrilify) Browserify transform for converting Mithril view templates
 - [mithril.sugarTags](https://github.com/jsguy/mithril.sugartags) Sugar'd tags for use with Mithril views, much nicer and succinct compared to normal view definitions with the same benefits
-- [Mithril Material Design Icons](https://github.com/ArthurClemens/mithril-material-design-icons) - Material Design SVG icons as Mithril elements
+- [Mithril Material Design Icons](https://github.com/ArthurClemens/mmsvg) - Material Design SVG icons as Mithril elements
 - [jade-mithrilier](https://github.com/imrefazekas/jade-mithrilier) - A design-focused abstraction layer over Mithril. Provides a small utility library to allow you to better harmonise your MVC strategy with server-side models and rendering processes
 - [mss - CSS library/compiler](https://github.com/winterland1989/mss/) - Compiles javascript objects into CSS then inserts it into the \<head\> of the document. [EXAMPLE](https://github.com/winterland1989/mss/#applications) with Mithril (uses coffeescript)
