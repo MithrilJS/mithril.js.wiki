@@ -15,7 +15,7 @@
 - [Testing](#testing)
 - [Isomorphism](#isomorphism) (server-side javascript)
 - [Database Connectivity](#databases)
-- [Internationalization](#Internationalization)
+- [Internationalization](#internationalization)
 - [Components](./Components)
 - [Storage](#storage)
 - [User Interface](#user-interface)
