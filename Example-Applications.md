@@ -13,6 +13,8 @@
 
 - [todoMVC by nordfjord](https://github.com/nordfjord/mithrilexamples/tree/master/todomvc)
 
+- [ThreadItJS](http://mithril.threaditjs.com/) - TodoMVC spin-off that implements Reddit/HN clone. Features AJAX, parameterized routes and recursive views in a <200 LOC app
+
 - [Infinite Scroll](https://github.com/ArthurClemens/mithril-infinite) - by ArthurClemens
 - [Slider](https://github.com/ArthurClemens/mithril-slider) - by ArthurClemens
 - [Page Slider](https://github.com/ArthurClemens/mithril-page-slider) - by ArthurClemens
