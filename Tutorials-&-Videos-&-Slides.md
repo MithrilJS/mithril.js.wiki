@@ -1,5 +1,7 @@
 - [Leo Horie's Blog Entries](http://lhorie.github.io/mithril-blog/) - A compendium of wisdom from a consummate professional
 
+- Talk at Duolingo [audio](https://drive.google.com/file/d/0B02kdGzJ7gxANVZEc0lSQUNUY1k/view?usp=sharing) / [slides](http://lhorie.github.io/mithril-presentation-duolingo/)
+
 - Mithril.js: A Tutorial Introduction
   - [Part 1 (basics)](http://gilbert.ghost.io/mithril-js-tutorial-1/)
   - [Part 2 (nested components)](http://gilbert.ghost.io/mithril-js-tutorial-2/)
