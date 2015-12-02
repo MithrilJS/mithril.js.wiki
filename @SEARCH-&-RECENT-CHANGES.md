@@ -874,8 +874,15 @@ Then come back here if you're still stuck.
 ##Performance
 ***Take these with a grain of salt***
 
-- [Large Dataset](https://insin.github.io/ui-lib-samples/large-datasets/) - Mithril vs Angular vs React vs Riot### Please refer to [Recipes and Snippets](Recipes-and-Snippets)
-**This page will be disappearing soon.**- [Leo Horie's Blog Entries](http://lhorie.github.io/mithril-blog/) - A compendium of wisdom from a consummate professional
+- [Large Dataset](https://insin.github.io/ui-lib-samples/large-datasets/) - Mithril vs Angular vs React vs Riot
+
+### Please refer to [Recipes and Snippets](Recipes-and-Snippets)
+
+**This page will be disappearing soon.**
+
+## Articles
+
+- [Leo Horie's Blog Entries](http://lhorie.github.io/mithril-blog/) - A compendium of wisdom from a consummate professional
 
 - Mithril.js: A Tutorial Introduction
   - [Part 1 (basics)](http://gilbert.ghost.io/mithril-js-tutorial-1/)
