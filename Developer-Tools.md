@@ -36,4 +36,5 @@
 - [mithril.sugarTags](https://github.com/jsguy/mithril.sugartags) Sugar'd tags for use with Mithril views, much nicer and succinct compared to normal view definitions with the same benefits
 - [Mithril icon builder](https://github.com/ArthurClemens/mithril-icon-builder) - Converts SVG icons to Mithril elements, for instance [mmsvg](https://github.com/ArthurClemens/mmsvg)
 - [jade-mithrilier](https://github.com/imrefazekas/jade-mithrilier) - A design-focused abstraction layer over Mithril. Provides a small utility library to allow you to better harmonise your MVC strategy with server-side models and rendering processes
+- [j2c](http://j2c.py.gy) small CSS in JS library that comes with a [mithril adapter](https://github.com/j2css/mithril-j2c).
 - [mss - CSS library/compiler](https://github.com/winterland1989/mss/) - Compiles javascript objects into CSS then inserts it into the \<head\> of the document. [EXAMPLE](https://github.com/winterland1989/mss/#applications) with Mithril (uses coffeescript)
