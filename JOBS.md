@@ -8,4 +8,4 @@
 - [Looking for a JS developer interested in building a modern, responsive CMS](https://groups.google.com/forum/#!topic/mithriljs/jww4dqBh6Vc)
 - [Yummly](http://www.jsco.re/4j55) - Front End Engineer
 - [agency listing](http://www.agence-e.fr/developpeur/developpeur/developpeur-front-end/developpeur-front-end-mithril-js) - Front End Developer (in French)
-- [Fullstack Software Engineer at Memrise](http://www.memrise.com/jobs/fullstack/)
+- [Memrise](http://www.memrise.com/jobs/fullstack/) - Fullstack Software Engineer
