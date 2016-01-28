@@ -7,5 +7,5 @@
 - [The Muse](http://job-openings.monster.com/monster/40a7d409-4106-415d-911a-1b25171d08ee?mescoid=1700190001001&jobPosition=4) - Growth Engineer
 - [Human Design](http://humandesign.agency/) - Senior Web Developer [Twitter @beinghumanis](https://twitter.com/iammattnull/status/610537914045313024)
 - [Looking for a JS developer interested in building a modern, responsive CMS](https://groups.google.com/forum/#!topic/mithriljs/jww4dqBh6Vc)
-- [Curoverse](http://job-openings.monster.com/monster/bfb58a86-85ad-4536-afc0-e8b441767da0?mescoid=1500127001001&jobPosition=2#)
+- [Curoverse](http://job-openings.monster.com/monster/bfb58a86-85ad-4536-afc0-e8b441767da0?mescoid=1500127001001&jobPosition=2#) - Front-End Software developer 
 - [Memrise](https://memrise.workable.com/jobs/185230) - Fullstack Software Engineer
