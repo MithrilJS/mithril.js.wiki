@@ -9,3 +9,4 @@
 - [Looking for a JS developer interested in building a modern, responsive CMS](https://groups.google.com/forum/#!topic/mithriljs/jww4dqBh6Vc)
 - [Curoverse](http://job-openings.monster.com/monster/bfb58a86-85ad-4536-afc0-e8b441767da0?mescoid=1500127001001&jobPosition=2#) - Front-End Software developer 
 - [Memrise](https://memrise.workable.com/jobs/185230) - Fullstack Software Engineer
+- [Arena.net](https://www.appone.com/maininforeq.asp?Ad=389217&R_ID=1089434&Refer=https://www.arena.net/&B_ID=44) - Web Programmer
