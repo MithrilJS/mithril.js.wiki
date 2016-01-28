@@ -3,9 +3,9 @@
 
 ***
 
-- [The Muse](https://www.themuse.com/jobs/themuse/vp-of-engineering) - VP of Engineering
+- [The Muse](https://www.themuse.com/jobs/themuse/product-manager-04256c) - Product Manager
+- [The Muse](http://job-openings.monster.com/monster/40a7d409-4106-415d-911a-1b25171d08ee?mescoid=1700190001001&jobPosition=4) - Growth Engineer
 - [Human Design](http://humandesign.agency/) - Senior Web Developer [Twitter @beinghumanis](https://twitter.com/iammattnull/status/610537914045313024)
 - [Looking for a JS developer interested in building a modern, responsive CMS](https://groups.google.com/forum/#!topic/mithriljs/jww4dqBh6Vc)
-- [Yummly](http://www.jsco.re/4j55) - Front End Engineer
-- [agency listing](http://www.agence-e.fr/developpeur/developpeur/developpeur-front-end/developpeur-front-end-mithril-js) - Front End Developer (in French)
+- [Curoverse](http://job-openings.monster.com/monster/bfb58a86-85ad-4536-afc0-e8b441767da0?mescoid=1500127001001&jobPosition=2#)
 - [Memrise](https://memrise.workable.com/jobs/185230) - Fullstack Software Engineer
