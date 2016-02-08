@@ -9,6 +9,7 @@
 - [LiveReload Gulp plugin](https://github.com/AlexeyGrishin/gulp-livereload-mithril) - [LiveReload](http://livereload.com) for JS files ([demo](https://github.com/AlexeyGrishin/live-reload-mithril-demo))
 - [Mithril with Amok](https://gist.github.com/barneycarroll/de16bdff255344873439) - Amok offers live editing of running JS scripts [VIDEO DEMO](https://www.youtube.com/watch?v=J_03XPotBoQ)
 - Sublime Text shortcuts - [sublime package](https://packagecontrol.io/packages/Mithrilizer) or add [json file](https://gist.github.com/Bondifrench/5fab0beeddb901ddcea1) to User packages
+- [HTML to Mithril JS Converter](http://arthurclemens.github.io/mithril-template-converter/index.html)
 
 ### Starter Kits
 
