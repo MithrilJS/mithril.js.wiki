@@ -39,3 +39,5 @@
 - [jade-mithrilier](https://github.com/imrefazekas/jade-mithrilier) - A design-focused abstraction layer over Mithril. Provides a small utility library to allow you to better harmonise your MVC strategy with server-side models and rendering processes
 - [j2c](http://j2c.py.gy) small CSS in JS library that comes with a [mithril adapter](https://github.com/j2css/mithril-j2c).
 - [mss - CSS library/compiler](https://github.com/winterland1989/mss/) - Compiles javascript objects into CSS then inserts it into the \<head\> of the document. [EXAMPLE](https://github.com/winterland1989/mss/#applications) with Mithril (uses coffeescript)
+
+-[mongodb-express-redux-mithril-universal-start](https://github.com/whatifif/mongodb-express-redux-mithril-universal-start) uses MongoDB, Express, Redux, Mithril. Blog and User administration is included for quick site building. see demo [https://merm.herokuapp.com/](https://merm.herokuapp.com/)
