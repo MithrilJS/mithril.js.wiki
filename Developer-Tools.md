@@ -27,7 +27,7 @@
 - [jspm-mithril](https://github.com/capaj/jspm-mithril) - Mithril.js boilerplate with hot reloading modules: standard, jsdom, husky, grunt, chai
 - [Mithril-Redux Starter](https://github.com/bmartel/mithril-redux-starter-webpack) with Webpack
 - [Mithril-Redux Starter](https://github.com/mijime/mithril-redux-starter-hmr) with Browserify and [browserfy-hmr](https://npmjs.com/package/browserify-hmr) (hot model replacement)
--[mongodb-express-redux-mithril-universal-start](https://github.com/whatifif/mongodb-express-redux-mithril-universal-start) uses MongoDB, Express, Redux, Mithril. Blog and User administration is included for quick site building. see demo [https://merm.herokuapp.com/](https://merm.herokuapp.com/)
+- [mongodb-express-redux-mithril-universal-start](https://github.com/whatifif/mongodb-express-redux-mithril-universal-start) uses MongoDB, Express, Redux, Mithril. Blog and User administration is included for quick site building. Server-side rendering. see demo [https://merm.herokuapp.com/](https://merm.herokuapp.com/)
 
 ## Preprocessors
 
