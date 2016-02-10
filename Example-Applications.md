@@ -63,4 +63,4 @@
 
 - [WebSheet](https://github.com/hmnimk/WebSheet) - A collaborative, real-time spreadsheet application which uses Mithril, Node.js, and Socket.io.
 
-- [Blog, User administration and Starter kit](https://github.com/whatifif/mongodb-express-redux-mithril-universal-start) uses MongoDB, Express, Redux, Mithril. Blog and User administration. Email verification. JWT authentication. Server-side rendering. see demo [https://merm.herokuapp.com/](https://merm.herokuapp.com/)
+- [Blog, User administration and Starter kit](https://github.com/whatifif/mongodb-express-redux-mithril-universal-start) uses MongoDB, Express, Redux, Mithril. Blog and User administration. Markdown format for Blog. Email verification. JWT authentication. Server-side rendering. See demo [https://merm.herokuapp.com/](https://merm.herokuapp.com/)
