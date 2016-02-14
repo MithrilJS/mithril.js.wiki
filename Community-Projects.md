@@ -54,6 +54,7 @@
 - [mithril.animate](http://jsguy.github.io/mithril.animate/) A tiny library that allows you to declaratively bind CSS3 transition and transform animations to your Mithril elements via model properties. *UPDATE:* Now it's easier to add animations, and I've added keyframe animations: http://jsguy.github.io/mithril.animate/#Using_a_keyframe_binding
 - [animator.js](https://gist.github.com/barneycarroll/c69fbe0786e37c941baf) A factory for decorating Mithril modules / views / elements with incoming and outgoing animations.
 - [mithril-transition](https://github.com/geut/mithril-transition) A lightweight library for Mithril to create your own custom transitions based on the lifecycle of your components. ~~[DEMO](https://jsfiddle.net/tinchoz49/4vqwjehk/)~~ [Improved DEMO](http://jsfiddle.net/tinchoz49/ckounhoz/)
+- [Mithril Exitable](https://github.com/barneycarroll/mithril.exitable.js) — a plugin for specifying Javascript exit animations to components when they are removed from view.
 
 ## Custom Events
 
