@@ -109,7 +109,7 @@ Call m.route in a setTimeout with duration 0. (This is a quirk of v0.2.0)
 m.route(body, '/', {
   '/': home,
   '/test': test,
-  '/:other': my404component
+  '/:...other': my404component
 });
 ```
 
