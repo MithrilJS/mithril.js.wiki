@@ -19,6 +19,7 @@
 - [Components](./Components)
 - [Storage](#storage)
 - [User Interface](#user-interface)
+- [Form](#form)
 - [Miscellaneous](#miscellaneous)
   - [Dependency Injection](#dependency-injection)
   - [Bi-directional bindings](#bi-directional-bindings)
@@ -96,6 +97,9 @@
 - [Mithril Page Slider](https://github.com/ArthurClemens/mithril-page-slider) - Page slider for Mithril
 - [SVG icon example](https://www.snip2code.com/Snippet/196199/SVG-Icons-with-mithril-js) - Read about [SVG in the documentation](http://lhorie.github.io/mithril/mithril.html#svg)
 - [MMSVG - Mithril-ified SVG icons](https://github.com/ArthurClemens/mmsvg) - to `require` SVG icons in JS code
+
+## Form
+- [mithril-form](https://github.com/ludbek/mithril-form)
 
 ## Miscellaneous
 
