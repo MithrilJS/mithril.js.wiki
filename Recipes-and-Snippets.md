@@ -60,6 +60,7 @@ Then come back here if you're still stuck.
 - [Common header and footer on route change 1](http://jsfiddle.net/barney/7j4xgeye/)
 - [Common header and footer on route change 2](http://jsfiddle.net/7j4xgeye/72/)
 - [Route dispatcher](http://jsbin.com/zenolu/edit?js,output) - deal with variable and unknown/unfound 404 routes
+- Routing and Redux [gist](https://gist.github.com/ArthurClemens/327dda481b9fd227ee86) and [jsfiddle](https://jsfiddle.net/ArthurClemens/dzqv0s4q/)
 
 ### Model Patterns
 
