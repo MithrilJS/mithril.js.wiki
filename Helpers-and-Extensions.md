@@ -197,7 +197,7 @@ Do something when an m.prop changes
 ```js
 m.prop = (function (old) {
   return function (store, callback) {
-    var wrapped = m.prop(store)
+    var wrapped = old(store)
     if (!callback) return wrapped
     return function (value) {
       if (arguments.length) callback(value)
