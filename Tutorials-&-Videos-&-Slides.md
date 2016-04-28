@@ -16,7 +16,6 @@
 
 - [(Youtube) Let's Code - Building a chat app](https://www.youtube.com/watch?v=8Pzqxla9u1s) - Mithril integration  in lessons 5 and 6 (backend, socket.io, ui)
 
-
 - [(Youtube) Mithril Intro at rvk.js meetup](https://www.youtube.com/watch?v=J-zTZtFdjFw) - includes online examples and slides
 
 - [Talk with Slides to fork](https://github.com/StephanHoyer/mithril-talk) to introduce mithril to you local meetup
@@ -28,3 +27,5 @@
 - [Slides](http://slides.com/bondifrench/mithril-js) from my presentation at [@campjs](http://campjs.com/)
 
 - [Example with Slides](https://github.com/StephanHoyer/mithril-talk) I held at various german js usergroups
+
+- [Mithril - The Best Little Framework You've Never Heard Of](https://www.youtube.com/watch?v=tNMiCr39Fx0) - Screen-recorded slides with examples from a meetup talk
