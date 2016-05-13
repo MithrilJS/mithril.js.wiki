@@ -29,6 +29,7 @@
 - [mithril-bootstrap](https://github.com/ng-vu/mithril-bootstrap) - a lot of work has been done porting bootstrap to Mithril but the project is still in development.
 - [Polythene](http://polythene.js.org/) - Polymer inspired modular implementation of Material Design
 - [mithril-mdl](https://github.com/PaulAvery/node-mithril-mdl) - Material Design Lite components
+- [mui](https://github.com/winterland1989/mui) - A very very simple ui library collection
 
 ## Communication
 
