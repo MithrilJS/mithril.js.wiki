@@ -1,3 +1,5 @@
+[orangechat.io](https://orangechat.io) - A messenger application for the web and mobile tied into reddit.com. Using Mithril as its core framework for the entire frontend on all platforms to keep it nice and light. Forms, websockets, event bus, all tied together with Mithril.
+
 [Guild Wars 2](https://guildwars2.com) - Guild Wars 2 is using Mithril to power its in-game marketplace
 
 [Lichess.org](http://Lichess.org) - The second largest chess website in the world (and mobile app) with over 1.4 million page views a day. There's open source code available in its [main site repo](https://github.com/ornicar/lila), its [board engine repo](https://github.com/ornicar/chessground) (Chessground), and [mobile app repo](https://github.com/veloce/lichobile) (Lichobile).
