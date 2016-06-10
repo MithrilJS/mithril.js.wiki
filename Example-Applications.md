@@ -61,6 +61,4 @@
 
 - [kyill-thrill](https://github.com/eiriksm/kyll-thrill) - a small single-request blog tool that uses Jekyll and Mithril
 
-- [WebSheet](https://github.com/hmnimk/WebSheet) - A collaborative, real-time spreadsheet application which uses Mithril, Node.js, and Socket.io.
-
 - [Blog, User administration and Starter kit](https://github.com/whatifif/mongodb-express-redux-mithril-universal-start) uses MongoDB, Express, Redux, Mithril. Blog and User administration. Markdown format for Blog. Email verification. JWT authentication. Server-side rendering. See demo [https://merm.herokuapp.com/](https://merm.herokuapp.com/)
