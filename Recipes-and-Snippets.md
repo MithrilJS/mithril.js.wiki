@@ -48,6 +48,7 @@ Then come back here if you're still stuck.
 - [Minimal Authentication](http://jsfiddle.net/iamjohnlong/7qcd4tak)
 - [Authentication with conditional routing](https://gist.github.com/iamjohnlong/bf30a0bd32608fb7131f)
 - [Authentication with conditional routing (Generalized, IE11+)](https://gist.github.com/isiahmeadows/2e1a78f24f1979f2b7eb)
+- [Displaying different views based on permissions](https://gist.github.com/WreckedAvent/61a92d8fa2c12eda261161ed1f360ae6)
 
 ### Routing
 
