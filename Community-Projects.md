@@ -100,7 +100,7 @@
 - [MMSVG - Mithril-ified SVG icons](https://github.com/ArthurClemens/mmsvg) - to `require` SVG icons in JS code
 
 ## Form
-- [mithril-form](https://github.com/ludbek/mithril-form)
+- [powerform](https://github.com/ludbek/powerform)
 
 ## Miscellaneous
 
