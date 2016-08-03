@@ -10,6 +10,8 @@
 
 - [Mithril vs. Angular and React](https://medium.com/@l1ambda/mithril-vs-angular-vs-react-d0d659c24bae) - A user experience
 
+- [Exploring Mithril, A JavaScript Framework for Building Brilliant Applications](http://mike-ward.net/2016/08/01/exploring-mithril-a-javascript-framework-for-building-brilliant-applications/)
+
 ##Performance
 ***Take these with a grain of salt***
 
