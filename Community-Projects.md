@@ -17,6 +17,7 @@
 - [Database Connectivity](#databases)
 - [Internationalization](#internationalization)
 - [Components](./Components)
+- [Data](#data)
 - [Storage](#storage)
 - [User Interface](#user-interface)
 - [Form](#form)
@@ -85,6 +86,10 @@
 - [Mithril-translate](https://github.com/kawan16/mithril-translate) - i18n for your Mithril applications
 - [translate.js](https://github.com/StephanHoyer/translate.js) - i18n translations with support for placeholders and multiple plural forms
 - [Example in production](https://github.com/flarum/core/blob/master/js/lib/Translator.js)
+
+## Data
+
+- [mithril-data](https://github.com/rhaldkhein/mithril-data) - A rich data model library for Mithril. It includes classes Model, Collection and State (View-Model). Also integrated with Lodash methods and it's extensible and customizable.
 
 ## Storage
 
