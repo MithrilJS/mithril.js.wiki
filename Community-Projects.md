@@ -26,6 +26,7 @@
   - [Bi-directional bindings](#bi-directional-bindings)
   - [Firebase integration](#firebase-integration)
   - [Composable Apps](https://github.com/kopa-app/mithril-app)
+  - [Editor Extensions](#editor-extensions)
   - [Other](#other)
 - [Example Applications](./Example-Applications)
 - [Pro Tips](#pro-tips)
@@ -121,6 +122,10 @@
 ### Firebase integration
 
 - [m.firebase](https://gist.github.com/webcss/5d59d15fb07204c7d732#file-m-firebase-js) - use [Firebase](https://www.firebase.com) in conjunction with Mithril.
+
+### Editor Extensions
+
+- [mithril-emmet](https://github.com/FallenMax/mithril-emmet) - expand emmet (zen-coding) abbreviations to Mithril for VSCode
 
 ### Other
 
