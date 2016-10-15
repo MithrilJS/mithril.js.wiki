@@ -106,8 +106,7 @@
 - [MMSVG - Mithril-ified SVG icons](https://github.com/ArthurClemens/mmsvg) - to `require` SVG icons in JS code
 
 ## Form
-- [powerform](https://github.com/ludbek/powerform) - A powerful tiny form model. (previously [mithril-form](https://github.com/ludbek/mithril-form))
-
+- [powerform](https://github.com/ludbek/powerform) - A powerful tiny form model.
 ## Miscellaneous
 
 ### Dependency Injection
