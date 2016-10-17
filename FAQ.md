@@ -115,4 +115,4 @@ m.route(body, '/', {
 
 ### What's next for Mithril?
 
-Check out [#802](https://github.com/lhorie/mithril.js/issues/802) for a curated list of what is being discussed/developed for future Mithril additions.
+Check out [#1090](https://github.com/lhorie/mithril.js/issues/1090) for a curated list of what is being discussed/developed for future Mithril additions.
