@@ -29,6 +29,7 @@
 - [Mithril-Redux Starter](https://github.com/mijime/mithril-redux-starter-hmr) with Browserify and [browserfy-hmr](https://npmjs.com/package/browserify-hmr) (hot model replacement)
 - [mongodb-express-redux-mithril-universal-start](https://github.com/whatifif/mongodb-express-redux-mithril-universal-start) uses MongoDB, Express, Redux, Mithril. Blog and User administration is included for quick site building. Server-side rendering. see demo [https://merm.herokuapp.com/](https://merm.herokuapp.com/)
 - [mithril-msx-webpack](http://seqs.github.io/mithril-msx-webpack/)
+- [mithril-starter-rollup](https://github.com/ArthurClemens/mithril-starter-rollup) for Mithril 1.x with Rollup, Babel, LiveReload, Jest and ESLint
 
 ## Preprocessors
 
