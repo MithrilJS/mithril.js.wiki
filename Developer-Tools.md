@@ -4,6 +4,7 @@
 - [Starter Kits](#starter-kits)
 - [Preprocessors - JS • MSX • CSS](#preprocessors)
 
+
 ## General Tools
 
 - [LiveReload Gulp plugin](https://github.com/AlexeyGrishin/gulp-livereload-mithril) - [LiveReload](http://livereload.com) for JS files ([demo](https://github.com/AlexeyGrishin/live-reload-mithril-demo))
@@ -11,6 +12,7 @@
 - Sublime Text shortcuts - [sublime package](https://packagecontrol.io/packages/Mithrilizer) or add [json file](https://gist.github.com/Bondifrench/5fab0beeddb901ddcea1) to User packages
 - [HTML to Mithril JS Converter](http://arthurclemens.github.io/mithril-template-converter/index.html)
 - [mithril-source-hint](https://github.com/StephanHoyer/mithril-source-hint) - Get the file and linenumber of the `m`-call that was the souce of the DOM-element you hover over
+
 ### Starter Kits
 
 - [mithril-starter-kit](https://github.com/MakiBM/mithril-starter-kit) - Functional, test driven and modern js toolset for building webapps
@@ -30,6 +32,10 @@
 - [mongodb-express-redux-mithril-universal-start](https://github.com/whatifif/mongodb-express-redux-mithril-universal-start) uses MongoDB, Express, Redux, Mithril. Blog and User administration is included for quick site building. Server-side rendering. see demo [https://merm.herokuapp.com/](https://merm.herokuapp.com/)
 - [mithril-msx-webpack](http://seqs.github.io/mithril-msx-webpack/)
 - [mithril-starter-rollup](https://github.com/ArthurClemens/mithril-starter-rollup) for Mithril 1.x with Rollup, Babel, LiveReload, Jest and ESLint
+
+## Testing
+
+- [mithril-jest](https://github.com/ArthurClemens/mithril-jest) Lets Mithril work with Jest
 
 ## Preprocessors
 
