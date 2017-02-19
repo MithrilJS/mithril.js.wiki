@@ -70,7 +70,6 @@ Then come back here if you're still stuck.
 ### Drag-and-Drop
 
 - [Integration with Dragula](http://codepen.io/henn1nk/pen/RWWrGo?editors=001)
-- [Integration with Dragabilly](http://jsfiddle.net/barney/fog513ec/7/)
 
 ### Loading Indicators
 
