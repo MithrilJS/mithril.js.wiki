@@ -78,3 +78,5 @@ Server-side framework written in Python and all the widgets are written with Mit
 [code121 (beta)](https://code121.io) - code121 is the marketplace that instantly pairs coders with programming experts to receive specialized, one-to-one help.
 
 [Frontend Masters](https://frontendmasters.com) - A blog post from July 2016 mentioned that they built the frontend of their new video player using Mithril (https://frontendmasters.com/2016-roadmap/)
+
+[Calligraphr](https://www.calligraphr.com) - A webapp to convert your handwriting or calligraphy into a vector font.
