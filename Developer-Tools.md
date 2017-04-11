@@ -6,7 +6,6 @@
 
 
 ## General Tools
-
 - [LiveReload Gulp plugin](https://github.com/AlexeyGrishin/gulp-livereload-mithril) - [LiveReload](http://livereload.com) for JS files ([demo](https://github.com/AlexeyGrishin/live-reload-mithril-demo))
 - [Mithril with Amok](https://gist.github.com/barneycarroll/de16bdff255344873439) - Amok offers live editing of running JS scripts [VIDEO DEMO](https://www.youtube.com/watch?v=J_03XPotBoQ)
 - Sublime Text shortcuts - [sublime package](https://packagecontrol.io/packages/Mithrilizer) or add [json file](https://gist.github.com/Bondifrench/5fab0beeddb901ddcea1) to User packages
@@ -14,7 +13,7 @@
 - [mithril-source-hint](https://github.com/StephanHoyer/mithril-source-hint) - Get the file and linenumber of the `m`-call that was the souce of the DOM-element you hover over
 
 ### Starter Kits
-
+- [mithril-blog-starter](https://github.com/dj-nitehawk/mithril-blog-starter) - simple crud boilerplate project featuring: es6 classes, jsx, webpack 2, hot module reloading.
 - [mithril-starter-kit](https://github.com/MakiBM/mithril-starter-kit) - Functional, test driven and modern js toolset for building webapps
 - [mithril-rails](https://github.com/mrsweaters/mithril-rails) - a Rails gem that includes MSX
 - [mithril-boilerplate](https://github.com/velveteer/mithril-boilerplate) - A setup to get up and running with Mithril in an NodeJS environment. Includes LESS.
