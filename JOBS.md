@@ -9,4 +9,4 @@
 - [Curoverse](http://job-openings.monster.com/monster/bfb58a86-85ad-4536-afc0-e8b441767da0?mescoid=1500127001001&jobPosition=2#) - Front-End Software developer 
 - [City of Surrey](https://careers2.hiredesk.net/viewjobs/JobDetail.asp?Comp=Surrey&sPERS_ID=&TP_ID=1&JB_ID=&PROJ_ID={FF2F1A68-72C4-4427-A598-310A8719A955}&LAN=en-US&BackUrl=ViewJobs/Default.asp) - Web and Mobile Developer
 - [odrive in Cupertino, CA](http://www.odrive.com) - Software Engineer to join team disrupting cloud storage - [DM me on Twitter @peterchang](https://twitter.com/peterchang) - Posted March 14, 2017
-- [Concatenate Inc] (http://www.concatenateinc.com) - Web Developer - Mithril/SharePoint - [DM me on Twitter @stevencwong] - Posted May 13, 2017
+- [Concatenate Inc](http://www.concatenateinc.com) - Web Developer - Mithril/SharePoint - [DM me on Twitter @stevencwong] - Posted May 13, 2017
