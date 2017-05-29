@@ -10,3 +10,4 @@
 - [City of Surrey](https://careers2.hiredesk.net/viewjobs/JobDetail.asp?Comp=Surrey&sPERS_ID=&TP_ID=1&JB_ID=&PROJ_ID={FF2F1A68-72C4-4427-A598-310A8719A955}&LAN=en-US&BackUrl=ViewJobs/Default.asp) - Web and Mobile Developer
 - [odrive in Cupertino, CA](http://www.odrive.com) - Software Engineer to join team disrupting cloud storage - [DM me on Twitter @peterchang](https://twitter.com/peterchang) - Posted March 14, 2017
 - [Concatenate Inc](http://www.concatenateinc.com) - Web Developer - Mithril/SharePoint - [DM me on Twitter @stevencwong](https://twitter.com/stevencwong) - Posted May 13, 2017
+- [tutory.de](https://www.tutory.de) is searching for mithril-developer (freelancer, english/german) for a finite project on it's Education Plattform. - [DM me on Twitter @cmx66](https://twitter.com/cmx66) - Posted May 29, 2017
