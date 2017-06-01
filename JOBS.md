@@ -11,3 +11,4 @@
 - [odrive in Cupertino, CA](http://www.odrive.com) - Software Engineer to join team disrupting cloud storage - [DM me on Twitter @peterchang](https://twitter.com/peterchang) - Posted March 14, 2017
 - [Concatenate Inc](http://www.concatenateinc.com) - Web Developer - Mithril/SharePoint - [DM me on Twitter @stevencwong](https://twitter.com/stevencwong) - Posted May 13, 2017
 - [tutory.de](https://www.tutory.de) is searching for fullstack-mithril-developer (freelancer, english/german) for a finite project on it's Education Plattform. - [DM me on Twitter @cmx66](https://twitter.com/cmx66) - Posted May 29, 2017
+- [kopa.io](https://kopa.io) is searching for mithril-developer (freelancer, english/german) for part time work on it's productivity tool. - [DM me on Twitter @kopa_io](https://twitter.com/kopa_io) - Posted June 1, 2017
