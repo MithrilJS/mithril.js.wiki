@@ -13,6 +13,7 @@
 - [mithril-source-hint](https://github.com/StephanHoyer/mithril-source-hint) - Get the file and linenumber of the `m`-call that was the souce of the DOM-element you hover over
 
 ### Starter Kits
+- [mithril-starter](https://github.com/mikejav/mithril-starter) - Use mithril in convenient way using Webpack 2, ES6, JSX and SCSS
 - [mithril-blog-starter](https://github.com/dj-nitehawk/mithril-blog-starter) - simple crud boilerplate project featuring: es6 classes, jsx, webpack 2, hot module reloading.
 - [mithril-starter-kit](https://github.com/MakiBM/mithril-starter-kit) - Functional, test driven and modern js toolset for building webapps
 - [mithril-rails](https://github.com/mrsweaters/mithril-rails) - a Rails gem that includes MSX
@@ -37,7 +38,7 @@
 - [mithril-jest](https://github.com/ArthurClemens/mithril-jest) Lets Mithril work with Jest
 
 ## Preprocessors
-
+- [mithril-template](https://github.com/mikejav/mithril-template) - Transpile HTML templates to mithril hyperscript
 - [mithril-objectify](https://github.com/tivac/mithril-objectify) - API, CLI, or Browserify transform - optimize `m()` calls to JS objects - for speed
 - [MSX](https://github.com/insin/msx) - React-based preprocessor that allows Mithril templates to be written with HTML syntax (e.g. `<div></div>` instead of `m("div")`)
 - [msx-reader](https://github.com/sdemjanenko/msx-reader) - another MSX reader for JavaScript, powered by sweet.js
