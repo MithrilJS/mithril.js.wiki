@@ -77,6 +77,7 @@
 - [mithril-node-render](https://github.com/StephanHoyer/mithril-node-render) A node renderer that converts Mithril views to HTML on server side ([example usage](https://github.com/StephanHoyer/mithril-isomorphic-example))
 - [misojs](https://github.com/jsguy/misojs) - Isomorphic JavaScript framework using Mithril (see [this post]((https://groups.google.com/forum/#!topic/mithriljs/pxpj2MMIRYs))
 - [mithril-isomorphic](https://github.com/Satyam/mithril-isomorphic) - another attempt at making Mithril work both [on the client and the server](https://gist.github.com/StephanHoyer/bddccd9e159828867d2a).
+- [mithril-express-middleware](https://github.com/tlaziuk/mithril-express-middleware) - middleware adding mithril.js route defs to express app written in TypeScript.
 
 ## Databases
 
