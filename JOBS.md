@@ -12,3 +12,4 @@
 - [Concatenate Inc](http://www.concatenateinc.com) - Web Developer - Mithril/SharePoint - [DM me on Twitter @stevencwong](https://twitter.com/stevencwong) - Posted May 13, 2017
 - [tutory.de](https://www.tutory.de) is searching for fullstack-mithril-developer (freelancer, english/german) for a finite project on it's Education Plattform. - [DM me on Twitter @cmx66](https://twitter.com/cmx66) - Posted May 29, 2017
 - ~~[kopa.io](https://kopa.io) is searching for mithril-developer (freelancer, english/german) for part time work on it's productivity tool. - [DM me on Twitter @kopa_io](https://twitter.com/kopa_io) - Posted June 1, 2017~~
+- [Komiflo](https://komiflo.com) **(NSFW)** is seeking a Tokyo-based Mithril developer to maintain the comic reader and work on other cool things. [DM me on Twitter @eddzw](https://twitter.com/eddzw)
