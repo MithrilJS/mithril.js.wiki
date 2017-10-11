@@ -8,6 +8,7 @@
 - [Router Helpers](#router-helpers)
 - [Events](#events)
 - [Helpers for m.prop](#utilities-for-mprop)
+- [Isiah Meadows' collection of general helpers](https://github.com/isiahmeadows/mithril-helpers)
 
 ***
 
