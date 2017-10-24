@@ -13,6 +13,7 @@
 - [mithril-source-hint](https://github.com/StephanHoyer/mithril-source-hint) - Get the file and linenumber of the `m`-call that was the souce of the DOM-element you hover over
 
 ### Starter Kits
+- [mithril-starter-kit] https://github.com/dhinesh03/mithril-starter-kit -  A boilerplate Mithril application using Webpack 3, ES6, Sass/SCSS, Js and scss hot reload and eslint
 - [mithril-starter](https://github.com/mikejav/mithril-starter) - Use mithril in convenient way using Webpack 2, ES6, JSX and SCSS
 - [mithril-blog-starter](https://github.com/dj-nitehawk/mithril-blog-starter) - simple crud boilerplate project featuring: es6 classes, jsx, webpack 2, hot module reloading.
 - [mithril-starter-kit](https://github.com/MakiBM/mithril-starter-kit) - Functional, test driven and modern js toolset for building webapps
