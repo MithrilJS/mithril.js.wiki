@@ -1,4 +1,4 @@
-[Evident ID](https://www.evidentid.com) - InfoSec personal data verification platform servicing sharing economy companies.
+[Evident ID](https://www.evidentid.com) - InfoSec personal data verification platform serving sharing economy companies like AirBnB, TaskRabbit, UrbanSitter and Handy, among others. 
 
 [MLB.com](http://m.mlb.com/draft/tracker/) - MLB Advanced Media used Mithril for its Draft Tracker page.
 
