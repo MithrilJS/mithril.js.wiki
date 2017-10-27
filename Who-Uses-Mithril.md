@@ -1,3 +1,5 @@
+[Evident ID](https://www.evidentid.com) - InfoSec personal data verification platform servicing sharing economy companies.
+
 [MLB.com](http://m.mlb.com/draft/tracker/) - MLB Advanced Media used Mithril for its Draft Tracker page.
 
 [VHX](https://www.vhx.tv) - We help content creators launch their own streaming video service. We've been rebuilding our admin dashboard to use Mithril, and will eventually build a lot of our consumer facing pages with Mithril. Now a [Vimeo](https://www.vimeo.com) company.
