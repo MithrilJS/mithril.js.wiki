@@ -87,4 +87,4 @@ Server-side framework written in Python and all the widgets are written with Mit
 
 [Rayfeed](https://rayfeed.com) - is a platform for improving apps with customer feedback. All of its front-end is powered by Mithril.
 
-[Express Image](https://www.expressimage.com/) - Express Image uses Mithril to power digital signage and wayfinding applications for malls, airports, menu boards, and other interactive digital displays.
+[Express Image](http://www.expressimage.com/) - Express Image uses Mithril to power digital signage and wayfinding applications for malls, airports, menu boards, and other interactive digital displays.
