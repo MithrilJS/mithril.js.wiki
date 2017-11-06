@@ -86,3 +86,5 @@ Server-side framework written in Python and all the widgets are written with Mit
 [Calligraphr](https://www.calligraphr.com) - A webapp to convert your handwriting or calligraphy into a vector font.
 
 [Rayfeed](https://rayfeed.com) - is a platform for improving apps with customer feedback. All of its front-end is powered by Mithril.
+
+[Express Image](https://www.expressimage.com/) - Express Image uses Mithril to power digital signage and wayfinding applications for malls, airports, menu boards, and other interactive digital displays.
