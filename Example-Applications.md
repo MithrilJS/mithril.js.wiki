@@ -15,6 +15,8 @@
 
 - [ThreadItJS](http://mithril.threaditjs.com/) - TodoMVC spin-off that implements a Reddit/HN clone. Features AJAX, parameterized routes and recursive views in a <200 LOC app
 
+- [Bullet Hell](https://github.com/bad-software/bullet-hell) - A simple arcade shoot 'em up with Newtonian physics and an interesting mechanic. Makes use of the [Matter.js](http://brm.io/matter-js/) physics library.
+
 - [Infinite Scroll](https://github.com/ArthurClemens/mithril-infinite) - by ArthurClemens
 - [Slider](https://github.com/ArthurClemens/mithril-slider) - by ArthurClemens
 - [Page Slider](https://github.com/ArthurClemens/mithril-page-slider) - by ArthurClemens
