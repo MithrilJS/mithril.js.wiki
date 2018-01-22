@@ -22,6 +22,7 @@
 - [User Interface](#user-interface)
 - [Form](#form)
 - [Miscellaneous](#miscellaneous)
+  - [Alternate language integrations](#alternate-language-integrations)
   - [Dependency Injection](#dependency-injection)
   - [Bi-directional bindings](#bi-directional-bindings)
   - [Firebase integration](#firebase-integration)
@@ -108,7 +109,12 @@
 
 ## Form
 - [powerform](https://github.com/ludbek/powerform) - A powerful tiny form model.
+
 ## Miscellaneous
+
+### Alternate language integrations
+
+- [Thrillon](https://github.com/davidfestal/herd.thrillon) - Bindings for the [Eclipse Ceylon](https://ceylon-lang.org/) language, and integration with the [`ceylon.html`](https://modules.ceylon-lang.org/repo/1/ceylon/html/1.3.3/module-doc/api/index.html) module, to provide typesafe and reactive client-side HTML.
 
 ### Dependency Injection
 
