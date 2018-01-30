@@ -94,3 +94,5 @@ Server-side framework written in Python and all the widgets are written with Mit
 [Komiflo](https://komiflo.com) **(NSFW)** - The official Japanese online distributor for the best-selling adult manga publications. Mithril is used to create an "app-like" comic browsing and reading experience.
 
 [Continued Entertainment](https://continuedentertainment.com/) - is a platform for distributing music and videos for artistes on digital platforms worldwide. The front-end is powered by Mithril.
+
+[Lotto](https://danskespil.dk/lotto/vaelg-selv-lotto) and [Eurojackpot](https://danskespil.dk/eurojackpot/eurojackpot-vaelg-selv-lotto) - Lottery games by Danske Spil (the National Danish Lottery Association) entirely powered by Mithril.
