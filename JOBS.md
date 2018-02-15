@@ -2,7 +2,7 @@
 <BR>*If you are aware that a particular posting has been filled, please delete it*
 
 ***
-- [Bringhub](https://www.jsco.re/1eolb) - Fullstack Engineer
+- ~~[Bringhub](https://www.jsco.re/1eolb) - Fullstack Engineer~~
 - [The Muse](https://www.themuse.com/jobs/themuse/product-manager-04256c) - Product Manager
 - [Human Design](http://humandesign.agency/) - Senior Web Developer [Twitter @beinghumanis](https://twitter.com/iammattnull/status/610537914045313024)
 - [Looking for a JS developer interested in building a modern, responsive CMS](https://groups.google.com/forum/#!topic/mithriljs/jww4dqBh6Vc)
