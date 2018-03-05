@@ -33,6 +33,7 @@
 - [mongodb-express-redux-mithril-universal-start](https://github.com/whatifif/mongodb-express-redux-mithril-universal-start) uses MongoDB, Express, Redux, Mithril. Blog and User administration is included for quick site building. Server-side rendering. see demo [https://merm.herokuapp.com/](https://merm.herokuapp.com/)
 - [mithril-msx-webpack](http://seqs.github.io/mithril-msx-webpack/)
 - [mithril-starter-rollup](https://github.com/ArthurClemens/mithril-starter-rollup) for Mithril 1.x with Rollup, Babel, LiveReload, Jest and ESLint
+- [cookiecutter-drf-mithril](https://github.com/poudel/cookiecutter-drf-mithril) for Mithril, Django Rest Framework, Pipenv, ES6 UI Component etc.
 
 ## Testing
 
