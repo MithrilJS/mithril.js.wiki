@@ -102,3 +102,5 @@ Server-side framework written in Python and all the widgets are written with Mit
 [CarnnyMarket](https://market.carnny.jp) CarnnyMarket is a service which offers the used car personal dealing in the japan. The webapp is mithril and we are using mithril-node-render on the backend for server- side rendering.
 
 [Contabulo](https://www.contabulo.com) Contabulo is a team knowledge management and content collaboration tool.  The front-end is powered by Mithril.
+
+[StoryHarp](https://storyharp.com/) StoryHarp is an interactive fiction authoring environment focused on making CYOA-style experiences where you pick from a list of choices. It was originally a desktop application in Delphi but has now been converted to run in the browser using JavaScript/TypeScript, Mithril, and Tachyons. Source is available under the AGPL license at the [StoryHarp Github project](https://github.com/pdfernhout/storyharp-js).
