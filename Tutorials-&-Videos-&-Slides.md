@@ -8,8 +8,6 @@
 
 - [Dave's guide to Mithril.js](http://ratfactor.com/daves-guide-to-mithril-js?/shire)
 
-- [Quick start guide for any node-based SPA with Mithril](http://jonatan.nilsson.is/quick-start-guide-for-any-node-based-spa-with-mithril/)
-
 - [Mithril as a Game Engine](https://github.com/JoshGalvin/techdocs/blob/master/mithril-for-gaming.md)
 
 - [Introductory Slideshow](http://www.slideshare.net/ShoyoKyo/js-framework-mithril) - in Japanese, but Mithril code clear
