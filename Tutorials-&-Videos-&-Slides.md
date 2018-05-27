@@ -1,22 +1,22 @@
-- [Leo Horie's Blog Entries](http://lhorie.github.io/mithril-blog/) - A compendium of wisdom from a consummate professional
+- [Leo Horie's Blog Entries](http://lhorie.github.io/mithril-blog/) (2014) - A compendium of wisdom from a consummate professional
 
-- Talk at Duolingo [audio](https://drive.google.com/file/d/0B02kdGzJ7gxANVZEc0lSQUNUY1k/view?usp=sharing) / [slides](http://lhorie.github.io/mithril-presentation-duolingo/)
+- Talk at Duolingo [audio](https://drive.google.com/file/d/0B02kdGzJ7gxANVZEc0lSQUNUY1k/view?usp=sharing) / [slides](http://lhorie.github.io/mithril-presentation-duolingo/) (2015)
 
-- Mithril.js: A Tutorial Introduction
+- Mithril.js: A Tutorial Introduction (2015, Mithril 0.2)
   - [Part 1 (basics)](http://gilbert.ghost.io/mithril-js-tutorial-1/)
   - [Part 2 (nested components)](http://gilbert.ghost.io/mithril-js-tutorial-2/)
 
-- [Dave's guide to Mithril.js](http://ratfactor.com/daves-guide-to-mithril-js?/shire)
+- [Dave's guide to Mithril.js](http://ratfactor.com/daves-guide-to-mithril-js?/shire) (2015, Mithril 0.2)
 
-- [Mithril as a Game Engine](https://github.com/JoshGalvin/techdocs/blob/master/mithril-for-gaming.md)
+- [Mithril as a Game Engine](https://github.com/JoshGalvin/techdocs/blob/master/mithril-for-gaming.md) (2015, Mithril 0.2)
 
-- [Introductory Slideshow](http://www.slideshare.net/ShoyoKyo/js-framework-mithril) - in Japanese, but Mithril code clear
+- [Introductory Slideshow](http://www.slideshare.net/ShoyoKyo/js-framework-mithril) (2015) - in Japanese, but Mithril code clear
 
 - [(Youtube) Let's Code - Building a chat app](https://www.youtube.com/watch?v=8Pzqxla9u1s) - Mithril integration  in lessons 5 and 6 (backend, socket.io, ui)
 
 - [(Youtube) Mithril Intro at rvk.js meetup](https://www.youtube.com/watch?v=J-zTZtFdjFw) - includes online examples and slides
 
-- [Talk with Slides to fork](https://github.com/StephanHoyer/mithril-talk) to introduce mithril to you local meetup
+- [Talk with Slides to fork](https://github.com/StephanHoyer/mithril-talk) (2015) to introduce mithril to you local meetup
 
 - [Intro - Slides](http://slides.com/einarnordfjord/deck#/) - (@nordfjord)
 
