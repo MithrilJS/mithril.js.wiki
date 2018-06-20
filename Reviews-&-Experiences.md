@@ -12,6 +12,8 @@
 
 - [Exploring Mithril, A JavaScript Framework for Building Brilliant Applications](http://mike-ward.net/2016/08/01/exploring-mithril-a-javascript-framework-for-building-brilliant-applications/)
 
+- Interviews with developers using Mithril: [Barney Carroll](https://carlmungazi.github.io/sourcecodeadventures/posts/barney-interview), [Rasmus Porsager](https://carlmungazi.github.io/sourcecodeadventures/posts/rasmus-interview), [Pat Cavit](https://carlmungazi.github.io/sourcecodeadventures/posts/pat-interview), [Patrik Johnson](https://carlmungazi.github.io/sourcecodeadventures/posts/patrik-interview)
+
 ##Performance
 ***Take these with a grain of salt***
 
