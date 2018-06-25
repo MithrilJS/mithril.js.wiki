@@ -18,6 +18,10 @@
 
 [Nike](http://nike-inc.github.io/) - Nike uses Mithril on its github page
 
+[Brixtol Textiles](https://www.brixtoltextiles.com) – Brixtol Textiles is fashion brand from Stockholm, Sweden who uses Mithril internally within their company and has various components on their storefronts that are built with Mithril. Brixtol also uses Mithril as a slip generator at [https://slipper.brixtol.com](Slipper) and is the first merchant on the Shopify platform that uses Mithril to handle the cart logic on their various stores.
+
+[Sunday Seven Agency](https://www.sunday-seven.com) – Sunday Seven is a fashion agency from Stockholm, Sweden who manages and acts on behalf of international apparel brands like Brixtol Textiles, Havaianas, Superga (just to name a few). Sunday Seven uses Mithril as their Agency website. 
+
 [Techwalla](https://techwalla.com) - Tech reviews you can trust: Techwalla cuts through the noise with a single metascore and purchase recommendation based on reviews from around the web. The entire front end is Mithril powered and we are using mithril-node-render on the backend for server side rendering.
 
 [90min.com](http://90min.com) - "After 3 intensive months, we deployed to production today our new front-end layer which is built upon Mithril and flux. For now, we are using it only for our post pages, though we plan to use it for other pages as well. Currently we have 27M unique users a month, so it may be one of the largest sites using Mithril" - Ron Schwartz
