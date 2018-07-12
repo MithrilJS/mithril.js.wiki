@@ -2,6 +2,7 @@
 <BR>*If you are aware that a particular posting has been filled, please delete it*
 
 ***
+- [Predata](https://angel.co/predata/jobs/388906-frontend-engineer) - Frontend Engineer in NYC - Posted July 12, 2018
 - ~~[Bringhub](https://www.jsco.re/1eolb) - Fullstack Engineer~~
 - [The Muse](https://www.themuse.com/jobs/themuse/product-manager-04256c) - Product Manager
 - [Human Design](http://humandesign.agency/) - Senior Web Developer [Twitter @beinghumanis](https://twitter.com/iammattnull/status/610537914045313024)
