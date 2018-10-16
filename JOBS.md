@@ -2,6 +2,7 @@
 <BR>*If you are aware that a particular posting has been filled, please delete it*
 
 ***
+- [Frontend UI/UX Dev](https://www.joyent.com/about/careers/cloud-deployment-engineer-front-end-ui-ux) — Joyent SFO/Remote
 - [Looking for a Mithril.js dev to do quick front-end tweaks] - Simple and quick 2-3 week engagement, immediate need. Reach me on Twitter @marcosoul21
 - [Predata](https://angel.co/predata/jobs/388906-frontend-engineer) - Frontend Engineer in NYC - Posted July 12, 2018
 - ~~[Bringhub](https://www.jsco.re/1eolb) - Fullstack Engineer~~
