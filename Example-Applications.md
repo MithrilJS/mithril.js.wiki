@@ -64,3 +64,5 @@
 - [kyill-thrill](https://github.com/eiriksm/kyll-thrill) - a small single-request blog tool that uses Jekyll and Mithril
 
 - [Blog, User administration and Starter kit](https://github.com/whatifif/mongodb-express-redux-mithril-universal-start) uses MongoDB, Express, Redux, Mithril. Blog and User administration. Markdown format for Blog. Email verification. JWT authentication. Server-side rendering. See demo [https://merm.herokuapp.com/](https://merm.herokuapp.com/)
+
+- [Nile Bookstore](https://github.com/highmountaintea/nile-mithril) A full online bookstore application written in mithril. Demonstrates how to interact with server API and manage state. The application is componentized into routes and pages. See fully working demo [here](http://nile-mithril.idgen.com).
