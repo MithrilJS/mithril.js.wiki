@@ -2,7 +2,7 @@
 
 - Talk at Duolingo [audio](https://drive.google.com/file/d/0B02kdGzJ7gxANVZEc0lSQUNUY1k/view?usp=sharing) / [slides](http://lhorie.github.io/mithril-presentation-duolingo/) (2015)
 
-- Mithril.js: A Tutorial Introduction (2015, Mithril 0.2)
+- Mithril.js: A Tutorial Introduction (2019, Mithril 2.0)
   - [Part 1 (basics)](http://gilbert.ghost.io/mithril-js-tutorial-1/)
   - [Part 2 (nested components)](http://gilbert.ghost.io/mithril-js-tutorial-2/)
 
