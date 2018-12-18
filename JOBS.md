@@ -2,6 +2,7 @@
 <BR>*If you are aware that a particular posting has been filled, please delete it*
 
 ***
+- [Som Energia](https://blog.somenergia.coop/som-energia/2018/12/oferta-laboral-desarrollo-front-end/) A Catalan/Spanish energy cooperative is looking for a Front-end developer for a job involving Mithril and D3 among others.
 - [Looking for a Mithril.js dev to do quick front-end tweaks] - Simple and quick 2-3 week engagement, immediate need. Reach me on Twitter @marcosoul21
 - [Predata](https://angel.co/predata/jobs/388906-frontend-engineer) - Frontend Engineer in NYC - Posted July 12, 2018
 - ~~[Bringhub](https://www.jsco.re/1eolb) - Fullstack Engineer~~
