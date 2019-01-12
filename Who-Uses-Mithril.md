@@ -1,4 +1,4 @@
-[Tutanota](https://tutanota.com/) Tutanota is an open-source end-to-end encrypted email software and freemium hosted secure email service.
+[Tutanota](https://tutanota.com/) - Tutanota is an open-source end-to-end encrypted email software and freemium hosted secure email service.
 
 [Rollyt](https://www.rollyt.com) - Rollyt is a feature-rich web-based player for Youtube that provides an all-new experience of playing Youtube videos. Rollyt is entirely built with Mithril.
 
