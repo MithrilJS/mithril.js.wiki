@@ -114,3 +114,5 @@ Server-side framework written in Python and all the widgets are written with Mit
 [StoryHarp](https://storyharp.com/) - StoryHarp is an interactive fiction authoring environment focused on making CYOA-style experiences where you pick from a list of choices. It was originally a desktop application in Delphi but has now been converted to run in the browser using JavaScript/TypeScript, Mithril, and Tachyons. Source is available under the AGPL license at the [StoryHarp Github project](https://github.com/pdfernhout/storyharp-js).
 
 [Sawtooth supply chain](https://github.com/hyperledger/sawtooth-supply-chain) from Hyperledger. A distributed application to help trace the provenance and other contextual information of any asset. It can be used as-is or customized for different use cases. This distributed application runs on top of Hyperledger Sawtooth, an enterprise blockchain. `MithrilJs` is used in the `asset_client` folder.
+
+[Minetest mapserver](http://github.com/thomasrudin-mt/mapserver/) - Interactive and realtime mapping server for Minetest. Uses Mithril for the Dialog and Mapobject rendering.
