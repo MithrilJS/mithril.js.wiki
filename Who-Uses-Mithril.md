@@ -40,6 +40,8 @@
 
 [Fitbit](https://www.fitbit.com/goal-day) - Fitbit is using Mithril in parts of its App
 
+[LikeMyShop](https://www.likemy.shop) - LikeMyShop uses Mithril for their shop UI.
+
 [Curate Science](http://www.curatescience.org.s3-website-us-east-1.amazonaws.com/#/login)
 
 [Fusion TV](http://fusion.net/show/the-chris-gethard-show/) - The Chris Gethard Show website is a Mithril web app embedded into a Wordpress site
