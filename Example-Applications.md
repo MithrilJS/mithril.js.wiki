@@ -69,4 +69,4 @@
 
 - [.Net Core RESTful Api + MithrilJS front-end](https://github.com/hfz-r/EdmsMockApi) - Another example of using Restful API with Mithril
 
--[Mithril as game engine - experiment](https://github.com/kiki727/geMithril/blob/master/README.md) - another way to use Mithril.
+- [Mithril as game engine - experiment](https://github.com/kiki727/geMithril/blob/master/README.md) - another way to use Mithril.
