@@ -4,8 +4,6 @@
 
 [Evident ID](https://www.evidentid.com) - InfoSec personal data verification platform serving sharing economy companies like AirBnB, TaskRabbit, UrbanSitter and Handy, among others. 
 
-[MLB.com](http://m.mlb.com/draft/tracker/) - MLB Advanced Media used Mithril for its Draft Tracker page.
-
 [VHX](https://www.vhx.tv) - We help content creators launch their own streaming video service. We've been rebuilding our admin dashboard to use Mithril, and will eventually build a lot of our consumer facing pages with Mithril. Now a [Vimeo](https://www.vimeo.com) company.
 
 [Abot](https://www.itsabot.org) - Abot is a bot development framework that makes it easy and fun to build your own digital assistant like Siri, Cortana, or Alexa. The entire admin dashboard is built on Mithril, including analytics and a training interface.
@@ -19,8 +17,6 @@
 [Lichess.org](http://Lichess.org) - The second largest chess website in the world (and mobile app) with over 1.4 million page views a day. There's open source code available in its [main site repo](https://github.com/ornicar/lila), its [board engine repo](https://github.com/ornicar/chessground) (Chessground), and [mobile app repo](https://github.com/veloce/lichobile) (Lichobile).
 
 [Bioinformatics Toolkit](https://toolkit.tuebingen.mpg.de) - The MPI Bioinformatics Toolkit is an open, interactive web service for comprehensive and collaborative protein bioinformatic analysis. It offers a wide array of interconnected, state-of-the-art bioinformatics tools to experts and non-experts alike.
-
-[Nike](http://nike-inc.github.io/) - Nike uses Mithril on its github page
 
 [Brixtol Textiles](https://www.brixtoltextiles.com) – Brixtol Textiles is fashion brand from Stockholm, Sweden who uses Mithril internally within their company and has various components on their storefronts that are built with Mithril. Brixtol also uses Mithril as a slip generator at [https://slipper.brixtol.com](Slipper) and is the first merchant on the Shopify platform that uses Mithril to handle the cart logic on their various stores.
 
@@ -42,12 +38,6 @@
 
 [LikeMyShop](https://www.likemy.shop) - LikeMyShop uses Mithril for their shop UI.
 
-[Curate Science](http://www.curatescience.org.s3-website-us-east-1.amazonaws.com/#/login)
-
-[Fusion TV](http://fusion.net/show/the-chris-gethard-show/) - The Chris Gethard Show website is a Mithril web app embedded into a Wordpress site
-
-[Apcera](http://www.apcera.com) - Apcera uses Mithril to power the web-based UI for their Hybrid Cloud OS.
-
 [RacingExtinction.com](http://RacingExtinction.com) - Racing Extinction is a documentary about the extinction of species by Oscar-winning director Louie Psihoyos, who directed the documentary The Cove. Racing Extinction premiered at the 2015 Sundance Film Festival and was picked up by Discovery Channel shortly after.
 
 [Melpa.org](http://melpa.org/#/) - Milkypostman's Emacs Lisp Package Archive is an early adopter that ported its codebase from Angular to Mithril
@@ -63,23 +53,13 @@
 [Jarvis v2](https://github.com/martinp/jarvis2) - A dashboard framework designed to run on the Raspberry Pi. Featuring live-updating widgets using server-sent events. Can be easily extended to fit one's specific needs.
 Server-side framework written in Python and all the widgets are written with Mithril.
 
-[ListKit](http://listkit.co/) - Public list share - [Github](https://github.com/ninive/listkit)
-
-[EquityEats](https://www.equityeats.com) - equity crowdfunding platform for restaurants and bars.
-
 [ArenaNet](https://register.arena.net/) - online registration (buried in scripts.e9b4ae10.js)
-
-[DSTLLRY&Co.](http://www.dstllry.co/) - Blog from Matt Keas, (using older Mithril v0.1.30) integrating pace.js(progress bar), showdown.js (for markdown) and Disqus (for blog comments) - [github repository](https://github.com/matthiasak/dstllry.co)
 
 [Geut Studio](http://geutstudio.com) - Each layer of the logo is created with Mithril Components and animated with VelocityJS.
 
 [Spanish Level Test for Android](https://play.google.com/store/apps/details?id=com.listenandlearn.spanishleveltest) - An educational spanish level test created with Mithril v2.1(next)
 
 [MailDeveloper](https://maildeveloper.com/demo) - HTML email editor.
-
-[Abyss](https://abyss.online) - EPHEMERAL GROUP MESSAGING AND FILE SHARING
-
-[Skunktime](http://skunktime.com/) - App to find what's open late at night in Thunder bay, Ontario
 
 [NarraFirma](https://narrafirma.com/) - FOSS multi-user webapp by Paul Fernhout and Cynthia Kurtz with about forty virtual pages in a single page web application which leads people step-by-step through a complex process called "Participatory Narrative Inquiry" used for sensemaking, market research, and community development. The app can be hosted either as a WordPress plugin or as a Node.js app. Both backends support a multi-user messaging architecture involving triplestores where new messages to a store can lead to Mithril UI updates in any client polling the store. The WordPress admin GUI also uses Mithril. Several pages of the application display interactive statistical graphs and interactive clustering diagrams using D3 code which is wrapped in Mithril. The application has a general purpose "grid with item panel" in Mithril as well as several other custom widgets. These Mithril widgets are composed into virtual pages defined by specification files using a panel builder approach. Source code is available under the GPLv2 or later [on GitHub](https://github.com/pdfernhout/narrafirma). The main site also hosts an example project to play with.
 
