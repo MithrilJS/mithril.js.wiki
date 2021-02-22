@@ -2,6 +2,7 @@
 <BR>*If you are aware that a particular posting has been filled, please delete it*
 
 ***
+- Looking for subcontractors with Mithril experience to work on several of my client's projects. Projects tend to be part to full time, multi-month engagements. Emphasis on craftsmanship and quality of work. Drop me an email at contact @ jordanschatz.com (Posted Feb 22, 2021)
 - ~~[Visdom Technologies](https://govisdom.com) Financial planning tool, looking for software developers. (Posted October 2020)~~
 - [Tutanota](https://tutanota.com/jobs), privacy focused email and calendar service, looking for software developers joining agile team
 - ~~[Retroshare Web Interface] - Retroshare (https://retroshare.cc) is a friend-to-friend 100% decentralized plateform to securely share data, forums, chat, etc. It offers an auto-generated JSON api (based on Doxygen), that will be used to create a web interface using Mithril. This is to be a Google Summer of Code 2019 project as well. See https://github.com/csoler/RSNewWebUI/blob/master/GSoC_2019.txt.~~
