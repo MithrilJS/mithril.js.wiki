@@ -3,7 +3,7 @@
 
 ***
 - [Visdom Technologies](https://www.govisdom.com/careers.html) Financial planning tool, looking for software developers. (Posted March 2021)
-- Looking for subcontractors with Mithril experience to work on several of my client's projects. Projects tend to be part to full time, multi-month engagements. Emphasis on craftsmanship and quality of work. Drop me an email at contact @ jordanschatz.com (Posted Feb 22, 2021)
+- Looking for subcontractors with Mithril experience to work on several of my client's projects. Projects tend to be part to full time, multi-month engagements. Emphasis on craftsmanship and quality of work. Drop me an email at contact @ jordanschatz.com (Posted Feb 22, 2021, updated positions still open on April 16th, 2021)
 - [Tutanota](https://tutanota.com/jobs), privacy focused email and calendar service, looking for software developers joining agile team
 - ~~[Retroshare Web Interface] - Retroshare (https://retroshare.cc) is a friend-to-friend 100% decentralized plateform to securely share data, forums, chat, etc. It offers an auto-generated JSON api (based on Doxygen), that will be used to create a web interface using Mithril. This is to be a Google Summer of Code 2019 project as well. See https://github.com/csoler/RSNewWebUI/blob/master/GSoC_2019.txt.~~
 - [Som Energia](https://somenergia.coop), a Catalan/Spanish green energy cooperative is looking for a Front-end developer for a [job involving Mithril and D3](https://blog.somenergia.coop/som-energia/2018/12/oferta-laboral-desarrollo-front-end/) among others. Even if we cover this particular offer, apply if you are interested, we have [a permanent call for arms](https://blog.somenergia.coop/som-energia/2018/02/eres-informaticoa-quieres-trabajar-en-som-energia/).
