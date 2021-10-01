@@ -10,11 +10,12 @@
 
 - [Mithril vs. Angular and React](https://medium.com/@l1ambda/mithril-vs-angular-vs-react-d0d659c24bae) - A user experience
 
-- [Exploring Mithril, A JavaScript Framework for Building Brilliant Applications](http://mike-ward.net/2016/08/01/exploring-mithril-a-javascript-framework-for-building-brilliant-applications/)
+- [Mithril Rising](https://mike-ward.net/2018/05/09/mithril-rising/)
 
 - Interviews with developers using Mithril: [Barney Carroll](https://carlmungazi.github.io/sourcecodeadventures/posts/barney-interview), [Rasmus Porsager](https://carlmungazi.github.io/sourcecodeadventures/posts/rasmus-interview), [Pat Cavit](https://carlmungazi.github.io/sourcecodeadventures/posts/pat-interview), [Patrik Johnson](https://carlmungazi.github.io/sourcecodeadventures/posts/patrik-interview)
 
 ##Performance
+
 ***Take these with a grain of salt***
 
 - [Large Dataset](https://insin.github.io/ui-lib-samples/large-datasets/) - Mithril vs Angular vs React vs Riot
