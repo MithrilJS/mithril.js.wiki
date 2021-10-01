@@ -4,7 +4,7 @@
 
 *Did you build something with Mithril? Share it here!*
 
-**[Main Site](http://mithril.js.org) | [Getting Started](https://mithril.js.org/#getting-started) | [API](https://mithril.js.org/api.html) | [Mithril Blog](http://lhorie.github.io/mithril-blog) | [Community](http://lhorie.github.io/mithril/community.html)**
+**[Main Site](http://mithril.js.org) | [Getting Started](https://mithril.js.org/#getting-started) | [API](https://mithril.js.org/api.html) | [Mithril Blog](http://lhorie.github.io/mithril-blog)**
 
 ### Community
 
