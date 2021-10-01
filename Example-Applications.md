@@ -6,15 +6,15 @@
 ***
 
 - [Mithril TodoMVC Example](https://github.com/jpmonette/todomvc-mithril) - An implementation of TodoMVC in Mithril
-- [TodoMVC.com](https://github.com/tastejs/todomvc/tree/gh-pages/examples/mithril) - Not always up-to-date with the current version of Mithril, but worth a look.
+- [Mithril TodoMVC Example](https://github.com/tastejs/todomvc/tree/gh-pages/examples/mithril) - Not always up-to-date with the current version of Mithril, but worth a look.
 - [TodoMVC using Mithril + Livescript](https://github.com/farzher/mithril-livescript-todomvc) - Possibly the smallest todomvc implementation
-- [todoMVC by nordfjord](https://github.com/nordfjord/mithrilexamples/tree/master/todomvc)
+- [TodoMVC by nordfjord](https://github.com/nordfjord/mithrilexamples/tree/master/todomvc)
 - [ThreadItJS](http://mithril.threaditjs.com/) - TodoMVC spin-off that implements a Reddit/HN clone. Features AJAX, parameterized routes and recursive views in a <200 LOC app
 - [Bullet Hell](https://github.com/bad-software/bullet-hell) - A simple arcade shoot 'em up with Newtonian physics and an interesting mechanic. Makes use of the [Matter.js](http://brm.io/matter-js/) physics library.
 - [Infinite Scroll](https://github.com/ArthurClemens/mithril-infinite) - By ArthurClemens
-- [Slider](https://github.com/ArthurClemens/mithril-slider) - By ArthurClemens
+- [Content Slider](https://github.com/ArthurClemens/mithril-slider) - By ArthurClemens
 - [Page Slider](https://github.com/ArthurClemens/mithril-page-slider) - By ArthurClemens
-- [chessground](https://github.com/ornicar/chessground) - A featureful, multipurpose chess board UI with mobile support. To be used standalone, or as a Mithril component.
+- [Chessground](https://github.com/ornicar/chessground) - A featureful, multipurpose chess board UI with mobile support. To be used standalone, or as a Mithril component.
 - [lichess.org](https://github.com/ornicar/lila/tree/master/ui) - The second most popular chess server. Uses 7 distinct mithril projects to handle playing, puzzles, analysis, tournaments, and more.
 - [Myth player](https://github.com/altunyurt/myth-player) - A simple html5 video player
 - [Node-Mithril-Chat](https://github.com/Bondifrench/Node-Mithril-Chat) - A sample chat app using NodeJS ExpressJS Socket.io and Mithril (Bondifrench)
@@ -35,7 +35,7 @@
 - [Mithril version of React-employee-directory](https://github.com/Bondifrench/mithril-employee-directory) - Sample Mobile Application with Mithril and Cordova
 - [mithril-trader](https://github.com/Bondifrench/mithril-trader) - Real Time Trader Desktop with Mithril, Node.js and Socket.io
 - [kyill-thrill](https://github.com/eiriksm/kyll-thrill) - A small single-request blog tool that uses Jekyll and Mithril
-- [Blog, User administration and Starter kit](https://github.com/whatifif/mongodb-express-redux-mithril-universal-start) - Uses MongoDB, Express, Redux, Mithril. Blog and User administration. Markdown format for Blog. Email verification. JWT authentication. Server-side rendering. See demo [https://merm.herokuapp.com/](https://merm.herokuapp.com/)
+- [Blog, User administration and Starter kit](https://github.com/whatifif/mongodb-express-redux-mithril-universal-start) - Uses MongoDB, Express, Redux, Mithril. Blog and User administration. Markdown format for Blog. Email verification. JWT authentication. Server-side rendering.
 - [Nile Bookstore](https://github.com/highmountaintea/nile-mithril) - A full online bookstore application written in mithril. Demonstrates how to interact with server API and manage state. The application is componentized into routes and pages. See fully working demo [here](http://nile-mithril.idgen.com).
 - [.Net Core RESTful Api + MithrilJS front-end](https://github.com/hfz-r/EdmsMockApi) - Another example of using Restful API with Mithril
 - [Mithril as game engine - experiment](https://github.com/kiki727/geMithril) - Another way to use Mithril.
