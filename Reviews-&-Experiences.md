@@ -10,7 +10,7 @@
 
 - [Mithril vs. Angular and React](https://medium.com/@l1ambda/mithril-vs-angular-vs-react-d0d659c24bae) - A user experience
 
-- [Mithril Rising](https://mike-ward.net/2018/05/09/mithril-rising/)
+- [Mithril Rising](https://mike-ward.net/2018/05/09/mithril-rising/) - By Mike Ward
 
 - Interviews with developers using Mithril: [Barney Carroll](https://carlmungazi.github.io/sourcecodeadventures/posts/barney-interview), [Rasmus Porsager](https://carlmungazi.github.io/sourcecodeadventures/posts/rasmus-interview), [Pat Cavit](https://carlmungazi.github.io/sourcecodeadventures/posts/pat-interview), [Patrik Johnson](https://carlmungazi.github.io/sourcecodeadventures/posts/patrik-interview)
 
