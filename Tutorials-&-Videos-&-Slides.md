@@ -6,7 +6,9 @@
   - [Part 1 (basics)](http://gilbert.ghost.io/mithril-js-tutorial-1/)
   - [Part 2 (nested components)](http://gilbert.ghost.io/mithril-js-tutorial-2/)
 
-- [Dave's guide to Mithril.js](http://ratfactor.com/daves-guide-to-mithril-js?/shire) (2015, Mithril 0.2)
+- Dave's Guide to Mithril.js
+  - [Part 1 (A tutorial from the Mines of Moria)](http://ratfactor.com/daves-guide-to-mithril-js?/shire) (2015, Mithril 0.2)
+  - [Part 2 (How I use Mithril)](https://ratfactor.com/mithril1?/shire) (2017, Mithril 1.0)
 
 - [Mithril as a Game Engine](https://github.com/JoshGalvin/techdocs/blob/master/mithril-for-gaming.md) (2015, Mithril 0.2)
 
