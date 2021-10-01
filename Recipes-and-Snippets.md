@@ -11,7 +11,7 @@ Then come back here if you're still stuck.
 
 ## Table of Contents
 
-- [Popular posts](#popular-posts) from [Leo's blog](http://lhorie.github.io/mithril-blog/)
+- [Popular posts](#popular-posts-from-leos-blog) from [Leo's blog](http://lhorie.github.io/mithril-blog/)
 - [Community Contributions](#community-contributions)
   - [Authentication](#authentication)
   - [Infinite Scroll](./Components#infinite-scroll)
