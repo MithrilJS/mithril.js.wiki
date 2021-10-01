@@ -24,7 +24,7 @@
 
 - [Flux for Mithril](https://gist.github.com/MattMcFarland/25fb4f0241530d2f421a) - mini-howto guide
 
-- [Slides](http://slides.com/bondifrench/mithril-js) from my presentation at [@campjs](http://campjs.com/)
+- [Slides](http://slides.com/bondifrench/mithril-js) - Bondi French's presentation at [@campjs](http://campjs.com/)
 
 - [Example with Slides](https://github.com/StephanHoyer/mithril-talk) - Stephan Hoyer's talk at various german JS usergroups
 
