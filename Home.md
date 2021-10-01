@@ -34,8 +34,8 @@
 - Check out the [FAQ](./FAQ).
 - Browse the [Recipes and Snippets](./Recipes-and-Snippets).
 - Search Google: e.g. [`dependency injection site:lhorie.github.io OR site:mithril.js.org`](https://www.google.com/search?q=dependency+injection+site:lhorie.github.io+OR+site:mithril.js.org).
-- Search [Stack Overflow](http://stackoverflow.com/search?tab=relevance&q=mithril%20%5bmithril.js%5d%20or%20%5bjavascript%5d)
-- Search the [GitHub Issues](https://github.com/MithrilJS/mithril.js/search?q=dependency+injection&type=Issues)
+- Search [Stack Overflow](http://stackoverflow.com/search?tab=relevance&q=mithril%20%5bmithril.js%5d%20or%20%5bjavascript%5d).
+- Search the [GitHub Issues](https://github.com/MithrilJS/mithril.js/search?q=dependency+injection&type=Issues).
 - Search on [Search & Recent Changes Topics](./@SEARCH-&-RECENT-CHANGES).
 - Ask in [Google Groups](https://groups.google.com/g/mithriljs).
 - Ask in [Gitter](https://gitter.im/mithriljs/mithril.js).
