@@ -7,7 +7,7 @@
 
 - [Mithril TodoMVC Example](https://github.com/jpmonette/todomvc-mithril) - An implementation of TodoMVC in Mithril
 - [TodoMVC.com](https://github.com/tastejs/todomvc/tree/gh-pages/examples/mithril) - Not always up-to-date with the current version of Mithril, but worth a look.
-- [todoMVC in livescript](https://github.com/farzher/mithril-livescript-todomvc) - Possibly the smallest todomvc implementation
+- [TodoMVC using Mithril + Livescript](https://github.com/farzher/mithril-livescript-todomvc) - Possibly the smallest todomvc implementation
 - [todoMVC by nordfjord](https://github.com/nordfjord/mithrilexamples/tree/master/todomvc)
 - [ThreadItJS](http://mithril.threaditjs.com/) - TodoMVC spin-off that implements a Reddit/HN clone. Features AJAX, parameterized routes and recursive views in a <200 LOC app
 - [Bullet Hell](https://github.com/bad-software/bullet-hell) - A simple arcade shoot 'em up with Newtonian physics and an interesting mechanic. Makes use of the [Matter.js](http://brm.io/matter-js/) physics library.
