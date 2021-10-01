@@ -28,4 +28,4 @@
 
 - [Mithril - The Best Little Framework You've Never Heard Of](https://www.youtube.com/watch?v=tNMiCr39Fx0) - Screen-recorded slides with examples from a meetup talk
 
-- [Mithril 1.0 examples](https://mithril-examples.firebaseapp.com) - A collection of components and mini applications built with the mithril 1.0 rewrite
+- [Mithril.js examples](https://mithril-examples.firebaseapp.com) - An unofficial guide and collection of examples using Mithril version 2.0 and above.
