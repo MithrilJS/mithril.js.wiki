@@ -8,7 +8,7 @@
 
 - [Interview about using Mithril.js](https://medium.com/@bjmfactory/mithril-js-interview-with-gilbert-425f4a28c415) - A long-time web developer describes how Mithril fits into his seven year history of front end JavaScript.
 
-- [Mithril vs. Angular and React](https://medium.com/@l1ambda/mithril-vs-angular-vs-react-d0d659c24bae) - A user experience
+- [Forget React or Vue… how about Mithril?](https://medium.com/@steven_atkinson/forget-react-or-vue-how-about-mithril-d5d1c44d77ac) - Or how I found another Javascript framework
 
 - [Mithril Rising](https://mike-ward.net/2018/05/09/mithril-rising/) - By Mike Ward
 
