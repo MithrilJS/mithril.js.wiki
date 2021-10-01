@@ -17,11 +17,12 @@ Then come back here if you're still stuck.
   - [Infinite Scroll](./Components#infinite-scroll)
   - [Drag-and-Drop](#drag-and-drop)
   - [Routing](#routing)
-  - [Loading indicators](#loading-indicators)
+  - [Loading Indicators](#loading-indicators)
   - [Animation](#animation) - also see [Animation](./Community-Projects#animation) section of Community Projects
   - [Mashups](#mashups) - Mithril integration with other technologies
-  - [Misc](#miscellaneous)
-
+  - [Miscellaneous](#miscellaneous)
+  - [Model Patterns](#model-patterns)
+  - [SVG Charts and Mithril](#svg-charts-and-mithril)
 
 ## Popular posts from [Leo's blog](http://lhorie.github.io/mithril-blog/)
 
