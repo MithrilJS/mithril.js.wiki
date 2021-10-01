@@ -26,7 +26,7 @@
 
 - [Slides](http://slides.com/bondifrench/mithril-js) from my presentation at [@campjs](http://campjs.com/)
 
-- [Example with Slides](https://github.com/StephanHoyer/mithril-talk) I held at various german js usergroups
+- [Example with Slides](https://github.com/StephanHoyer/mithril-talk) - Stephan Hoyer's talk at various german JS usergroups
 
 - [Mithril - The Best Little Framework You've Never Heard Of](https://www.youtube.com/watch?v=tNMiCr39Fx0) - Screen-recorded slides with examples from a meetup talk
 
