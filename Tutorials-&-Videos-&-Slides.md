@@ -18,8 +18,6 @@
 
 - [(Youtube) Mithril Intro at rvk.js meetup](https://www.youtube.com/watch?v=J-zTZtFdjFw) - includes online examples and slides
 
-- [Talk with Slides to fork](https://github.com/StephanHoyer/mithril-talk) (2015) to introduce mithril to you local meetup
-
 - [Intro - Slides](http://slides.com/einarnordfjord/deck#/) - (@nordfjord)
 
 - [Flux for Mithril](https://gist.github.com/MattMcFarland/25fb4f0241530d2f421a) - mini-howto guide
