@@ -2,7 +2,7 @@
 
 ***
 
-- [Using RxJS with Mithril - Eric Ponto](http://www.ericponto.com/blog/2015/05/31/rxjs-and-mithril/)
+- [Using RxJS with Mithril](http://www.ericponto.com/blog/2015/05/31/rxjs-and-mithril/) - Eric Ponto
 
 - [Flarum front end](http://tobyzerner.com/mithril.html) - Switch from Ember to Mithril - "Mithril is a breath of fresh air"
 
