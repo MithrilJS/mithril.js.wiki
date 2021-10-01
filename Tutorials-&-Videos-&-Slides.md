@@ -3,12 +3,12 @@
 - Talk at Duolingo [audio](https://drive.google.com/file/d/0B02kdGzJ7gxANVZEc0lSQUNUY1k/view?usp=sharing) / [slides](http://lhorie.github.io/mithril-presentation-duolingo/) (2015)
 
 - Mithril.js: A Tutorial Introduction (2019, Mithril 2.0)
-  - [Part 1 (basics)](http://gilbert.ghost.io/mithril-js-tutorial-1/)
-  - [Part 2 (nested components)](http://gilbert.ghost.io/mithril-js-tutorial-2/)
+  - [Part 1: Basics](http://gilbert.ghost.io/mithril-js-tutorial-1/)
+  - [Part 2: Nested Components](http://gilbert.ghost.io/mithril-js-tutorial-2/)
 
 - Dave's Guide to Mithril.js
-  - [Part 1 (A tutorial from the Mines of Moria)](http://ratfactor.com/daves-guide-to-mithril-js?/shire) (2015, Mithril 0.2)
-  - [Part 2 (How I use Mithril)](http://ratfactor.com/mithril2) (2017, Mithril 1.0)
+  - [Part 1: A tutorial from the Mines of Moria](http://ratfactor.com/daves-guide-to-mithril-js?/shire) (2015, Mithril 0.2)
+  - [Part 2: How I use Mithril](http://ratfactor.com/mithril2) (2017, Mithril 1.0)
 
 - [Mithril as a Game Engine](https://github.com/JoshGalvin/techdocs/blob/master/mithril-for-gaming.md) (2015, Mithril 0.2)
 
