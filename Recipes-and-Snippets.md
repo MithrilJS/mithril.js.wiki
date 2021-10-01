@@ -1,7 +1,7 @@
 **Have a problem?**
 
 - Check out the [FAQ](./FAQ).
-- Check out the [Getting Started](http://mithril.js.org/getting-started.html) page.
+- Check out the [Getting Started](https://mithril.js.org/#getting-started) page.
 - Check the pertinent section of [the API](http://mithril.js.org/mithril.html).
 - Check out [Leo's excellent blog posts on Mithril](http://lhorie.github.io/mithril-blog).
 
