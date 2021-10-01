@@ -18,7 +18,7 @@ Then come back here if you're still stuck.
   - [Drag-and-Drop](#drag-and-drop)
   - [Routing](#routing)
   - [Loading Indicators](#loading-indicators)
-  - [Animation](#animation) - also see [Animation](./Community-Projects#animation) section of Community Projects
+  - [Animation](#animation)
   - [Mashups](#mashups) - Mithril integration with other technologies
   - [Miscellaneous](#miscellaneous)
   - [Model Patterns](#model-patterns)
