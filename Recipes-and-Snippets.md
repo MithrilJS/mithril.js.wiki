@@ -2,7 +2,7 @@
 
 - Check out the [FAQ](./FAQ).
 - Check out the [Getting Started](https://mithril.js.org/#getting-started) page.
-- Check the pertinent section of [the API](http://mithril.js.org/mithril.html).
+- Check the pertinent section of [the API](https://mithril.js.org/api.html).
 - Check out [Leo's excellent blog posts on Mithril](http://lhorie.github.io/mithril-blog).
 
 Then come back here if you're still stuck.
