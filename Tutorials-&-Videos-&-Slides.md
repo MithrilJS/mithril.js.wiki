@@ -14,9 +14,9 @@
 
 - [Introductory Slideshow](http://www.slideshare.net/ShoyoKyo/js-framework-mithril) (2015) - In Japanese, but Mithril code clear
 
-- [(Youtube) Let's Code - Building a chat app](https://www.youtube.com/watch?v=8Pzqxla9u1s) - Mithril integration  in lessons 5 and 6 (backend, socket.io, ui)
+- [Let's Code - Building a chat app (Youtube)](https://www.youtube.com/watch?v=8Pzqxla9u1s) - Mithril integration  in lessons 5 and 6 (backend, socket.io, ui)
 
-- [(Youtube) Mithril Intro at rvk.js meetup](https://www.youtube.com/watch?v=J-zTZtFdjFw) - Includes online examples and slides
+- [Mithril Intro at rvk.js meetup (Youtube)](https://www.youtube.com/watch?v=J-zTZtFdjFw) - Includes online examples and slides
 
 - [Intro - Slides](http://slides.com/einarnordfjord/deck#/) - (@nordfjord)
 
