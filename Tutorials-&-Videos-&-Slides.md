@@ -8,7 +8,7 @@
 
 - Dave's Guide to Mithril.js
   - [Part 1 (A tutorial from the Mines of Moria)](http://ratfactor.com/daves-guide-to-mithril-js?/shire) (2015, Mithril 0.2)
-  - [Part 2 (How I use Mithril)](https://ratfactor.com/mithril1?/shire) (2017, Mithril 1.0)
+  - [Part 2 (How I use Mithril)](http://ratfactor.com/mithril2) (2017, Mithril 1.0)
 
 - [Mithril as a Game Engine](https://github.com/JoshGalvin/techdocs/blob/master/mithril-for-gaming.md) (2015, Mithril 0.2)
 
