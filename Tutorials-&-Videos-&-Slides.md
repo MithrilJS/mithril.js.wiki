@@ -12,15 +12,15 @@
 
 - [Mithril as a Game Engine](https://github.com/JoshGalvin/techdocs/blob/master/mithril-for-gaming.md) (2015, Mithril 0.2)
 
-- [Introductory Slideshow](http://www.slideshare.net/ShoyoKyo/js-framework-mithril) (2015) - in Japanese, but Mithril code clear
+- [Introductory Slideshow](http://www.slideshare.net/ShoyoKyo/js-framework-mithril) (2015) - In Japanese, but Mithril code clear
 
 - [(Youtube) Let's Code - Building a chat app](https://www.youtube.com/watch?v=8Pzqxla9u1s) - Mithril integration  in lessons 5 and 6 (backend, socket.io, ui)
 
-- [(Youtube) Mithril Intro at rvk.js meetup](https://www.youtube.com/watch?v=J-zTZtFdjFw) - includes online examples and slides
+- [(Youtube) Mithril Intro at rvk.js meetup](https://www.youtube.com/watch?v=J-zTZtFdjFw) - Includes online examples and slides
 
 - [Intro - Slides](http://slides.com/einarnordfjord/deck#/) - (@nordfjord)
 
-- [Flux for Mithril](https://gist.github.com/MattMcFarland/25fb4f0241530d2f421a) - mini-howto guide
+- [Flux for Mithril](https://gist.github.com/MattMcFarland/25fb4f0241530d2f421a) - A mini how-to guide
 
 - [Slides](http://slides.com/bondifrench/mithril-js) - Bondi French's presentation at [@campjs](http://campjs.com/)
 
