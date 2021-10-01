@@ -1,4 +1,4 @@
-**Common questions found on [Gitter](https://gitter.im/mithriljs/mithril.js), [Google Groups](https://groups.google.com/forum/#!forum/mithriljs), and [Stack Exchange](http://stackoverflow.com/search?tab=newest&q=mithril)**<br>
+**Common questions found on [Gitter](https://gitter.im/mithriljs/mithril.js), [Google Groups](https://groups.google.com/g/mithriljs), and [Stack Exchange](http://stackoverflow.com/search?tab=newest&q=mithril)**<br>
 *Contributors: Please link to gists, JSFiddles, etc. instead of providing longer code examples.*
 
 ***
