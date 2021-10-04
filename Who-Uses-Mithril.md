@@ -76,8 +76,6 @@ Server-side framework written in Python and all the widgets are written with Mit
 
 [My Surrey Portal (beta)](https://my.surrey.ca) - All of City of Surrey online services from one place. The MySurrey Portal works on your desktop, tablet or phone to allow you to quickly, conveniently and securely access popular Surrey online services.  Pay a parking ticket (https://my.surrey.ca/parking-ticket), Request building records (https://my.surrey.ca/building-records-search), or Submit your construction site's Fire Safety Plan for review (https://my.surrey.ca/fire-safety-plan), with many more to be added in the future.
 
-[code121 (beta)](https://code121.io) - code121 is the marketplace that instantly pairs coders with programming experts to receive specialized, one-to-one help.
-
 [Frontend Masters](https://frontendmasters.com) - A blog post from July 2016 mentioned that they built the frontend of their new video player using Mithril.
 
 [Calligraphr](https://www.calligraphr.com) - A webapp to convert your handwriting or calligraphy into a vector font.
