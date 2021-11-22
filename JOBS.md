@@ -2,6 +2,7 @@
 <BR>*If you are aware that a particular posting has been filled, please delete it*
 
 ***
+- [Prasora] Looking to develop some components in mithril on freelance basis
 - [Visdom Technologies](https://www.govisdom.com/careers.html) Financial planning tool, looking for software developers. (Posted March 2021)
 - [Tutanota](https://tutanota.com/jobs), privacy focused email and calendar service, looking for software developers joining agile team
 - ~~[Retroshare Web Interface] - Retroshare (https://retroshare.cc) is a friend-to-friend 100% decentralized plateform to securely share data, forums, chat, etc. It offers an auto-generated JSON api (based on Doxygen), that will be used to create a web interface using Mithril. This is to be a Google Summer of Code 2019 project as well. See https://github.com/csoler/RSNewWebUI/blob/master/GSoC_2019.txt.~~
