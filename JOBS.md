@@ -2,8 +2,8 @@
 <BR>*If you are aware that a particular posting has been filled, please delete it*
 
 ***
+- [Doublefin](https://www.doublefin.com/company/careers) streamlined budget and headcount management, looking for remote, full-time software engineers to continue to build the next generation budget and headcount management tool in Mithril  (Posted Dec 2021)
 - [Prasora](https://github.com/shekharsom) Looking to develop some components in mithril on freelance basis
-- [Visdom Technologies](https://www.govisdom.com/careers.html) Financial planning tool, looking for software developers. (Posted March 2021)
 - [Tutanota](https://tutanota.com/jobs), privacy focused email and calendar service, looking for software developers joining agile team
 - ~~[Retroshare Web Interface] - Retroshare (https://retroshare.cc) is a friend-to-friend 100% decentralized plateform to securely share data, forums, chat, etc. It offers an auto-generated JSON api (based on Doxygen), that will be used to create a web interface using Mithril. This is to be a Google Summer of Code 2019 project as well. See https://github.com/csoler/RSNewWebUI/blob/master/GSoC_2019.txt.~~
 - [Som Energia](https://somenergia.coop), a Catalan/Spanish green energy cooperative is looking for a Front-end developer for a [job involving Mithril and D3](https://blog.somenergia.coop/som-energia/2018/12/oferta-laboral-desarrollo-front-end/) among others. Even if we cover this particular offer, apply if you are interested, we have [a permanent call for arms](https://blog.somenergia.coop/som-energia/2018/02/eres-informaticoa-quieres-trabajar-en-som-energia/).
