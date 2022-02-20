@@ -94,6 +94,7 @@ Then come back here if you're still stuck.
 
 ### Miscellaneous
 
+- [Mithril.js by Examples](https://mithril-by-examples.js.org/) - The missing addition to Mithril.js website with many up-to-date code examples that are often searched for and just work
 - [Minimal inline MYSIWYG editor](http://codepen.io/henn1nk/pen/GpgZxK)
 - [Angular-like data filtering on user input](http://jsfiddle.net/mindeavor/rpxwedje/)
 - [Single component redraw](https://github.com/lhorie/mithril.js/pull/743)
