@@ -21,8 +21,6 @@
 - [Recipes and Snippets](./Recipes-and-Snippets)
 - [Example Applications](./Example-Applications)
 - [FAQ](./FAQ)
-- [Online Courses](https://skillcombo.com/topic/javascript/)
-
 
 ### Tools
 
