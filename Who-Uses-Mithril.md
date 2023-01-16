@@ -1,4 +1,4 @@
-[Perfetto](https://github.com/google/perfetto) Performance instrumentation and tracing for Android, Linux and Chrome, UI built with Mithril.
+[Perfetto](https://github.com/google/perfetto) Performance instrumentation and tracing for Android, Linux and Chrome, UI is built with Mithril.
 
 [Visdom Technologies](https://govisdom.com) - A financial planning tool that helps business and finance team work better together. 
 
