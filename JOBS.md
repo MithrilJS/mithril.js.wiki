@@ -2,7 +2,6 @@
 <BR>*If you are aware that a particular posting has been filled, please delete it*
 
 ***
-- [fairsplit.com](https://www.fairsplit.com/) is looking for a freelance Mithril developer (remote). [More information](https://esperanto.masto.host/@nando/112371809445230276)
 - [Yarn.social](https://yarn.social) -- Looking to hire a Mithril JS dev with good UX experience to help us build a new PWA/SPA for the decentralised social media platform Yarn.social Budget is $100-150 USD/week (weekends preferable) for 5-6hrs/week. Please contact [James Mills](https://prologic.shortcircuit.net.au) / [@prologic](https://github.com/prologic)
 - [Doublefin](https://www.doublefin.com/company/careers) streamlined budget and headcount management, looking for remote, full-time software engineers to continue to build the next generation budget and headcount management tool in Mithril  (Posted Dec 2021)
 - [Prasora](https://github.com/shekharsom) Looking to develop some components in mithril on freelance basis
