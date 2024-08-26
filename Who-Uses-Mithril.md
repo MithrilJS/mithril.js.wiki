@@ -71,6 +71,8 @@ Server-side framework written in Python and all the widgets are written with Mit
 
 [Perfetto](https://github.com/google/perfetto) Performance instrumentation and tracing for Android, Linux and Chrome, UI is built with Mithril.
 
+[Pyramid](http://pyramid.com/) offers a captivating digital version of Pyramid Solitaire, featuring daily challenges, personalized statistics, and global leaderboards, providing players with an engaging blend of strategy and luck in a sleek, user-friendly interface. UI is built with Mithril.
+
 [RacingExtinction.com](http://RacingExtinction.com) - Racing Extinction is a documentary about the extinction of species by Oscar-winning director Louie Psihoyos, who directed the documentary The Cove. Racing Extinction premiered at the 2015 Sundance Film Festival and was picked up by Discovery Channel shortly after.
 
 [Rayfeed](https://rayfeed.com) - is a platform for improving apps with customer feedback. All of its front-end is powered by Mithril.
